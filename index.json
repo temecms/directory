@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 8,
-    "generated": "2026-11-22T10:23:41Z",
-    "expires": "2026-12-06T10:23:41Z",
+    "sequence": 9,
+    "generated": "2026-11-29T13:38:59Z",
+    "expires": "2026-12-13T13:38:59Z",
     "composer": {
         "path": "composer/packages.json",
         "sha256": "abb9fd1139be8fbf3881406d7255e7bc13ab2e7a3218ab113cad7f6f29ab904e"
