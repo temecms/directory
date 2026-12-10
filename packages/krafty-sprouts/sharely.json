@@ -13,9 +13,9 @@
             "reference": "c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e",
             "date": "2026-11-22T09:02:53Z",
             "dist": {
-                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/v1.1.0",
-                "sha256": "80867225dd3650768316ec26a5ccdf492a926b590d79e201dee7cb1292b20f05",
-                "sha1": "613afd768acf6839427142a9b307aed94468cf04"
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e",
+                "sha256": "5b5913fe6dcb6cd4bb2c28562c4f1e5c24249c57eb461209a760403a86d98139",
+                "sha1": "a4983bfc991941f0be35ad24a10128d682d30e87"
             },
             "works_with": [
                 "1.3"

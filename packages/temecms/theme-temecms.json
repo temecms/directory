@@ -16,9 +16,9 @@
             "reference": "4ce58a9f4fa7cd0dcaf2e9cd1987d036ef58aa8c",
             "date": "2026-11-18T13:10:37Z",
             "dist": {
-                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/v0.1.2",
-                "sha256": "c8d43a57ed84b55112a6cf7362430728b79bdf3eda6e36432a052f0a9993e852",
-                "sha1": "ff70c41c48853548b925da59094b066a815b88c0"
+                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/4ce58a9f4fa7cd0dcaf2e9cd1987d036ef58aa8c",
+                "sha256": "9729cb14930a4a6a4e0dfa16ef4fb313aa740eb2c6ba22564dde313154b7592d",
+                "sha1": "93aa605346a2a7e68d14145524374b9fea50af58"
             },
             "works_with": [
                 "1.0",
@@ -74,9 +74,9 @@
             "reference": "e12a23999677a3947c72c4c06d97894f8cb484d1",
             "date": "2026-11-19T19:51:12Z",
             "dist": {
-                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/v0.2.0",
-                "sha256": "60e963e8caecbd54d6e23c8d4f2bd5c460a6c6e53f16c8ae8d8f935d0f3c46c5",
-                "sha1": "a10c1e5ded0201b7c5c18edaf9f20448c563655a"
+                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/e12a23999677a3947c72c4c06d97894f8cb484d1",
+                "sha256": "86faa8a26011e5b9b9d5a7391370fdf43584ce0be37a7a73325f16c582495a9c",
+                "sha1": "75b13d8fbcd73e2b76f03f001cd8ce99069532ef"
             },
             "works_with": [
                 "1.0",
@@ -136,9 +136,9 @@
             "reference": "2c59b2f7a6333b6ecf2801c31a074a5cc4ab7594",
             "date": "2026-11-20T02:59:46Z",
             "dist": {
-                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/v0.3.0",
-                "sha256": "1a05ce6ad76a3bca2b5b1ce4de7cef19a83b1c88a0f6e16a5d8c685a7e39df7a",
-                "sha1": "ab1a16b22a9aac57c855e1fc6b7c6f8643577cf7"
+                "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/2c59b2f7a6333b6ecf2801c31a074a5cc4ab7594",
+                "sha256": "f321fa8152c34c3b0bd41034c78885c68f9c7442549d901f011f451a1f085421",
+                "sha1": "917da52c2be079abcf3b40afb0568929f03dca51"
             },
             "works_with": [
                 "1.0",

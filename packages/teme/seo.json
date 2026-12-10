@@ -14,9 +14,9 @@
             "reference": "3220f894a631c2682f6c0f36cd81cc45115bd16c",
             "date": "2026-11-20T05:32:52Z",
             "dist": {
-                "url": "https://api.github.com/repos/temecms/teme-seo/zipball/v1.0.1",
-                "sha256": "2156d4bd72ebd6d8c0c4094164c12b8a8c3836bb2543ff05a27e3a86c004a2c1",
-                "sha1": "09f90675eb637db26905043cc54fed4c5c920b1f"
+                "url": "https://api.github.com/repos/temecms/teme-seo/zipball/3220f894a631c2682f6c0f36cd81cc45115bd16c",
+                "sha256": "9c2ea2e0373697da9f6ef6bc164809e866f01af079afad697d81e0938be95d80",
+                "sha1": "bb3b8f7f4bee92ecc4e368fa4b1ab52ff7d59e37"
             },
             "works_with": [
                 "1.3"
@@ -108,9 +108,9 @@
             "reference": "fa4a5328d4aea1c4db57b6bfeaff660788563842",
             "date": "2026-11-22T07:10:04Z",
             "dist": {
-                "url": "https://api.github.com/repos/temecms/teme-seo/zipball/v1.0.2",
-                "sha256": "7db8e27c18f3a6e5a28aa04a79ced698715c51bec3ff6c12666fcbfec6588d29",
-                "sha1": "8d0217973d8ae21039d419e3a2b874fe2671f5d3"
+                "url": "https://api.github.com/repos/temecms/teme-seo/zipball/fa4a5328d4aea1c4db57b6bfeaff660788563842",
+                "sha256": "92f6f6d267962ef1a590abe5a2b3491f83a57f61e716e5f04a0b410a9955efe9",
+                "sha1": "2a9987c5bf1a92d1bbf074975a6779f9057c2e00"
             },
             "works_with": [
                 "1.3"
