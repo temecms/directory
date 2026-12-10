@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 10,
-    "generated": "2026-12-06T16:40:29Z",
-    "expires": "2026-12-20T16:40:29Z",
+    "sequence": 11,
+    "generated": "2026-12-10T17:46:47Z",
+    "expires": "2026-12-24T17:46:47Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "abb9fd1139be8fbf3881406d7255e7bc13ab2e7a3218ab113cad7f6f29ab904e"
+        "sha256": "87102781fe91fb8108c34d8e4104142e30ea255dd5a01d4a0f5ff7ba41fcadce"
     },
     "packages": [
         {
@@ -29,7 +29,7 @@
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.1.0/afb7cb1d7bfa2b74.png",
             "detail": "packages/krafty-sprouts/sharely.json",
-            "detail_sha256": "f57a32f37a75f49c1c8c265b43a71f31f03e5855a78b85ab63910376c899061d"
+            "detail_sha256": "7398e1f2338a73f1090f90dc06da8411bf25973bc4153cdfaafe4743d42c7c8d"
         },
         {
             "name": "teme/seo",
@@ -52,7 +52,7 @@
             ],
             "icon": null,
             "detail": "packages/teme/seo.json",
-            "detail_sha256": "1cdaf39dc2808db57afe4716ff17fa47a42a1eec57b58b37ca95fd6c18349309"
+            "detail_sha256": "ee64716e1bfa81493513fe9aef1b3ffe6216db863742fab1c067485310623edc"
         },
         {
             "name": "temecms/theme-temecms",
@@ -78,7 +78,7 @@
             ],
             "icon": null,
             "detail": "packages/temecms/theme-temecms.json",
-            "detail_sha256": "cfc5065063b4d375634c9da74dbd7c33f87d78b0dc343a23befda52486e4cb5f"
+            "detail_sha256": "b340c712ae857d3ed3cd10c43b7ddd169e66cd3a3c493f00d869a9c71a39cf23"
         }
     ]
 }
