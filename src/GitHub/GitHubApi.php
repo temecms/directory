@@ -43,11 +43,11 @@ final class GitHubApi implements GitHub
         return $tags;
     }
 
-    public function archive(string $owner, string $repo, string $tag): string
+    public function archive(string $owner, string $repo, string $ref): string
     {
-        $answer = Http::request('GET', self::API."/repos/{$owner}/{$repo}/zipball/".rawurlencode($tag), $this->headers(), maxBytes: 100 * 1024 * 1024, timeout: 300);
+        $answer = Http::request('GET', self::API."/repos/{$owner}/{$repo}/zipball/".rawurlencode($ref), $this->headers(), maxBytes: 100 * 1024 * 1024, timeout: 300);
         if ($answer['status'] !== 200) {
-            throw new RuntimeException("GitHub answered {$answer['status']} for the archive of {$tag}.");
+            throw new RuntimeException("GitHub answered {$answer['status']} for the archive of {$ref}.");
         }
 
         return $answer['body'];

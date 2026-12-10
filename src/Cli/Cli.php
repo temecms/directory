@@ -443,7 +443,7 @@ final class Cli
      */
     private function download(GitHubApi $github, array $package, array $release): Archive
     {
-        $bytes = $github->archive((string) $package['owner'], basename((string) $package['repository']), (string) $release['tag']);
+        $bytes = $github->archive((string) $package['owner'], basename((string) $package['repository']), (string) $release['reference']);
         if (hash('sha256', $bytes) !== $release['dist']['sha256']) {
             throw new RuntimeException("the archive of {$release['tag']} changed after it was first read.");
         }

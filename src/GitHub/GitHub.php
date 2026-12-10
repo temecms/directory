@@ -17,9 +17,12 @@ interface GitHub
     public function tags(string $owner, string $repo): array;
 
     /**
-     * GitHub's zip archive of the tag, as Composer will download it.
+     * GitHub's zip archive of a tag or commit. Composer swaps the tag in a
+     * GitHub zipball address for the commit it names before downloading, and
+     * GitHub builds that archive with other bytes than the tag's, so a release
+     * is read, and its checksum taken, by its commit.
      */
-    public function archive(string $owner, string $repo, string $tag): string;
+    public function archive(string $owner, string $repo, string $ref): string;
 
     /**
      * When the release was published (or, with no GitHub release, when its

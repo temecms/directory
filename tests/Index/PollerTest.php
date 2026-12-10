@@ -45,7 +45,8 @@ final class PollerTest extends TestCase
         self::assertSame('pending', $release['status']);
         self::assertSame(hash('sha256', $this->github->bytes['v1.0.0']), $release['dist']['sha256']);
         self::assertSame(sha1($this->github->bytes['v1.0.0']), $release['dist']['sha1']);
-        self::assertSame('https://api.github.com/repos/acme/seo-audit/zipball/v1.0.0', $release['dist']['url']);
+        self::assertSame('https://api.github.com/repos/acme/seo-audit/zipball/'.sha1('v1.0.0'), $release['dist']['url']);
+        self::assertSame([sha1('v1.0.0')], $this->github->downloads);
         self::assertSame('2026-11-01T10:00:00Z', $release['date']);
         self::assertSame(['1.1', '1.2'], $release['works_with']);
         self::assertSame([['name' => 'acme/seo-audit', 'version' => '1.0.0', 'tag' => 'v1.0.0', 'kind' => 'plugin', 'code' => 'seo-audit', 'archive' => $this->work.'/archives/acme-seo-audit-1.0.0.zip', 'teme' => ['v1.1.0', 'v1.2.0']]], $report->pending);
@@ -60,6 +61,24 @@ final class PollerTest extends TestCase
         $this->poll();
 
         self::assertSame([], $this->github->downloads);
+    }
+
+    public function test_a_release_recorded_by_its_tag_is_hashed_again_from_its_commit(): void
+    {
+        $this->listedRelease('1.0.0', ['content.read'], []);
+        $package = $this->state->package('acme/seo-audit');
+        $package['releases']['1.0.0']['dist'] = ['url' => 'https://api.github.com/repos/acme/seo-audit/zipball/v1.0.0', 'sha256' => 'old', 'sha1' => 'old'];
+        $this->state->put($package);
+        $this->github->downloads = [];
+
+        $this->poll();
+
+        $release = $this->state->package('acme/seo-audit')['releases']['1.0.0'];
+        self::assertSame([sha1('v1.0.0')], $this->github->downloads);
+        self::assertSame('https://api.github.com/repos/acme/seo-audit/zipball/'.sha1('v1.0.0'), $release['dist']['url']);
+        self::assertSame(hash('sha256', $this->github->bytes['v1.0.0']), $release['dist']['sha256']);
+        self::assertSame(sha1($this->github->bytes['v1.0.0']), $release['dist']['sha1']);
+        self::assertSame('listed', $release['status']);
     }
 
     public function test_listing_fields_and_github_figures_follow_each_poll(): void
