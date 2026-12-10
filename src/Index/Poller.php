@@ -99,6 +99,8 @@ final class Poller
         $package = array_replace($package, $this->github->figures($listing->owner, $listing->repo));
 
         foreach ($package['releases'] as $version => $release) {
+            $release = $this->byCommit($release, $listing);
+            $package['releases'][$version] = $release;
             if ($release['status'] === 'pending') {
                 $package['releases'][$version] = $this->recheck($release, $listing);
             }
@@ -145,14 +147,14 @@ final class Poller
      */
     private function take(array $package, Listing $listing, string $version, string $tag, string $sha, TemeVersions $teme): array
     {
-        $bytes = $this->github->archive($listing->owner, $listing->repo, $tag);
+        $bytes = $this->github->archive($listing->owner, $listing->repo, $sha);
         $release = [
             'version' => $version,
             'tag' => $tag,
             'reference' => $sha,
             'date' => $this->github->releaseDate($listing->owner, $listing->repo, $tag, $sha),
             'dist' => [
-                'url' => "https://api.github.com/repos/{$listing->owner}/{$listing->repo}/zipball/".rawurlencode($tag),
+                'url' => self::distUrl($listing, $sha),
                 'sha256' => hash('sha256', $bytes),
                 'sha1' => sha1($bytes),
             ],
@@ -197,13 +199,37 @@ final class Poller
      */
     private function recheck(array $release, Listing $listing): array
     {
-        $bytes = $this->github->archive($listing->owner, $listing->repo, $release['tag']);
+        $bytes = $this->github->archive($listing->owner, $listing->repo, $release['reference']);
         if (hash('sha256', $bytes) !== $release['dist']['sha256']) {
             return array_replace($release, ['status' => 'held', 'hold' => ['reasons' => ['The release archive changed after it was first read.'], 'issue' => null]]);
         }
         $this->offer($release, $listing, $bytes);
 
         return $release;
+    }
+
+    /**
+     * A release recorded before its archive was read by commit gets its
+     * address and checksums again from the archive Composer downloads.
+     *
+     * @param  array<string, mixed>  $release
+     * @return array<string, mixed>
+     */
+    private function byCommit(array $release, Listing $listing): array
+    {
+        $url = self::distUrl($listing, (string) $release['reference']);
+        if (($release['dist']['url'] ?? null) === $url) {
+            return $release;
+        }
+        $bytes = $this->github->archive($listing->owner, $listing->repo, (string) $release['reference']);
+        $release['dist'] = ['url' => $url, 'sha256' => hash('sha256', $bytes), 'sha1' => sha1($bytes)];
+
+        return $release;
+    }
+
+    private static function distUrl(Listing $listing, string $sha): string
+    {
+        return "https://api.github.com/repos/{$listing->owner}/{$listing->repo}/zipball/".rawurlencode($sha);
     }
 
     /**

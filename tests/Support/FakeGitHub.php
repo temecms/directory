@@ -15,6 +15,14 @@ final class FakeGitHub implements GitHub
     /** @var array<string, string> */
     public array $bytes = [];
 
+    /**
+     * The archive by tag name. GitHub names its top folder after the ref asked
+     * for, so it has different bytes from the archive by commit in $bytes.
+     *
+     * @var array<string, string>
+     */
+    public array $byTag = [];
+
     /** @var list<string> */
     public array $tagNames = [];
 
@@ -32,7 +40,8 @@ final class FakeGitHub implements GitHub
     public function release(string $tag, array $files): void
     {
         $this->tag($tag);
-        $this->bytes[$tag] = PackageZip::bytes($files);
+        $this->bytes[$tag] = PackageZip::bytes($files, 'acme-seo-audit-'.substr(sha1($tag), 0, 7));
+        $this->byTag[$tag] = PackageZip::bytes($files, 'acme-seo-audit-'.ltrim($tag, 'v'));
     }
 
     public function tag(string $tag): void
@@ -47,12 +56,20 @@ final class FakeGitHub implements GitHub
         return array_map(static fn (string $name): array => ['name' => $name, 'sha' => sha1($name)], array_reverse($this->tagNames));
     }
 
-    public function archive(string $owner, string $repo, string $tag): string
+    /**
+     * By tag or by commit: a tag's commit is the sha1 of its name, as tags() says.
+     */
+    public function archive(string $owner, string $repo, string $ref): string
     {
         $this->fail();
-        $this->downloads[] = $tag;
+        $this->downloads[] = $ref;
+        foreach ($this->tagNames as $name) {
+            if (sha1($name) === $ref && ! isset($this->bytes[$ref])) {
+                return $this->bytes[$name];
+            }
+        }
 
-        return $this->bytes[$tag];
+        return $this->byTag[$ref] ?? $this->bytes[$ref];
     }
 
     public function releaseDate(string $owner, string $repo, string $tag, string $sha): string
