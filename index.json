@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 12,
-    "generated": "2026-12-17T19:50:49Z",
-    "expires": "2026-12-31T19:50:49Z",
+    "sequence": 13,
+    "generated": "2026-12-18T23:20:04Z",
+    "expires": "2027-01-01T23:20:04Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "87102781fe91fb8108c34d8e4104142e30ea255dd5a01d4a0f5ff7ba41fcadce"
+        "sha256": "d832cec50986aa37e24242ff4b0465e044c45631790c2d6683b6851d0656a783"
     },
     "packages": [
         {
@@ -30,6 +30,29 @@
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.1.0/afb7cb1d7bfa2b74.png",
             "detail": "packages/krafty-sprouts/sharely.json",
             "detail_sha256": "7398e1f2338a73f1090f90dc06da8411bf25973bc4153cdfaafe4743d42c7c8d"
+        },
+        {
+            "name": "krafty-sprouts/telema-for-teme",
+            "kind": "plugin",
+            "categories": [
+                "integrations"
+            ],
+            "picked": false,
+            "label": "Telema",
+            "summary": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "1.0.0",
+            "updated": "2026-12-18",
+            "listed": "2026-12-18",
+            "works_with": [
+                "1.24"
+            ],
+            "icon": null,
+            "detail": "packages/krafty-sprouts/telema-for-teme.json",
+            "detail_sha256": "d2e2cc28012d9768056536c5c0608dfdad48c90c35db544740ddeead12150d63"
         },
         {
             "name": "teme/seo",
