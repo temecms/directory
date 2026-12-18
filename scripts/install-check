@@ -17,6 +17,7 @@
 #
 # Needs git, composer, php, unzip and jq, and a PostgreSQL database named by
 # DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME and DB_PASSWORD, which it empties.
+# Its name must end in _test: Teme refuses to empty any other.
 #
 # Exits 0 when it wrote a result, passed or not, and 2 when Teme itself could
 # not be set up, so the release is checked again on the next run.
