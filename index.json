@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 13,
-    "generated": "2026-12-18T23:20:04Z",
-    "expires": "2027-01-01T23:20:04Z",
+    "sequence": 14,
+    "generated": "2026-12-22T22:41:38Z",
+    "expires": "2027-01-05T22:41:38Z",
     "composer": {
         "path": "composer/packages.json",
         "sha256": "d832cec50986aa37e24242ff4b0465e044c45631790c2d6683b6851d0656a783"
@@ -75,7 +75,7 @@
             ],
             "icon": null,
             "detail": "packages/teme/seo.json",
-            "detail_sha256": "ee64716e1bfa81493513fe9aef1b3ffe6216db863742fab1c067485310623edc"
+            "detail_sha256": "794f12c0b810a2a7de8bad262406af892b0840925f71608d9d72649e0680ace0"
         },
         {
             "name": "temecms/theme-temecms",

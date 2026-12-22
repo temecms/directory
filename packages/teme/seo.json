@@ -57,6 +57,16 @@
     "issues": 0,
     "releases": [
         {
+            "version": "1.1.0",
+            "date": "2026-12-22",
+            "works_with": [],
+            "dist": {
+                "url": "https://api.github.com/repos/temecms/teme-seo/zipball/01d7048b2a8a412f69c6abd05ed11bf386af484c",
+                "sha256": "da2c81e0aa8c966f12d85a68bb4ee9d71540c38eb34c275efe947bf63c750825"
+            },
+            "held": true
+        },
+        {
             "version": "1.0.2",
             "date": "2026-11-22",
             "works_with": [
