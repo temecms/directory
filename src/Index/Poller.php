@@ -100,6 +100,11 @@ final class Poller
 
         foreach ($package['releases'] as $version => $release) {
             $release = $this->byCommit($release, $listing);
+            // Teme's newer versions join the ones a release already works with.
+            $worksWith = $teme->worksWith($release['teme_range'] ?? null);
+            if ($worksWith !== []) {
+                $release['works_with'] = $worksWith;
+            }
             $package['releases'][$version] = $release;
             if ($release['status'] === 'pending') {
                 $package['releases'][$version] = $this->recheck($release, $listing);

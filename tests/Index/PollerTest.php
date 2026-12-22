@@ -63,6 +63,16 @@ final class PollerTest extends TestCase
         self::assertSame([], $this->github->downloads);
     }
 
+    public function test_a_listed_release_gains_the_teme_versions_released_after_it(): void
+    {
+        $this->listedRelease('1.0.0', ['content.read'], []);
+        $listing = new Listing('acme/seo-audit', 'acme', 'seo-audit', 'plugin', ['seo'], false);
+
+        (new Poller($this->github, $this->inspector(), $this->work))->poll([$listing], $this->state, TemeVersions::fromTags(['v1.0.0', 'v1.1.0', 'v1.2.0', 'v1.3.0']));
+
+        self::assertSame(['1.1', '1.2', '1.3'], $this->state->package('acme/seo-audit')['releases']['1.0.0']['works_with']);
+    }
+
     public function test_a_release_recorded_by_its_tag_is_hashed_again_from_its_commit(): void
     {
         $this->listedRelease('1.0.0', ['content.read'], []);

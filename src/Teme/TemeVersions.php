@@ -10,19 +10,26 @@ use Throwable;
 
 /**
  * Teme's released versions, read from its tags, and which of them a package's
- * Teme range takes in.
+ * Teme range takes in. From 2.0.0 the plugin kit (teme/contracts) has its own
+ * version, and Teme accepts a range that either number meets, so both are
+ * compared here too.
  */
 final class TemeVersions
 {
+    /** The first Teme whose plugin kit is numbered on its own. */
+    private const string OWN_KIT_SINCE = '2.0.0.0';
+
     /**
      * @param  array<string, string>  $tags  Tag, then its normalised version, oldest first.
+     * @param  array<string, string>  $kits  Tag, then its plugin kit's normalised version, for the tags that have their own.
      */
-    private function __construct(private readonly array $tags) {}
+    private function __construct(private readonly array $tags, private readonly array $kits) {}
 
     /**
      * @param  list<string>  $tags  Teme's Git tags; tags that are not versions are ignored.
+     * @param  (callable(string): ?string)|null  $kit  A tag's plugin kit version; asked only of a Teme that numbers it on its own.
      */
-    public static function fromTags(array $tags): self
+    public static function fromTags(array $tags, ?callable $kit = null): self
     {
         $parser = new VersionParser;
         $versions = [];
@@ -35,7 +42,18 @@ final class TemeVersions
         }
         uasort($versions, 'version_compare');
 
-        return new self($versions);
+        $kits = [];
+        foreach ($versions as $tag => $normalized) {
+            if ($kit === null || version_compare($normalized, self::OWN_KIT_SINCE, '<')) {
+                continue;
+            }
+            $version = $kit((string) $tag);
+            if ($version !== null) {
+                $kits[$tag] = $parser->normalize($version);
+            }
+        }
+
+        return new self($versions, $kits);
     }
 
     /**
@@ -90,7 +108,9 @@ final class TemeVersions
         $parser = new VersionParser;
         $matching = [];
         foreach ($this->tags as $tag => $normalized) {
-            if ($constraint->matches($parser->parseConstraints($normalized))) {
+            $kit = $this->kits[$tag] ?? null;
+            if ($constraint->matches($parser->parseConstraints($normalized))
+                || ($kit !== null && $constraint->matches($parser->parseConstraints($kit)))) {
                 $matching[] = (string) $tag;
             }
         }

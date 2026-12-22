@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Teme\Directory\Tests\Teme;
 
 use PHPUnit\Framework\TestCase;
+use Teme\Directory\GitHub\GitHubApi;
 use Teme\Directory\Teme\TemeVersions;
 
 final class TemeVersionsTest extends TestCase
@@ -35,5 +36,32 @@ final class TemeVersionsTest extends TestCase
     {
         self::assertSame(['v1.1.0', 'v1.2.1'], $this->versions->tagsToTest('^1.1'));
         self::assertSame(['v1.0.3'], $this->versions->tagsToTest('1.0.*'));
+    }
+
+    public function test_a_range_is_met_by_the_teme_version_or_by_its_plugin_kit(): void
+    {
+        $kits = ['v1.24.7' => '1.24.0', 'v2.0.0' => '1.24.0', 'v2.1.0' => '1.25.0', 'v2.2.0' => null];
+        $asked = [];
+        $versions = TemeVersions::fromTags(array_keys($kits), static function (string $tag) use ($kits, &$asked): ?string {
+            $asked[] = $tag;
+
+            return $kits[$tag];
+        });
+
+        self::assertSame(['2.1'], $versions->worksWith('^1.25'));
+        self::assertSame(['v2.1.0'], $versions->tagsToTest('^1.25'));
+        self::assertSame(['1.24', '2.0', '2.1'], $versions->worksWith('^1.16'));
+        self::assertSame(['2.1', '2.2'], $versions->worksWith('^2.1'));
+        self::assertSame([], $versions->worksWith('^3.0'));
+
+        // Before 2.0.0 Teme compares its own version only.
+        self::assertSame(['v2.0.0', 'v2.1.0', 'v2.2.0'], $asked);
+    }
+
+    public function test_the_kit_version_is_read_from_temes_composer_file(): void
+    {
+        self::assertSame('1.25.0', GitHubApi::kitVersion('{"repositories": [{"type": "path", "url": "packages/other"}, {"type": "path", "options": {"versions": {"teme/contracts": "1.25.0"}}}]}'));
+        self::assertNull(GitHubApi::kitVersion('{"repositories": [{"type": "path"}]}'));
+        self::assertNull(GitHubApi::kitVersion(''));
     }
 }
