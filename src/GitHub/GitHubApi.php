@@ -87,6 +87,32 @@ final class GitHubApi implements GitHub
         return array_column($this->tags($owner, $repo), 'name');
     }
 
+    /**
+     * The version of the plugin kit (teme/contracts) a Teme tag ships, from
+     * its composer.json; null when it names none.
+     */
+    public function temeKit(string $tag, string $repository = 'temecms/teme'): ?string
+    {
+        $file = $this->json("/repos/{$repository}/contents/composer.json?ref=".rawurlencode($tag));
+
+        return self::kitVersion((string) base64_decode((string) ($file['content'] ?? '')));
+    }
+
+    /**
+     * The plugin kit's version as Teme's composer.json names it.
+     */
+    public static function kitVersion(string $composer): ?string
+    {
+        foreach (Json::decode($composer)['repositories'] ?? [] as $repository) {
+            $version = is_array($repository) ? ($repository['options']['versions']['teme/contracts'] ?? null) : null;
+            if (is_string($version)) {
+                return $version;
+            }
+        }
+
+        return null;
+    }
+
     public function saveCache(): void
     {
         if ($this->cacheFile !== null) {

@@ -102,7 +102,7 @@ final class Cli
             $this->say("::warning::{$problem}");
         }
 
-        $teme = TemeVersions::fromTags($github->temeTags($this->temeRepository()));
+        $teme = $this->temeVersions($github);
         $report = (new Poller($github, $this->inspector(), $work))->poll($loaded['listings'], $state, $teme);
         (new SiteWriter($this->option('site')))->assets($report->assets);
         foreach ($report->problems as $problem) {
@@ -116,6 +116,13 @@ final class Cli
         $this->say(count($report->pending).' releases wait for the install check.');
 
         return 0;
+    }
+
+    private function temeVersions(GitHubApi $github): TemeVersions
+    {
+        $repository = $this->temeRepository();
+
+        return TemeVersions::fromTags($github->temeTags($repository), static fn (string $tag): ?string => $github->temeKit($tag, $repository));
     }
 
     private function settle(): int
@@ -290,7 +297,7 @@ final class Cli
             $listing = ListingValidator::read($path, $contents);
             $entry['name'] = $listing->name;
             try {
-                $teme ??= TemeVersions::fromTags($github->temeTags($this->temeRepository()));
+                $teme ??= $this->temeVersions($github);
                 $entry = $this->inspectListing($listing, $entry, $github, $teme, $out, $installs);
             } catch (Throwable $exception) {
                 $entry['problems'][] = "The repository could not be read: {$exception->getMessage()}";
