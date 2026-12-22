@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 15,
-    "generated": "2026-12-22T23:32:26Z",
-    "expires": "2027-01-05T23:32:26Z",
+    "sequence": 16,
+    "generated": "2026-12-22T23:35:52Z",
+    "expires": "2027-01-05T23:35:52Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "d832cec50986aa37e24242ff4b0465e044c45631790c2d6683b6851d0656a783"
+        "sha256": "a66f3d4793771543a40b4824ab540e9503f22345b3deaa801d23f4e4c071d18a"
     },
     "packages": [
         {
@@ -67,15 +67,15 @@
                 "name": "The Teme maintainers",
                 "github": "temecms"
             },
-            "latest": "1.0.2",
-            "updated": "2026-11-22",
+            "latest": "1.1.1",
+            "updated": "2026-12-22",
             "listed": "2026-11-20",
             "works_with": [
-                "1.3"
+                "2.1"
             ],
             "icon": null,
             "detail": "packages/teme/seo.json",
-            "detail_sha256": "9807dee129b9cb25490ed619532a232ae025b982cddb8095f922b5ee6a56c790"
+            "detail_sha256": "6bc83f7b062fb999db4288232ea00b76c72ee2a72fba260da1cccf9da8a074cc"
         },
         {
             "name": "temecms/theme-temecms",
