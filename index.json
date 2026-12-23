@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 17,
-    "generated": "2026-12-22T23:45:43Z",
-    "expires": "2027-01-05T23:45:43Z",
+    "sequence": 18,
+    "generated": "2026-12-23T02:54:59Z",
+    "expires": "2027-01-06T02:54:59Z",
     "composer": {
         "path": "composer/packages.json",
         "sha256": "a66f3d4793771543a40b4824ab540e9503f22345b3deaa801d23f4e4c071d18a"
@@ -48,11 +48,12 @@
                 "1.23",
                 "1.24",
                 "2.0",
-                "2.1"
+                "2.1",
+                "2.2"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.1.0/afb7cb1d7bfa2b74.png",
             "detail": "packages/krafty-sprouts/sharely.json",
-            "detail_sha256": "5c18ad13e59b3fed4cf80c561a67c903160392b5a0db7223fd18ba86a7218680"
+            "detail_sha256": "3e6d0f13711274df05ccbd627953c1579257afac94b59b9b992270570666e934"
         },
         {
             "name": "krafty-sprouts/telema-for-teme",
@@ -73,11 +74,12 @@
             "works_with": [
                 "1.24",
                 "2.0",
-                "2.1"
+                "2.1",
+                "2.2"
             ],
             "icon": null,
             "detail": "packages/krafty-sprouts/telema-for-teme.json",
-            "detail_sha256": "d1bdec1e441c85d5da8e0c738f8906955bc026d39cf12c0742b19ec32dc588ac"
+            "detail_sha256": "2f63de7d4bd8f9c181ebea552ccd40b604bc3fb004a79329ed0ec329c52fc156"
         },
         {
             "name": "teme/seo",
@@ -96,11 +98,12 @@
             "updated": "2026-12-22",
             "listed": "2026-11-20",
             "works_with": [
-                "2.1"
+                "2.1",
+                "2.2"
             ],
             "icon": null,
             "detail": "packages/teme/seo.json",
-            "detail_sha256": "3c1985bbbfac710dceb7cabcda72647bfd713b1173d69c58ac2ec6f3578916fd"
+            "detail_sha256": "4ece044d930737def9947d3f74cd2c0c1becf7d22e8311c3886581651efb46c6"
         },
         {
             "name": "temecms/theme-temecms",
@@ -145,11 +148,12 @@
                 "1.23",
                 "1.24",
                 "2.0",
-                "2.1"
+                "2.1",
+                "2.2"
             ],
             "icon": null,
             "detail": "packages/temecms/theme-temecms.json",
-            "detail_sha256": "98128c503ff75c342c5503d0ceef179455e71c28676fb533c71799fdaf18de2b"
+            "detail_sha256": "1a8a8670c670d35d23579d9e00f802ff8f2da56e4dcae941dee2e81d58d32814"
         }
     ]
 }
