@@ -187,6 +187,41 @@
                     "reference": "72537d188cefde020a5c93d76cc8d1c7a05141ff"
                 },
                 "time": "2026-12-22T23:28:02Z"
+            },
+            "1.2.0": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/19698a378b71df529d1242cb78bfd5e46e73e80e",
+                    "reference": "19698a378b71df529d1242cb78bfd5e46e73e80e",
+                    "shasum": "b2bacdfb59b1b842626e254c8ad839d50f5a3ae8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "19698a378b71df529d1242cb78bfd5e46e73e80e"
+                },
+                "time": "2026-12-23T09:20:29Z"
             }
         },
         "temecms/theme-temecms": {
