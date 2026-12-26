@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 22,
-    "generated": "2026-12-23T21:42:00Z",
-    "expires": "2027-01-06T21:42:00Z",
+    "sequence": 23,
+    "generated": "2026-12-26T07:02:56Z",
+    "expires": "2027-01-09T07:02:56Z",
     "composer": {
         "path": "composer/packages.json",
         "sha256": "c9c60382a6418b19681e6256310907c292cb65cf72d2de852d80c96b9db78281"
@@ -56,11 +56,24 @@
                 "2.6",
                 "2.7",
                 "2.8",
-                "2.9"
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.1.0/afb7cb1d7bfa2b74.png",
             "detail": "packages/krafty-sprouts/sharely.json",
-            "detail_sha256": "11f831a7279e69c7180cbfb436d2205d45d8a466fe429af0b8a86cf3b82b554f"
+            "detail_sha256": "1e31df310b0a4be947a4bbc31a63f2c305be409ef6a157e63722a382499b196b"
         },
         {
             "name": "krafty-sprouts/telema-for-teme",
@@ -89,11 +102,24 @@
                 "2.6",
                 "2.7",
                 "2.8",
-                "2.9"
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2"
             ],
             "icon": null,
             "detail": "packages/krafty-sprouts/telema-for-teme.json",
-            "detail_sha256": "9721c3dbfd9a9f698e620799edf9517e4f277362181e7c5a79f9b1f9db7eb2cf"
+            "detail_sha256": "9765a209205d18f498465b293c8616bf634836d79475e5fbc36d67254c3474db"
         },
         {
             "name": "teme/seo",
@@ -117,11 +143,16 @@
                 "2.6",
                 "2.7",
                 "2.8",
-                "2.9"
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14"
             ],
             "icon": null,
             "detail": "packages/teme/seo.json",
-            "detail_sha256": "c34a9dabdb93873e493c0ef29f40099f49ff0350fd0fbd908712f97b75a17bb8"
+            "detail_sha256": "b1f7c40ff5a7ae09f4c43d84b62cf82ecf32e1cedb4e605d3f888a549ecf56f9"
         },
         {
             "name": "temecms/theme-temecms",
@@ -174,11 +205,24 @@
                 "2.6",
                 "2.7",
                 "2.8",
-                "2.9"
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2"
             ],
             "icon": null,
             "detail": "packages/temecms/theme-temecms.json",
-            "detail_sha256": "111bdb2f6e13a96bda2a4d4024b4d687730ccb05f72c77523bcefb85cd3fc285"
+            "detail_sha256": "3776e167b3cd79e40fa6d2649238a33af8f560e5099258efc41fc2e612e87e42"
         }
     ]
 }
