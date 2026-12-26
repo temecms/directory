@@ -608,6 +608,46 @@
                     "reference": "af48f1318ee917e6c130b8ac5a75125169208905"
                 },
                 "time": "2026-12-26T17:46:45Z"
+            },
+            "0.5.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.5.0",
+                "version_normalized": "0.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/03c4a00dc1eea0c14c10fc317fe9c58048eb8518",
+                    "reference": "03c4a00dc1eea0c14c10fc317fe9c58048eb8518",
+                    "shasum": "21a023132c6dfdb19609d847a0a916b19ca3fdd4"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "03c4a00dc1eea0c14c10fc317fe9c58048eb8518"
+                },
+                "time": "2026-12-26T18:43:19Z"
+            },
+            "0.5.1": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.5.1",
+                "version_normalized": "0.5.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/48b61e0728b4e3d47317ad105e7a0dc7682095cc",
+                    "reference": "48b61e0728b4e3d47317ad105e7a0dc7682095cc",
+                    "shasum": "89d76b1b0a90473db8c079c2e0d0686012c2a7ef"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "48b61e0728b4e3d47317ad105e7a0dc7682095cc"
+                },
+                "time": "2026-12-26T20:20:54Z"
             }
         }
     }
