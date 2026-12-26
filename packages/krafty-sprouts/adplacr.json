@@ -1,6 +1,6 @@
 {
     "name": "krafty-sprouts/adplacr",
-    "listed": null,
+    "listed": "2026-12-26",
     "stars": 0,
     "issues": 0,
     "seen": [
@@ -116,7 +116,7 @@
                 "license": "GPL-2.0-or-later",
                 "php": "^8.4"
             },
-            "status": "pending"
+            "status": "listed"
         }
     },
     "kind": "plugin",
