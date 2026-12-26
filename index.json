@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 25,
-    "generated": "2026-12-26T13:31:53Z",
-    "expires": "2027-01-09T13:31:53Z",
+    "sequence": 26,
+    "generated": "2026-12-26T16:41:44Z",
+    "expires": "2027-01-09T16:41:44Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "611400f8cbc7a0b74abade85a1c7f88428297b724b4217060ddeac430a813916"
+        "sha256": "85408634a5796c17a27cd71c954b7226770545659cdcd53922ba7ef9778ea329"
     },
     "packages": [
         {
@@ -132,15 +132,10 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.0.0",
-            "updated": "2026-12-18",
+            "latest": "1.1.0",
+            "updated": "2026-12-26",
             "listed": "2026-12-18",
             "works_with": [
-                "1.24",
-                "2.0",
-                "2.1",
-                "2.2",
-                "2.3",
                 "2.4",
                 "2.5",
                 "2.6",
@@ -170,7 +165,7 @@
             ],
             "icon": null,
             "detail": "packages/krafty-sprouts/telema-for-teme.json",
-            "detail_sha256": "c0d4ed41122b213a0fb7a4f1ad4cbc2313d7d11f18c041c85bc9ae736f114072"
+            "detail_sha256": "f3867698d4d1d986f0f2463dd162957f2a0c180828fe672561c3b9d879e0a874"
         },
         {
             "name": "teme/seo",
