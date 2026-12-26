@@ -1,0 +1,142 @@
+{
+    "name": "krafty-sprouts/apple-news",
+    "listed": "2026-12-26",
+    "stars": 0,
+    "issues": 0,
+    "seen": [
+        "v0.1.0"
+    ],
+    "releases": {
+        "0.1.0": {
+            "version": "0.1.0",
+            "tag": "v0.1.0",
+            "reference": "535471939646230ae9a3d80742e832b182609fdf",
+            "date": "2026-12-26T06:50:20Z",
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/535471939646230ae9a3d80742e832b182609fdf",
+                "sha256": "1b4c0764595ce2333849723835fc316c1c4288f6d8ea1312109415404d40827f",
+                "sha1": "17e92918d1baab334a7c00cc8edd62ea901f1b3c"
+            },
+            "works_with": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2"
+            ],
+            "teme_range": "^1.36",
+            "teme_tags": [
+                "v3.1.0",
+                "v3.2.0",
+                "v3.3.9",
+                "v3.4.0",
+                "v4.0.0",
+                "v4.1.0",
+                "v4.2.0"
+            ],
+            "code": "apple-news",
+            "capabilities": [
+                "content.read",
+                "http",
+                "jobs",
+                "notices.send",
+                "import.wordpress"
+            ],
+            "hosts": [
+                "news-api.apple.com"
+            ],
+            "composer": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                }
+            },
+            "page": {
+                "label": "Publish to Apple News",
+                "summary": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "author": {
+                    "name": "Krafty Sprouts Media, LLC"
+                },
+                "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/bd3f98d43cc7b7bf.png",
+                "screenshots": [
+                    {
+                        "url": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/8e93a863886464f9.png",
+                        "caption": "Three values from News Publisher connect your channel."
+                    },
+                    {
+                        "url": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/532b3b05cc99da9b.png",
+                        "caption": "Choices on each article, beside the text."
+                    },
+                    {
+                        "url": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/d899a31c0ef20b91.png",
+                        "caption": "Rules file articles in your channel’s sections by category or tag."
+                    }
+                ],
+                "capabilities": [
+                    {
+                        "key": "content.read",
+                        "words": "Read your posts, pages and other content, including drafts"
+                    },
+                    {
+                        "key": "http",
+                        "words": "Connect to services outside this site: news-api.apple.com"
+                    },
+                    {
+                        "key": "jobs",
+                        "words": "jobs"
+                    },
+                    {
+                        "key": "notices.send",
+                        "words": "notices.send"
+                    },
+                    {
+                        "key": "import.wordpress",
+                        "words": "import.wordpress"
+                    }
+                ],
+                "readme": "Publishes your articles to your Apple News channel, keeps them up to date, and shows where each one stands.\n\nNot made by Apple, and not affiliated with it. \"Apple News\" is a trademark of Apple Inc.\n\n**This is an early version.** Before you use it, know that:\n\n- it can't take an article down from Apple News: you delete it in News Publisher yourself;\n- it sends the featured image, but not the pictures, audio or video inside an article;\n- it doesn't send the writer's name;\n- its tests run against a stand-in for Apple News. It hasn't been tried on a live channel yet, so start with one article marked **Preview only**.\n\nThe first three wait for something in Teme: see [What it can't do yet](#what-it-cant-do-yet).\n\n## What it does\n\n- Sends an article when it is first published, and updates it when it changes.\n- Turns Teme's own blocks into Apple News Format: text, headings, lists, quotes, tables, code, callouts, buttons, questions, steps, YouTube, Vimeo and Dailymotion videos, and posts from X, Instagram, Facebook and TikTok.\n- Says plainly what couldn't be sent, and why.\n- Shows where each article stands: in the editor, on a page of its own, and in the content lists (turn on **Apple News** under **Columns**).\n- Files articles in your channel's sections by category or tag, with rules you write.\n- Never posts an article twice. When Apple doesn't answer, it says it isn't sure, and leaves it to you.\n\n## Setting it up\n\nYou need an [Apple News channel](https://support.apple.com/guide/news-publisher/), and to be its administrator.\n\n**Before you connect:** once it is connected, every new article of the chosen types is sent. To look around first, turn off **Send new articles** in the settings.\n\n1. Open News Publisher at [icloud.com](https://www.icloud.com), then **Settings**, **Apple News API**, and click **Get an API Key**.\n2. Apple shows a channel ID, a key ID and a secret. It shows the secret only once.\n3. In Teme, open **Apple News**, then **Settings**, paste the three, and save.\n\nSaving checks the connection, and **Tools › Jobs** says which channel it reached. That is all: the next article you publish goes to Apple News.\n\nTo send what you published before, use **Send existing articles**. Articles you never sent stay off Apple News when you edit them.\n\nUntil Apple approves your channel it takes only previews: tick **Preview only** on an article to try it.\n\nApple fetches your pictures from your site, so the site must be one anyone can reach.\n\n## On one article\n\nIn the editor's side panel, under **Apple News**: always or never send it, its audience, and whether it is sponsored, made with AI, hidden from feeds or a preview. These count once the article is published.\n\nThe **Apple News** panel shows where the article stands, and has **Send now**, **Check status** and **Remove**.\n\n## Who may do what\n\n- **Publish to Apple News** (editors and authors): send and remove the articles they may edit.\n- **Manage Apple News** (editors): see every article, remove any of them, and write the rules.\n- The settings are for whoever manages plugins.\n\n## If you rename a category\n\nRules and the categories that are never sent remember a category by its address. If you change that address, choose the category again in both places ([temecms/teme#1776](https://github.com/temecms/teme/issues/1776)).\n\n## Coming from WordPress\n\nIf your site used the plugin Publish To Apple News, turn this one on before you import. It brings the channel and its key, the switches, and which Apple article each post is, so nothing is posted twice. The report lists what to set again by hand.\n\n## What it can't do yet\n\nEach waits for something in Teme, and none is worked around. The full list is in [FINDINGS.md](https://github.com/Krafty-Sprouts-Media-LLC/apple-news/blob/v0.1.0/FINDINGS.md).\n\n- **Take an article down.** When you unpublish an article here, it is listed as still on Apple News, and you are told to delete it in News Publisher ([temecms/teme#1762](https://github.com/temecms/teme/issues/1762)).\n- **Send the pictures, audio and video inside an article.** The featured image goes; the rest are listed as left out ([temecms/teme#1763](https://github.com/temecms/teme/issues/1763)).\n- **Show who wrote it** ([temecms/teme#1766](https://github.com/temecms/teme/issues/1766)).\n\n## Support\n\nQuestions and faults: [the plugin's issues](https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues).\n\n## Licence\n\nGPL-2.0-or-later. What it does was modelled on the WordPress plugin [Publish To Apple News](https://github.com/alleyinteractive/apple-news); none of its code is used.\n",
+                "changelog": "## 0.1.0 - 2026-12-26\n\n- First version: sends, updates and lists articles on Apple News, with rules for sections, choices on each article, and an import from the WordPress plugin Publish To Apple News.\n- Not yet: taking articles down, the pictures, audio and video inside an article, and the writer's name. Each waits for Teme.\n- Not yet tried on a live Apple News channel.\n",
+                "links": {
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news",
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "support": null,
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "license": "GPL-2.0-or-later",
+                "php": "^8.4"
+            },
+            "status": "listed"
+        }
+    },
+    "kind": "plugin",
+    "categories": [
+        "integrations",
+        "content"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news",
+    "owner": "Krafty-Sprouts-Media-LLC"
+}
