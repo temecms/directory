@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 28,
-    "generated": "2026-12-26T17:11:10Z",
-    "expires": "2027-01-09T17:11:10Z",
+    "sequence": 29,
+    "generated": "2026-12-26T18:36:36Z",
+    "expires": "2027-01-09T18:36:36Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "08bee5c1b02f29d12ac30fe61d65170b0382710c28b22008a8e4323187697fc3"
+        "sha256": "dbbae6cc4cf9b15b174b843abc5a924de37c4885efbaea1acde5260d3523a6bc"
     },
     "packages": [
         {
@@ -432,8 +432,8 @@
                 "name": "TemeCMS",
                 "github": "temecms"
             },
-            "latest": "0.3.0",
-            "updated": "2026-11-20",
+            "latest": "0.4.0",
+            "updated": "2026-12-26",
             "listed": "2026-11-19",
             "works_with": [
                 "1.0",
@@ -494,7 +494,7 @@
             ],
             "icon": null,
             "detail": "packages/temecms/theme-temecms.json",
-            "detail_sha256": "d7875edbf234912b01f4f75e1815224a3d4af213bfc6a640249c28731bf7a8bd"
+            "detail_sha256": "ac670564c097fd27e951f64eb428b838d5d317faae1c0f2c7e3fcbfca5908035"
         }
     ]
 }
