@@ -1,0 +1,153 @@
+{
+    "name": "krafty-sprouts/editorial-planner",
+    "kind": "plugin",
+    "categories": [
+        "content"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner",
+    "label": "Editorial Planner",
+    "summary": "Plan articles as a team: a calendar, a board, assignments, private notes and statuses of your own.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "0.2.2",
+    "updated": "2026-12-26",
+    "listed": "2026-12-26",
+    "works_with": [
+        "1.24",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/28eca4cb076310d1.png",
+    "readme": "Plan your site's articles as a team, inside Teme. Editorial Planner gives editors and writers a calendar, a board, assignments, private notes, and statuses you name yourself.\n\n![A month in the planner's calendar, with published, scheduled and planned articles](https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/1434648c5b412615.png)\n\n## Features\n\n- **Calendar.** See a month of published, scheduled and planned articles, and drag one to another day.\n- **Board.** See unpublished articles by status, and drag a draft from one status to the next.\n- **Your own statuses.** Make, rename, colour, reorder and delete up to 20. It starts with Pitch, Assigned, In progress and Ready to edit.\n- **My work.** See what is assigned to you, the soonest first.\n- **Assignments and briefs.** Say who is on an article, when it is planned for and what it should cover.\n- **Private notes.** Discuss an article with your team. Readers never see the notes.\n- **Notices.** People are told by email or in their Teme inbox, as they choose, when an article is assigned to them or someone leaves a note on theirs.\n- **In the editor and the lists.** An Editorial Planner panel in the editor, and \"Planner status\", \"Assigned to\" and \"Planned for\" columns in the content lists.\n\n## Requirements\n\n- Teme 1.24 or later\n- Your site's queue worker running, which the editor panel needs to save\n\n## Install\n\n1. In your site's admin, open **Plugins › Add plugin**.\n2. Find **Editorial Planner** in the directory and install it.\n3. When it shows as installed, enable it and agree to what it asks for.\n\nTo install from Git instead, use the address `https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner`, the package `krafty-sprouts/editorial-planner` and the version `^0.2`.\n\n## Usage\n\nOpen **Editorial Planner** in the **Content** menu.\n\n### Plan an article\n\nSelect an article on the calendar or the board to open its plan. Choose its status, who is on it and the day it is planned for, write a brief, and press **Save plan**.\n\n### Move an article to another day\n\n| You drag | What happens |\n|---|---|\n| A draft, or an article in review | It is planned for that day. It never goes live by itself |\n| A scheduled article | It is rescheduled for that day, at the same time of day |\n| A published article | It can't be moved |\n\nA scheduled article can't be dragged if it was edited after it was scheduled, or was scheduled before Editorial Planner was enabled. Reschedule it in the article instead, so that changes nobody approved don't go live.\n\n### Set up your statuses\n\nOpen **Planner statuses** under **Settings**. When you delete a status that articles are using, you choose which status they move to, or put them back to plain Draft.\n\n### Show the columns\n\nIn a content list, open **Columns** and turn on \"Planner status\", \"Assigned to\" or \"Planned for\". Each person chooses their own.\n\n## Who can do what\n\n| Person | What they can do |\n|---|---|\n| Editors and administrators | Everything here, including managing the statuses |\n| Authors and contributors | Use the planner, and plan the articles Teme lets them edit |\n| Someone assigned to an article they can't edit | See its plan and leave notes, but not open the article |\n\nOn a published article, only people who can edit it or are assigned to it see its plan and notes. The same goes for whether a private article shows on the calendar at all.\n\n## What it can access\n\n| It asks to | Why |\n|---|---|\n| Run its own code in the admin | To draw the calendar, the board and the statuses page |\n| Read your content, including drafts | To show each article's title, status and dates |\n| Change your content | To reschedule an article you drag. It never changes the text |\n| Read the names of your writers | To show who is on an article |\n| Send notices | To tell people about assignments and notes |\n| Run background jobs | To save from the editor panel |\n\nIt connects to nothing outside your site. When you export a person's data in Teme, the notes they wrote are included. When you erase it, their notes and assignments go too.\n\n## Limits\n\n- Teme itself still treats every one of these statuses as a draft, so its own Posts list and status menu say \"Draft\".\n- Sending for review and scheduling are done in the article, not by dragging on the board.\n- Articles published before Editorial Planner was enabled aren't on the calendar.\n- If someone saves a scheduled article at the very moment you drag it, the newer version is scheduled. You are told, so you can check it. Closing that gap needs [a change in Teme](https://github.com/temecms/teme/issues/1760).\n- The planner shows up to 600 drafts and articles in review, and 600 scheduled ones. It says so when some are left out.\n\nWhat is planned next is in the [issues](https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues).\n\n## Support\n\nReport a problem or ask for a feature in the plugin's [issues](https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues). Report a security problem [privately](https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/security), never in an issue.\n\n## Licence\n\nGPL-2.0-or-later. See [LICENSE](https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/blob/v0.2.2/LICENSE).\n",
+    "changelog": "## 0.2.2 - 2026-12-26\n\nThe first tagged release. Security fixes. Run the plugin's waiting migration after updating.\n\n- The calendar shows other people a published article's public title, never the title of an edit that isn't out yet.\n- When an article is saved at the very moment its scheduled day is moved, the person moving it is told that the newer version is now scheduled.\n- Articles published before this version show only to people who can edit them or are assigned to them, until they are published or updated again.\n\n## 0.2.1 - 2026-12-25\n\nSecurity fixes. Run the plugin's waiting migration after updating.\n\n- Dragging a scheduled article no longer puts live changes made after it was scheduled. It is refused, and the article has to be rescheduled in the editor.\n- The brief, assignee and note count of a published article are no longer sent to people who can't edit it and aren't assigned to it.\n- A private published article no longer shows on the calendar of people who can't open it.\n\n## 0.2.0 - 2026-12-24\n\n- Statuses of your own: make, rename, colour, reorder and delete them. They replace the four fixed stages.\n- Drag a draft between statuses on the board, or choose one in its side panel or in the editor.\n- A \"Planner status\" column in the content lists.\n- A new permission, \"Manage planner statuses\", which editors hold.\n\n## 0.1.0 - 2026-12-24\n\nFirst version: calendar, board, My work, assignments with briefs, private notes, four editorial stages, an editor panel and two list columns.\n",
+    "screenshots": [
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/1434648c5b412615.png",
+            "caption": "A month of published, scheduled and planned articles. Drag one to another day."
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/0cf8774226d5b94b.png",
+            "caption": "Unpublished articles by status. Drag a draft from one status to the next."
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/6617abcc5475b82e.png",
+            "caption": "An article's plan: its status, who is on it, its day, its brief and private notes."
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/af1b40367892e3f0.png",
+            "caption": "Make, rename, colour, reorder and delete the statuses your drafts go through."
+        }
+    ],
+    "capabilities": [
+        {
+            "key": "admin.code",
+            "words": "admin.code"
+        },
+        {
+            "key": "content.read",
+            "words": "Read your posts, pages and other content, including drafts"
+        },
+        {
+            "key": "content.write",
+            "words": "content.write"
+        },
+        {
+            "key": "people.read",
+            "words": "people.read"
+        },
+        {
+            "key": "notices.send",
+            "words": "notices.send"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues",
+        "docs": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner#readme",
+        "support": null,
+        "security": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/security"
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 11,
+    "releases": [
+        {
+            "version": "0.2.2",
+            "date": "2026-12-26",
+            "works_with": [
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/editorial-planner/zipball/93f61461f9c8e76aa38e0e8355b785dea4561a5b",
+                "sha256": "bbc611d154471e1cc30188d4c3dd577828eca20695f8f70c8537f453eaad1936"
+            },
+            "held": false
+        }
+    ]
+}

@@ -1,13 +1,49 @@
 {
     "format": 1,
-    "sequence": 26,
-    "generated": "2026-12-26T16:41:44Z",
-    "expires": "2027-01-09T16:41:44Z",
+    "sequence": 27,
+    "generated": "2026-12-26T16:57:26Z",
+    "expires": "2027-01-09T16:57:26Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "85408634a5796c17a27cd71c954b7226770545659cdcd53922ba7ef9778ea329"
+        "sha256": "6ace716b98c8edf36c0805494b4b3b32fc14656a9656e5b5a85a7b37e205134d"
     },
     "packages": [
+        {
+            "name": "krafty-sprouts/adplacr",
+            "kind": "plugin",
+            "categories": [
+                "analytics"
+            ],
+            "picked": false,
+            "label": "Ad Placr",
+            "summary": "Places your ad code inside articles, at the paragraph or heading you choose.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.2.0",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": null,
+            "detail": "packages/krafty-sprouts/adplacr.json",
+            "detail_sha256": "c91e360df0dff1882599fb9daa08cfe015e7bf48d8db973623cefa2556b0248d"
+        },
         {
             "name": "krafty-sprouts/apple-news",
             "kind": "plugin",
@@ -44,6 +80,59 @@
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/bd3f98d43cc7b7bf.png",
             "detail": "packages/krafty-sprouts/apple-news.json",
             "detail_sha256": "d8ad74a236c24c469c87d830cd74e026ac994cc72392aa0fe52fbb7752f76a9d"
+        },
+        {
+            "name": "krafty-sprouts/editorial-planner",
+            "kind": "plugin",
+            "categories": [
+                "content"
+            ],
+            "picked": false,
+            "label": "Editorial Planner",
+            "summary": "Plan articles as a team: a calendar, a board, assignments, private notes and statuses of your own.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.2.2",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/28eca4cb076310d1.png",
+            "detail": "packages/krafty-sprouts/editorial-planner.json",
+            "detail_sha256": "63e726806f74494c4396fa69332e639ef222857a4e6629ab545066be16ee3aed"
         },
         {
             "name": "krafty-sprouts/sharely",
@@ -118,6 +207,46 @@
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.1.0/afb7cb1d7bfa2b74.png",
             "detail": "packages/krafty-sprouts/sharely.json",
             "detail_sha256": "5c678745ff3f6b5cd10a3cc7015ddd71f6fb177259e9cffe77f38ef2942fcfdd"
+        },
+        {
+            "name": "krafty-sprouts/smart-image-matcher",
+            "kind": "plugin",
+            "categories": [
+                "media"
+            ],
+            "picked": false,
+            "label": "Smart Image Matcher",
+            "summary": "Sets an article's featured image from a picture named after it. It knows the pictures you add while it is on, and never replaces a featured image.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "1.0.1",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/smart-image-matcher/1.0.1/279f166d9c76ccaa.png",
+            "detail": "packages/krafty-sprouts/smart-image-matcher.json",
+            "detail_sha256": "4e8b62fa6ee960bd9ed8e73731751ea32d07d6fccb4185d52856155c10e33409"
         },
         {
             "name": "krafty-sprouts/telema-for-teme",

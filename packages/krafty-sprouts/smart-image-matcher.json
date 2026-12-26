@@ -1,0 +1,102 @@
+{
+    "name": "krafty-sprouts/smart-image-matcher",
+    "kind": "plugin",
+    "categories": [
+        "media"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme",
+    "label": "Smart Image Matcher",
+    "summary": "Sets an article's featured image from a picture named after it. It knows the pictures you add while it is on, and never replaces a featured image.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "1.0.1",
+    "updated": "2026-12-26",
+    "listed": "2026-12-26",
+    "works_with": [
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/smart-image-matcher/1.0.1/279f166d9c76ccaa.png",
+    "readme": "Smart Image Matcher sets an article's featured image from a picture named after it. Upload `red-fox-diet.jpg`, and it becomes the featured image of the article at `/red-fox-diet/`.\n\n**It knows only the pictures you add while it is on.** Teme doesn't let a plugin search the pictures already in your library yet ([temecms/teme#1411](https://github.com/temecms/teme/issues/1411)).\n\n## Features\n\n- **Matches by name.** The picture's filename is the article's address. Nothing to tag, and nothing to pick.\n- **Works in either order.** Add the picture first or write the article first.\n- **Ignores what doesn't matter.** Capitals, years and seasons, picture sizes, and the number of a second copy don't count.\n- **Sets only what it's sure of.** A name that is only close is left alone.\n- **Keeps your choices.** It never replaces a featured image, and never sets a picture again once you take it off.\n- **Keeps out of your way.** It changes only articles and pictures nobody has touched for 15 minutes, never one you have open.\n- **Never publishes your edits.** An article with edits waiting gets its picture in the draft, and it goes live when you publish.\n\n## What matches\n\n| Article's address | Picture | Result |\n|---|---|---|\n| `red-fox-diet` | `Red-Fox-Diet.jpg` | Set |\n| `red-fox-diet` | `red-fox-diet-2.jpg` | Set, when there is no exact one |\n| `deer-season-in-ohio-2026-27` | `deer-season-in-ohio-2025-26.jpg` | Set |\n| `red-fox-diet` | `red-fox.jpg` | Left alone |\n| `gifts-for-kids-8-10` | `gifts-for-kids-11-12.jpg` | Left alone |\n\n## Requirements\n\n- Teme 2.12 or later.\n- Teme's scheduler and queue running, as they do on every normal Teme site.\n\n## Install\n\n1. In Teme, open **Plugins › Add plugin**.\n2. Find **Smart Image Matcher** and add it.\n3. Turn it on, and agree to what it asks for.\n\n## Usage\n\n1. Name the picture after the article's address. For `/red-fox-diet/`, name it `red-fox-diet.jpg`.\n2. Upload it to your media library.\n3. Leave the article and the picture alone. The plugin looks every 15 minutes, so the picture is set within about half an hour.\n\nTo see what it did, open **Tools › Jobs** and look for \"Set featured images from new pictures\".\n\n## Configuration\n\nOpen Smart Image Matcher from its row in **Plugins**.\n\n| Setting | What it does | At first |\n|---|---|---|\n| Content types | Which content gets featured images | Posts |\n| Update published articles straight away | Off, a published article's new picture waits in its draft | On |\n| Filenames never to use | Pictures to leave out, one a line, such as `logo.png` | None |\n\n## What it can access\n\n| It asks to | Why |\n|---|---|\n| Read your content | To know each article's address, and whether it has a featured image |\n| Change your content | To set the featured image |\n| Read your media | To learn the name of each picture you add |\n| Run jobs | To do the work in the background |\n\nIt acts as the administrator who turned it on. Nothing leaves your site. It keeps two tables, one of picture names and one of article addresses, and removing the plugin's data deletes both.\n\n## Not yet\n\n- **Pictures already in your library** wait for [temecms/teme#1411](https://github.com/temecms/teme/issues/1411).\n- **Scheduled articles** are left alone until [temecms/teme#1417](https://github.com/temecms/teme/issues/1417).\n- **Pictures under headings, a review list and matching with AI** are planned for a later version.\n\n## Problems\n\n**The picture wasn't set.** Check that:\n\n- the filename is the article's address, not only part of it;\n- the picture was added after you turned the plugin on;\n- the article has no featured image, isn't scheduled, and doesn't already show the picture in its text;\n- half an hour has passed since you last saved the article.\n\n**You took the picture off and want it back.** Set it by hand. The plugin won't set the same picture on that article again.\n\n## Support\n\n[Report a problem or suggest something](https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/issues).\n\n## Licence\n\nGPL-2.0-or-later. Made by [Krafty Sprouts Media, LLC](https://kraftysprouts.com).\n",
+    "changelog": "All notable changes to this package are documented in this file.\n\nThe format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [1.0.1] - 26/12/2026\n\n### Changed\n\n- The README says what matches, how to use the plugin, what it can access, and what to check when a picture wasn't set. The plugin itself is unchanged.\n\n## [1.0.0] - 26/12/2026\n\n### Added\n\n- An article's featured image is set from a picture with the article's name, for pictures added while the plugin is on.\n- Years, seasons, sizes and second copies in a filename are ignored.\n- Settings for content types, published articles, and filenames never to use.\n",
+    "screenshots": [],
+    "capabilities": [
+        {
+            "key": "content.read",
+            "words": "Read your posts, pages and other content, including drafts"
+        },
+        {
+            "key": "content.write",
+            "words": "content.write"
+        },
+        {
+            "key": "media.read",
+            "words": "Read the media library"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/issues",
+        "docs": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme#readme",
+        "support": null,
+        "security": null
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 0,
+    "releases": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-26",
+            "works_with": [
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/zipball/870257507a622c31a0e0e142d3631767fa752039",
+                "sha256": "7702b596cd7d36f9c4d3a7e05e39f8aee6c23de3ed411184e9a07ef63731c7a4"
+            },
+            "held": false
+        }
+    ]
+}

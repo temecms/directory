@@ -1,0 +1,90 @@
+{
+    "name": "krafty-sprouts/adplacr",
+    "kind": "plugin",
+    "categories": [
+        "analytics"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr",
+    "label": "Ad Placr",
+    "summary": "Places your ad code inside articles, at the paragraph or heading you choose.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "0.2.0",
+    "updated": "2026-12-26",
+    "listed": "2026-12-26",
+    "works_with": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": null,
+    "readme": "Places your ad code inside your articles, at the paragraph or heading you choose, with rules for where and when each ad shows.\n\n**This is an early version.** Before you use it, know that:\n\n- it places ads inside articles only, not in the header, footer, sidebar or lists of articles;\n- it has five ad slots;\n- it can count impressions and clicks, but has no screen to show the counts yet;\n- its tests run on a real Teme site with made-up ad code. It hasn't been tried with a live ad network yet, so start with one ad and check it on an article.\n\n## Features\n\n- **Eight places in an article:** before or after a paragraph, every few paragraphs, before or after a heading, near the end, and before or after the whole article.\n- **Separate code for phones,** swapped by screen width, so cached pages stay right for everyone.\n- **Choice of devices:** desktop, tablet, mobile, or any mix.\n- **Two versions of an ad,** each with a weight. Teme keeps a drawn page in its cache, so the version changes when the page is drawn again, not for each visitor.\n- **Rules:** content types, categories and tags, languages, and a start and end time.\n- **Alignment:** left, center, right, or as the ad code sets it.\n- **Off for one article:** Teme's own **No inserted content** field hides every ad there.\n- **Optional counts** of impressions and clicks, as daily totals.\n\n## Install\n\nAd Placr needs Teme 3.1 or later (plugin kit 1.36).\n\n1. Open **Plugins › Add plugin**, find Ad Placr in the directory and install it.\n2. Turn it on under **Plugins** and agree to what it asks for:\n   - to place content in your articles, for the ads;\n   - to answer public addresses, for counting impressions and clicks;\n   - to run background jobs, for removing old counts.\n\n## Usage\n\n1. Under **Plugins**, open Ad Placr and choose **Settings**.\n2. For **Ad 1**, set the status to **Active**, choose where it appears, and paste the ad code from your ad network.\n3. Save.\n4. Under the ad code, allow the websites the ad loads from, and approve any script written inside the code. You need permission to change site code, and Teme asks for your password.\n5. Open an article and check that the ad shows.\n\n**Until you do step 4, browsers may block the ad.** Teme lets an ad load only from websites you have allowed, and removes any script nobody has approved. If you change a script, even by one character, approve it again.\n\n### If an ad stays blank\n\nMany ads load more from other websites than their code names. Your browser's console names each website that was blocked; add it in the same box under the ad code. Some networks, AdSense among them, keep changing the websites they use, so some of their ads can stay blocked.\n\n## Configuration\n\nThese settings are for all ads:\n\n| Setting | What it does | At first |\n|---|---|---|\n| Mobile breakpoint | Screens up to this width get the mobile ad code | 782 px |\n| Tablet breakpoint | Screens between the two widths count as tablets | 1024 px |\n| Count impressions and clicks | Turns the counts on | Off |\n| Keep statistics for | Days before old counts are removed | 90 days |\n\n**Statistics key** can stay empty. Teme asks for one, and Ad Placr doesn't use it.\n\nEach ad has its own rules. Leave a rule empty and it limits nothing:\n\n| Rule | What to write |\n|---|---|\n| Content types | `post, page` |\n| Categories and tags | `category:` or `tag:` and the term's ID, separated by commas |\n| Languages | `en, fr` |\n| Start and end | `2026-12-01 09:00`, in your site's time zone |\n\nA page already in Teme's cache can keep an ad a little past its end time, until the page is drawn again.\n\n## Privacy\n\nWith counting off, which is how it starts, Ad Placr collects nothing. With it on, your own site keeps a daily total for each ad: no cookies, no visitor's address and nothing about who saw the ad.\n\nThe ads themselves come from your ad network, which may set cookies and collect data. Say so in your privacy policy, and ask for consent where the law requires it.\n\n## Coming from WordPress\n\nAd Placr is also a WordPress plugin. This version is written for Teme and doesn't import its ads: copy each ad's code across. [FEATURES.md](https://github.com/Krafty-Sprouts-Media-LLC/adplacr/blob/v0.2.0/FEATURES.md) compares the two, feature by feature.\n\n## Support\n\nQuestions and faults: [the plugin's issues](https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues). What changed in each version is in the [changelog](https://github.com/Krafty-Sprouts-Media-LLC/adplacr/blob/v0.2.0/CHANGELOG.md).\n\n## Licence\n\nGPL-2.0-or-later. See [LICENSE](https://github.com/Krafty-Sprouts-Media-LLC/adplacr/blob/v0.2.0/LICENSE).\n",
+    "changelog": "Each version's changes, newest first.\n\n## 0.2.0 — 2026-12-26\n\nThe first public release.\n\n### Ad approvals\n\n- Each ad code box now has Teme's own approval controls under it. A person who may change site code allows the websites an ad loads from, and approves scripts written inside the ad code, such as AdSense's.\n- **After updating:** ads saved with 0.1.0 need approving once. Until then their inline scripts are removed, and browsers may block what they load from other websites.\n- Needs Teme 3.1 or later, plugin kit 1.36 (it asked for Teme 1.0 before). Tested on Teme 4.0.0.\n\n### Tests and developer scripts\n\n- `dev/test.ps1` runs the tests from the Teme site this folder sits in, on a database of their own, `adplacr_test`. It stops if the site's configuration is cached or any other database would be used.\n- The tests match today's Teme: they report Teme 4.0.0, and cover the approval of an ad's website and script.\n- Removed the Docker database stack, the script that served a separate test site and the one that reset a test administrator's password.\n\n### Repository and documentation\n\n- The plugin's repository is now `Krafty-Sprouts-Media-LLC/adplacr`; it was `teme-adplacr`.\n- The guides describe the new test setup, the approvals and the Teme versions the plugin works with.\n- Added a README, the licence and this changelog. The download holds only what a site runs.\n\n## 0.1.0 — 2026-11-16, never released\n\nFirst version, from the WordPress plugin Ad Placr.\n\n- Up to five ads inside articles: after or before a paragraph, before or after the article, every few paragraphs, beside a heading, or near the end.\n- Separate mobile code, a choice of devices, and alignment.\n- Two weighted versions of each ad.\n- Rules by content type, language, category or tag, and start and end time.\n- Optional daily counts of impressions and clicks, with no visitor data, removed after a set time.\n",
+    "screenshots": [],
+    "capabilities": [
+        {
+            "key": "content.insert",
+            "words": "content.insert"
+        },
+        {
+            "key": "routes.public",
+            "words": "routes.public"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+        "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+        "support": null,
+        "security": null
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 0,
+    "releases": [
+        {
+            "version": "0.2.0",
+            "date": "2026-12-26",
+            "works_with": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/12330f7f1fbf8bf861909ab9b400a751be8239f9",
+                "sha256": "8b21ec523361ad19386bd16f0311d7585bda1ebae6748a3ab5073629f2c43da8"
+            },
+            "held": false
+        }
+    ]
+}

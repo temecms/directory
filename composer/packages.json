@@ -1,5 +1,46 @@
 {
     "packages": {
+        "krafty-sprouts/adplacr": {
+            "0.2.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.2.0",
+                "version_normalized": "0.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/12330f7f1fbf8bf861909ab9b400a751be8239f9",
+                    "reference": "12330f7f1fbf8bf861909ab9b400a751be8239f9",
+                    "shasum": "ca094860b1f46e5f9bdeb979be582fb99ed37d21"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "12330f7f1fbf8bf861909ab9b400a751be8239f9"
+                },
+                "time": "2026-12-26T16:16:11Z"
+            }
+        },
         "krafty-sprouts/apple-news": {
             "0.1.0": {
                 "name": "krafty-sprouts/apple-news",
@@ -42,6 +83,48 @@
                 "time": "2026-12-26T06:50:20Z"
             }
         },
+        "krafty-sprouts/editorial-planner": {
+            "0.2.2": {
+                "name": "krafty-sprouts/editorial-planner",
+                "type": "teme-plugin",
+                "description": "Plan articles as a team: a calendar, a board, assignments, private notes and statuses of your own.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\EditorialPlanner\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/security"
+                },
+                "version": "0.2.2",
+                "version_normalized": "0.2.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/editorial-planner/zipball/93f61461f9c8e76aa38e0e8355b785dea4561a5b",
+                    "reference": "93f61461f9c8e76aa38e0e8355b785dea4561a5b",
+                    "shasum": "8b71086887efafb2b335df20019e69bfe9be5e13"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner.git",
+                    "reference": "93f61461f9c8e76aa38e0e8355b785dea4561a5b"
+                },
+                "time": "2026-12-26T16:21:33Z"
+            }
+        },
         "krafty-sprouts/sharely": {
             "1.1.0": {
                 "name": "krafty-sprouts/sharely",
@@ -80,6 +163,47 @@
                     "reference": "c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e"
                 },
                 "time": "2026-11-22T09:02:53Z"
+            }
+        },
+        "krafty-sprouts/smart-image-matcher": {
+            "1.0.1": {
+                "name": "krafty-sprouts/smart-image-matcher",
+                "type": "teme-plugin",
+                "description": "Smart Image Matcher for Teme: sets an article's featured image from a picture named after it.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.34"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\SmartImageMatcher\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme#readme"
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/zipball/870257507a622c31a0e0e142d3631767fa752039",
+                    "reference": "870257507a622c31a0e0e142d3631767fa752039",
+                    "shasum": "790f4ac069ff6a4edde225854d033c64c639763c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme.git",
+                    "reference": "870257507a622c31a0e0e142d3631767fa752039"
+                },
+                "time": "2026-12-26T16:12:04Z"
             }
         },
         "krafty-sprouts/telema-for-teme": {
