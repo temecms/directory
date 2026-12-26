@@ -1,0 +1,6 @@
+{
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news",
+    "kind": "plugin",
+    "categories": ["integrations", "content"],
+    "picked": false
+}
