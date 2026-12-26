@@ -125,6 +125,89 @@
                 "time": "2026-12-26T16:21:33Z"
             }
         },
+        "krafty-sprouts/listing-cards": {
+            "0.2.1": {
+                "name": "krafty-sprouts/listing-cards",
+                "description": "Cards in your articles for App Store apps and wordpress.org plugins and themes, with their rating, price and a store button, kept fresh in the background.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.29"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ListingCards\\": "src/"
+                    }
+                },
+                "version": "0.2.1",
+                "version_normalized": "0.2.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/listing-cards/zipball/1b761482c8b27fc195be8b9fe2574fd3613ce157",
+                    "reference": "1b761482c8b27fc195be8b9fe2574fd3613ce157",
+                    "shasum": "cf43b42f1ecbcc532eca7de800db30f7c825056d"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards.git",
+                    "reference": "1b761482c8b27fc195be8b9fe2574fd3613ce157"
+                },
+                "time": "2026-12-26T16:25:09Z"
+            }
+        },
+        "krafty-sprouts/schedulely": {
+            "0.1.0": {
+                "name": "krafty-sprouts/schedulely",
+                "type": "teme-plugin",
+                "description": "Schedulely for Teme: give waiting drafts publish times across future days.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Schedulely\\": "src/"
+                    }
+                },
+                "version": "0.1.0",
+                "version_normalized": "0.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/schedulely-for-teme/zipball/90c973584e2d8daa3cf477d9ab7df38521625e1e",
+                    "reference": "90c973584e2d8daa3cf477d9ab7df38521625e1e",
+                    "shasum": "ee8a24478e1389f31833f06ce8f3fb091f3868ae"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme.git",
+                    "reference": "90c973584e2d8daa3cf477d9ab7df38521625e1e"
+                },
+                "time": "2026-12-26T16:26:55Z"
+            }
+        },
         "krafty-sprouts/sharely": {
             "1.1.0": {
                 "name": "krafty-sprouts/sharely",

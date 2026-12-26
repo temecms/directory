@@ -1,0 +1,127 @@
+{
+    "name": "krafty-sprouts/listing-cards",
+    "kind": "plugin",
+    "categories": [
+        "content"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards",
+    "label": "Listing Cards",
+    "summary": "Cards in your articles for App Store apps and wordpress.org plugins and themes: icon, name, developer, rating, price and a button to the store. Paste the store link; the details are fetched in the background and refreshed daily. Early version: Google Play isn’t in yet.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "0.2.1",
+    "updated": "2026-12-26",
+    "listed": "2026-12-26",
+    "works_with": [
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/b397ed684ab5ff82.png",
+    "readme": "Cards in your articles for apps, plugins and themes, with the facts readers look for and a button to the store. Made for reviews and \"best of\" lists.\n\nPaste a store link. Listing Cards fetches the name, icon, developer, rating and price in the background, and refreshes them every day.\n\n**This is an early version.** Before you use it, know that:\n\n- it reads the **App Store** and **wordpress.org** (plugins and themes). Google Play isn't in yet ([#4](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/4));\n- a card holds **one** store link, so an app on both iPhone and Android needs two cards ([#1](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/1));\n- the card's design is going to change ([#2](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/2)).\n\n![Three cards in an article](https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/83e0f3dc12cc8ca4.jpg)\n\n## Features\n\n- **A card from a link.** No IDs to look up and no details to copy by hand.\n- **Two styles.** Compact shows the essentials. Full adds the store's summary, and up to three screenshots when the store has them.\n- **Your theme's look.** The card takes its colours and fonts from your theme, and stacks in a narrow column or on a phone.\n- **Pages never wait for a store.** Details are fetched by background jobs. When a store is down, the card keeps showing the last details it had.\n- **Honest when an app is gone.** If the store drops it, the card says \"No longer available\" instead of showing the button.\n- **One list of everything.** The plugin's own page in the admin shows each listing's rating, status, last fetch and how many articles use it.\n\n## What it reads\n\n| Store | Links it knows | What it shows |\n|---|---|---|\n| App Store | `apps.apple.com/…/id123456789`, and older `itunes.apple.com` links | Name, icon, developer, rating, price, category, summary, screenshots |\n| wordpress.org plugins | `wordpress.org/plugins/name/` | Name, icon, developer, rating, installs, summary, screenshots |\n| wordpress.org themes | `wordpress.org/themes/name/` | Name, picture, developer, rating, summary |\n\nLinks work with or without `https://`, and so do wordpress.org's language sites, such as `de.wordpress.org`.\n\n## Install\n\nYou need the plugin kit (`teme/contracts`) 1.29 or later, which comes with Teme 2.6 and later.\n\n1. Open **Plugins › Add plugin**, find **Listing Cards** in the **Directory** tab, and install it.\n2. Enable it under **Plugins** and agree to what it asks for.\n\nIt asks to:\n\n- **read your content**, to find the cards in your articles;\n- **add content to your pages**, to draw the cards;\n- **run background jobs**, to fetch and refresh listings;\n- **reach `api.wordpress.org` and `itunes.apple.com`**, where the details come from.\n\n## Usage\n\n**Add a card.** In the editor, type `/store` and choose **Store listing**. Paste the store link, and choose **Full** if you want the summary and screenshots. The button's words can be yours: leave them empty for the store's own, such as \"View on App Store\".\n\n![Filling in a card in the editor](https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/767ebbd5b3b846a5.jpg)\n\n**Publish.** The details are fetched when the article is published. Until then, and in a preview, the card is a plain link to the store.\n\n**See every listing.** Open **Listing Cards** in the admin. You can add a listing there before you need it, refresh one or all of them, and delete one that no article uses. Editors and administrators can open this page.\n\n![The list of every listing](https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/fcd7b16f6c8379fc.jpg)\n\n## Settings\n\nUnder **Listing Cards › Settings**:\n\n| Setting | What it does | At first |\n|---|---|---|\n| Store country | The App Store country that prices, names and availability come from: 14 to choose from | United States |\n| Open store links in a new tab | Whether the button opens a new tab | On |\n\n## Privacy\n\n- **What it keeps:** the public details of each listing, and which published articles show it, in two tables of its own. Nothing about your readers.\n- **What it sends:** the ID of each app, plugin or theme, to the store it belongs to, from your server.\n- **What your readers' browsers load:** icons and screenshots come straight from Apple's and wordpress.org's image servers, so those servers see the reader's address, as they do for any picture hosted elsewhere.\n- **Removing it:** disable the plugin, then choose **Remove data** on its row in **Plugins** to delete both tables.\n\n## What's next\n\n[Google Play](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/4), [several stores in one card](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/1), [a new design](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/2), and [turning WP AppBox and WP Plugin Info Card content into cards](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues/3) when a site moves from WordPress.\n\n## Support\n\nQuestions and faults: [the plugin's issues](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues). What changed in each version is in the [changelog](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/blob/v0.2.1/CHANGELOG.md).\n\n## Licence\n\nGPL-2.0-or-later: see [LICENSE](https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/blob/v0.2.1/LICENSE). What it does was modelled on the WordPress plugins WP AppBox and WP Plugin Info Card; none of their code is used.\n\nNot made by Apple or WordPress, and not affiliated with them. App Store is a trademark of Apple Inc.\n",
+    "changelog": "## 0.2.1 — 2026-12-26\n\n- Fixed: on some themes the button's words had the same colour as the button, so nobody could read them, and the name had a gap above it.\n- Ready for Teme's directory: a licence file, an icon, screenshots, and a README that says what the plugin can't do yet.\n- The card is filled in inside the article, where its link belongs, and no longer in the side panel too.\n- It needs the plugin kit 1.29 or later (Teme 2.6 or later), where a card can choose that.\n- The Store language setting is gone: it did nothing. It comes back with Google Play.\n\n## 0.2.0 — 2026-12-11\n\n- **App Store** listings: paste an `apps.apple.com` (or `itunes.apple.com`) app link into a Store listing card or the Store listings page. The plugin reads the app from Apple's lookup in the site's store country (Settings › Store country), with its price, category, rating and screenshots.\n- The card lays itself out by the width of its column, not only the screen's, so it fits sidebars and narrow themes. Buttons show an outward arrow and a focus ring; the \"no longer available\" notice is a badge.\n- `tools/demo.php` draws every card state into the workshop's demo page.\n\n## 0.1.0 — 2026-12-11\n\n- The **Store listing** card for articles: paste a wordpress.org plugin or theme link and the card shows its icon, name, developer, rating, price or installs, and a button to the store. Compact and full styles; a listing removed from the store says so instead of offering the button.\n- Publishing an article adds its links to the listing library and fetches them in the background; restoring it from the trash does too. Listings refresh daily.\n- **Store listings** in the admin: every listing, its status, last fetch and where it's used, with Add, Refresh now, Refresh all and Delete.\n- The card takes the theme's own accent, rule and muted colours.\n",
+    "screenshots": [
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/83e0f3dc12cc8ca4.jpg",
+            "caption": "Cards in an article: a plugin, a theme in the full style, and an App Store app."
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/767ebbd5b3b846a5.jpg",
+            "caption": "Adding a card in the editor: paste the store link and choose a style."
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/fcd7b16f6c8379fc.jpg",
+            "caption": "Every listing, with its rating, status, last fetch and how many articles use it."
+        }
+    ],
+    "capabilities": [
+        {
+            "key": "content.read",
+            "words": "Read your posts, pages and other content, including drafts"
+        },
+        {
+            "key": "pages.insert",
+            "words": "pages.insert"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        },
+        {
+            "key": "http",
+            "words": "Connect to services outside this site: api.wordpress.org, itunes.apple.com"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues",
+        "docs": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards#readme",
+        "support": null,
+        "security": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/security"
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 4,
+    "releases": [
+        {
+            "version": "0.2.1",
+            "date": "2026-12-26",
+            "works_with": [
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/listing-cards/zipball/1b761482c8b27fc195be8b9fe2574fd3613ce157",
+                "sha256": "8bf2528f68da160e5f33635ebbe876d25aec630ab8e2bfcae4c1012a9ea7e3e4"
+            },
+            "held": false
+        }
+    ]
+}

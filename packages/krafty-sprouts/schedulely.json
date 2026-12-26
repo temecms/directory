@@ -1,0 +1,114 @@
+{
+    "name": "krafty-sprouts/schedulely",
+    "kind": "plugin",
+    "categories": [
+        "content"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme",
+    "label": "Schedulely",
+    "summary": "Gives your waiting drafts publish times: as many a day as you choose, on the weekdays and in the hours you choose.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "0.1.0",
+    "updated": "2026-12-26",
+    "listed": "2026-12-26",
+    "works_with": [
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/schedulely/0.1.0/28e67440f941389b.png",
+    "readme": "Schedulely gives your waiting drafts publish times. Choose how many items go live a day, on which weekdays and between which hours, and it spreads the queue over the coming days for you.\n\n## Features\n\n- **Your own rhythm.** Set the number of items a day, the weekdays, the hours, and the smallest gap between two items. The hours may run past midnight.\n- **Three ways to place items.** Random looks most natural, Sequential spaces items evenly, and Hybrid picks a random moment inside even slots.\n- **Fills gaps first.** If the last scheduled day isn't full yet, new items go there before a new day starts.\n- **Drafts or items in review,** for the content types you choose. Drafts that were waiting before you installed Schedulely count too.\n- **Keeps a series apart.** \"Best pizza in Texas\" and \"Best pizza in Ohio\" don't have to go out one after the other. Schedulely can space them by their titles, or ask the AI model your site uses.\n- **US time zones.** An item about a US state can go live while people there are awake.\n- **By hand or on its own.** Press a button, or let it run every hour, 6 hours, 12 hours, day or week.\n- **Preview.** See example times for the first items before anything is scheduled.\n- **An overview.** What is waiting, what is scheduled, how far ahead the schedule reaches, and a log of every finished run.\n\nItems a visitor sent through a public form are never scheduled. They wait for a person to read them.\n\n## Requirements\n\n- Teme 2.8.0 or later.\n- Teme's queue workers and scheduler running, as for Teme's own background work.\n- For AI ordering only: an AI connection in **Settings › AI**.\n\n## Install\n\n1. In **Plugins**, choose to add a plugin, find **Schedulely** in Teme's directory and install it.\n2. Turn it on and agree to what it asks for. Automatic runs act for the administrator who turned it on.\n\nFrom the command line, name that administrator:\n\n```sh\nphp artisan teme:plugins:enable krafty-sprouts/schedulely --agree --as=admin@example.com\n```\n\n## Usage\n\nOpen **Schedulely** from **Plugins**. Before Teme 4, it is under **Tools**.\n\n1. In **Settings**, choose your hours, weekdays and items a day.\n2. On **Overview**, press **Preview publish times**. Example times appear in **Tools › Jobs**, and nothing is scheduled.\n3. Press **Schedule the queue now**. Each waiting item gets a publish time, and Teme publishes it then.\n\nTo change one item afterwards, open it in the editor as usual. Administrators and editors can use Schedulely; an administrator can change its settings.\n\n## Configuration\n\n| Section | What you choose |\n|---|---|\n| Schedule | Items a day, opening and closing time, smallest gap, weekdays, how items are placed, and how soon from now the first may go out |\n| Queue | Drafts or items in review, the content types, the most items a run takes, and how often it reports progress |\n| Ordering | Spacing a series apart, by title or with AI, US time zones, or a shuffle |\n| Automation | Whether it runs on its own, and how often |\n\nAutomatic running is off until you turn it on. Spacing a series apart happens only when you start a run yourself; automatic runs shuffle the queue or take the oldest first.\n\nIf the hours are too short for the items a day you asked for, Schedulely says so and suggests what to change.\n\n## Permissions\n\n| Schedulely asks to | Because |\n|---|---|\n| Read content | It lists the items that wait and the ones already scheduled |\n| Write content | It gives items their publish times. It never changes their words |\n| Run background jobs | A long queue is scheduled in the background |\n| Use AI | Only for AI ordering, and only when you choose it |\n| Send notices | It tells the administrator it runs for how an automatic run went |\n\nSchedulely can do only what the person it acts for may do.\n\n## Privacy\n\nSchedulely contacts no service of its own. If you choose AI ordering, a run you start sends the waiting items' titles, in a shortened form and never their text, to the AI model your site uses. If AI can't answer, Schedulely orders the queue itself.\n\nIt keeps one table, the log of its runs: when each ran, how many items it scheduled, and the result.\n\n## Support\n\nReport a problem or ask for a feature in [the issue list](https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/issues). What changed in each version is in the [changelog](https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/blob/v0.1.0/CHANGELOG.md).\n\n## Licence\n\nCopyright © 2026 Krafty Sprouts Media, LLC. Released under the [GNU General Public License](https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/blob/v0.1.0/LICENSE), version 2 or later.\n",
+    "changelog": "## 0.1.0 (2026-12-26)\n\nThe first release.\n\n- Gives waiting drafts, or items in review, publish times by items a day, weekdays, hours and smallest gap, at random, evenly spaced, or both.\n- Runs when you press a button, or on its own every hour, 6 hours, 12 hours, day or week.\n- Previews the times it would choose without scheduling anything.\n- Spaces a series apart by title or with the site's AI model, and can publish items about a US state while people there are awake.\n- Shows what is waiting and scheduled, how far ahead the schedule reaches, and a log of finished runs.\n- Never schedules items a visitor sent through a public form.\n- Needs Teme 2.8.0 or later (plugin kit 1.30).\n",
+    "screenshots": [],
+    "capabilities": [
+        {
+            "key": "content.read",
+            "words": "Read your posts, pages and other content, including drafts"
+        },
+        {
+            "key": "content.write",
+            "words": "content.write"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        },
+        {
+            "key": "ai",
+            "words": "ai"
+        },
+        {
+            "key": "notices.send",
+            "words": "notices.send"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/issues",
+        "docs": null,
+        "support": null,
+        "security": null
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 0,
+    "releases": [
+        {
+            "version": "0.1.0",
+            "date": "2026-12-26",
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/schedulely-for-teme/zipball/90c973584e2d8daa3cf477d9ab7df38521625e1e",
+                "sha256": "3c68bde325405eb9621de7522bf97f39de79213fe288416dff26ddfcc9f79f1a"
+            },
+            "held": false
+        }
+    ]
+}

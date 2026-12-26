@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 27,
-    "generated": "2026-12-26T16:57:26Z",
-    "expires": "2027-01-09T16:57:26Z",
+    "sequence": 28,
+    "generated": "2026-12-26T17:11:10Z",
+    "expires": "2027-01-09T17:11:10Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "6ace716b98c8edf36c0805494b4b3b32fc14656a9656e5b5a85a7b37e205134d"
+        "sha256": "08bee5c1b02f29d12ac30fe61d65170b0382710c28b22008a8e4323187697fc3"
     },
     "packages": [
         {
@@ -133,6 +133,96 @@
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/28eca4cb076310d1.png",
             "detail": "packages/krafty-sprouts/editorial-planner.json",
             "detail_sha256": "63e726806f74494c4396fa69332e639ef222857a4e6629ab545066be16ee3aed"
+        },
+        {
+            "name": "krafty-sprouts/listing-cards",
+            "kind": "plugin",
+            "categories": [
+                "content"
+            ],
+            "picked": false,
+            "label": "Listing Cards",
+            "summary": "Cards in your articles for App Store apps and wordpress.org plugins and themes: icon, name, developer, rating, price and a button to the store. Paste the store link; the details are fetched in the background and refreshed daily. Early version: Google Play isn’t in yet.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.2.1",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/b397ed684ab5ff82.png",
+            "detail": "packages/krafty-sprouts/listing-cards.json",
+            "detail_sha256": "38ce43ded408835b00a003f81298308856e86eed81518d71235da2a2d2d4babf"
+        },
+        {
+            "name": "krafty-sprouts/schedulely",
+            "kind": "plugin",
+            "categories": [
+                "content"
+            ],
+            "picked": false,
+            "label": "Schedulely",
+            "summary": "Gives your waiting drafts publish times: as many a day as you choose, on the weekdays and in the hours you choose.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.1.0",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/schedulely/0.1.0/28e67440f941389b.png",
+            "detail": "packages/krafty-sprouts/schedulely.json",
+            "detail_sha256": "1817e9df65e14491c5e2b69a3ea9fe4c7afc5d94d45171c83f6e3061f4c7da0a"
         },
         {
             "name": "krafty-sprouts/sharely",
