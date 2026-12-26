@@ -1,13 +1,43 @@
 {
     "format": 1,
-    "sequence": 23,
-    "generated": "2026-12-26T07:02:56Z",
-    "expires": "2027-01-09T07:02:56Z",
+    "sequence": 24,
+    "generated": "2026-12-26T07:17:38Z",
+    "expires": "2027-01-09T07:17:38Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "c9c60382a6418b19681e6256310907c292cb65cf72d2de852d80c96b9db78281"
+        "sha256": "611400f8cbc7a0b74abade85a1c7f88428297b724b4217060ddeac430a813916"
     },
     "packages": [
+        {
+            "name": "krafty-sprouts/apple-news",
+            "kind": "plugin",
+            "categories": [
+                "integrations",
+                "content"
+            ],
+            "picked": false,
+            "label": "Publish to Apple News",
+            "summary": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.1.0",
+            "updated": "2026-12-26",
+            "listed": "2026-12-26",
+            "works_with": [
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/bd3f98d43cc7b7bf.png",
+            "detail": "packages/krafty-sprouts/apple-news.json",
+            "detail_sha256": "73a54b98a80a9c2062c188cd49ed184ec31aa019aac9d2526c32c8b70a1e000b"
+        },
         {
             "name": "krafty-sprouts/sharely",
             "kind": "plugin",

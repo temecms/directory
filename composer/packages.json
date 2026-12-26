@@ -1,5 +1,47 @@
 {
     "packages": {
+        "krafty-sprouts/apple-news": {
+            "0.1.0": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "version": "0.1.0",
+                "version_normalized": "0.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/535471939646230ae9a3d80742e832b182609fdf",
+                    "reference": "535471939646230ae9a3d80742e832b182609fdf",
+                    "shasum": "17e92918d1baab334a7c00cc8edd62ea901f1b3c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news.git",
+                    "reference": "535471939646230ae9a3d80742e832b182609fdf"
+                },
+                "time": "2026-12-26T06:50:20Z"
+            }
+        },
         "krafty-sprouts/sharely": {
             "1.1.0": {
                 "name": "krafty-sprouts/sharely",
