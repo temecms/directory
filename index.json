@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 32,
-    "generated": "2026-12-27T07:03:47Z",
-    "expires": "2027-01-10T07:03:47Z",
+    "sequence": 33,
+    "generated": "2026-12-27T11:12:50Z",
+    "expires": "2027-01-10T11:12:50Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "340901d9db370e07d5dc33de7848117c4b7630075b10e5b20915c885378f0e72"
+        "sha256": "6a535ea1c25b6b9339e5b9f0d438c47fd12233f382d5952c03fce981fc4b21b3"
     },
     "packages": [
         {
@@ -58,8 +58,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.1.0",
-            "updated": "2026-12-26",
+            "latest": "0.1.1",
+            "updated": "2026-12-27",
             "listed": "2026-12-26",
             "works_with": [
                 "3.1",
@@ -77,9 +77,9 @@
                 "4.8",
                 "4.9"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.0/bd3f98d43cc7b7bf.png",
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.1/bd3f98d43cc7b7bf.png",
             "detail": "packages/krafty-sprouts/apple-news.json",
-            "detail_sha256": "d8ad74a236c24c469c87d830cd74e026ac994cc72392aa0fe52fbb7752f76a9d"
+            "detail_sha256": "86c9757dfd7f9ecc2a8a2984287e4be66fb5cf1f33b21c38b8698b4c8aa71e8b"
         },
         {
             "name": "krafty-sprouts/editorial-planner",
@@ -385,6 +385,61 @@
             "icon": null,
             "detail": "packages/krafty-sprouts/telema-for-teme.json",
             "detail_sha256": "f3867698d4d1d986f0f2463dd162957f2a0c180828fe672561c3b9d879e0a874"
+        },
+        {
+            "name": "krafty-sprouts/zenith",
+            "kind": "theme",
+            "categories": [
+                "blog",
+                "magazine"
+            ],
+            "picked": false,
+            "label": "Zenith",
+            "summary": "A bright, friendly theme for blogs and magazines: one large story, then a simple list, with a soft colour for every category.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.4.0",
+            "updated": "2026-12-27",
+            "listed": "2026-12-27",
+            "works_with": [
+                "1.23",
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/7f8c944b6a0e897c.png",
+            "detail": "packages/krafty-sprouts/zenith.json",
+            "detail_sha256": "25f5528d33bf1b09f2bbfa22edeb1d615c988e7bffe77681846c66c03ed5113e"
         },
         {
             "name": "teme/seo",

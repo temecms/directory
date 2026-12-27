@@ -81,6 +81,46 @@
                     "reference": "535471939646230ae9a3d80742e832b182609fdf"
                 },
                 "time": "2026-12-26T06:50:20Z"
+            },
+            "0.1.1": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "version": "0.1.1",
+                "version_normalized": "0.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/e87a805056b2884f879180f19d15cba0a53f1354",
+                    "reference": "e87a805056b2884f879180f19d15cba0a53f1354",
+                    "shasum": "f4737d423ed5ff0e07e9be5ed1b3ae0281c46ead"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news.git",
+                    "reference": "e87a805056b2884f879180f19d15cba0a53f1354"
+                },
+                "time": "2026-12-27T11:05:35Z"
             }
         },
         "krafty-sprouts/editorial-planner": {
@@ -369,6 +409,40 @@
                     "reference": "766e9e56c3e1846d6d58a9cadecbf97d176cd771"
                 },
                 "time": "2026-12-26T15:36:39Z"
+            }
+        },
+        "krafty-sprouts/zenith": {
+            "0.4.0": {
+                "name": "krafty-sprouts/zenith",
+                "description": "Zenith, a bright and friendly theme for Teme: one large story, then a simple list",
+                "type": "teme-theme",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/zenith/issues"
+                },
+                "require": {
+                    "php": "^8.4"
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/zenith/zipball/1207308d132e63a4c310b11af6b25741f04bff1f",
+                    "reference": "1207308d132e63a4c310b11af6b25741f04bff1f",
+                    "shasum": "b9db72be905c9b7fbb8134d08c72268e72ac0e3a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/zenith.git",
+                    "reference": "1207308d132e63a4c310b11af6b25741f04bff1f"
+                },
+                "time": "2026-12-27T09:23:32Z"
             }
         },
         "teme/seo": {

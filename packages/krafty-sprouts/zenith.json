@@ -1,0 +1,139 @@
+{
+    "name": "krafty-sprouts/zenith",
+    "kind": "theme",
+    "categories": [
+        "blog",
+        "magazine"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/zenith",
+    "label": "Zenith",
+    "summary": "A bright, friendly theme for blogs and magazines: one large story, then a simple list, with a soft colour for every category.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "0.4.0",
+    "updated": "2026-12-27",
+    "listed": "2026-12-27",
+    "works_with": [
+        "1.23",
+        "1.24",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+    ],
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/7f8c944b6a0e897c.png",
+    "readme": "A bright, friendly theme for blogs and magazines on [Teme](https://github.com/temecms/teme): one large story on top, then a simple list, with a soft colour for every category.\n\n![The front page: the lead story, then the list](https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/0e07dc5eed6bcd70.png)\n\n## Features\n\n- **A front page that leads with one story.** Your newest or pinned story runs large across the page, and the rest follow as a clear list.\n- **A colour for every category.** Each category gets its own soft colour, on its badge and on top of its page. There is nothing to set up.\n- **Articles with the picture beside the title.** Or wide under it, or with no picture.\n- **Light and dark.** It follows the reader's system, and readers can choose for themselves.\n- **Fast.** One small stylesheet and no script of its own. Its fonts come from your site, never from another company.\n- **Made for everyone.** It works with a keyboard and a screen reader, on small phones and large screens.\n- **Five languages.** English, Spanish, French, German and Brazilian Portuguese.\n\n## Install\n\nIn your site's admin, open **Themes › Add theme**, find Zenith and install it. Then activate it under **Themes**.\n\nIt needs Teme 1.23 or later, and runs on Teme 2, 3 and 4.\n\n## Set it up\n\n**Menus**, under Structure › Navigation: *Header* and *Footer*. A header item can have items under it.\n\n**Places for your own content**, under Structure › Regions. An empty one shows nothing.\n\n| Place | Good for |\n|---|---|\n| Beside articles and lists | A sign-up form, or the most read |\n| After the article | A note, a newsletter box, more to read |\n| Top of the page | An ad of 728 × 90 |\n| Beside the article, wide screens only | An ad of 300 × 600, not loaded on phones |\n\n**Settings**, under Settings › Design:\n\n| Setting | What it does |\n|---|---|\n| Colour scheme | Follow the reader's system, or always light or dark |\n| Use the site's brand colour | Your colour in place of Zenith's indigo |\n| Show the site's name beside the logo | For a logo that is only a mark |\n| Featured image | Beside the title, wide under it, or hidden |\n| Reading time, share button, author box, related posts | Show or hide each |\n\n## Support\n\nReport a problem on [GitHub](https://github.com/Krafty-Sprouts-Media-LLC/zenith/issues).\n\n## Licence\n\nZenith is MIT © Krafty Sprouts Media, LLC. The [Outfit](https://github.com/Krafty-Sprouts-Media-LLC/zenith/blob/v0.4.0/public/fonts/OFL-Outfit.txt) and [Nunito](https://github.com/Krafty-Sprouts-Media-LLC/zenith/blob/v0.4.0/public/fonts/OFL-Nunito.txt) fonts are under the SIL Open Font License 1.1.\n",
+    "changelog": "All notable changes to this theme are documented in this file.\n\nThe format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [0.4.0] - 27/12/2026\n\nThe first release with every kind of page.\n\n### Added\n\n- Articles: the picture beside the title, the writers with their pictures or initials, a share button, tags, an author box, related stories and comments.\n- Pages for categories, tags, dates, writers, search, plain pages, password-protected items, later pages of comments, comment replies, errors and addresses with nothing at them.\n- A soft colour for every category, picked from its name, on its badge and on top of its page.\n- The Outfit and Nunito fonts, served from the site itself.\n- Places for the site's own content: beside articles and lists, after the article, and two ad places.\n- Settings: colour scheme, the site's brand colour, the featured image's place, and what an article shows.\n- The site's logo in the header, search suggestions, menus with sub-items, and a light, dark or system switch in the footer.\n- Spanish, French, German and Brazilian Portuguese.\n\n### Changed\n\n- The lead story runs across the front page, and the list takes the whole width when nothing is beside it.\n- Zenith now needs Teme 1.23 or later. It runs on Teme 2, 3 and 4 too.\n\n### Fixed\n\n- Links to a story's writer and category can be clicked in the list.\n\n## [0.3.1] - 23/11/2026\n\n### Changed\n\n- Composer package renamed to `krafty-sprouts/zenith` (same vendor as the other Krafty Sprouts packages).\n\n## [0.3.0] - 22/11/2026\n\n### Added\n\n- `latest` template: simple list feed (lead, featured, then the rest) with thumb + title rows.\n- Partials: `card`, `kicker`, `byline`, `pagination`.\n\n## [0.2.1] - 22/11/2026\n\n### Fixed\n\n- Prose tables: borders, padding, header background, and horizontal scroll (border uses a stronger contrast mix so cells are visible on white).\n- Prose lists: restore bullets/numbers (nav-only `list-style: none`).\n- Built CSS filename includes the version so browsers drop a stale `theme.css`.\n\n## [0.2.0] - 22/11/2026\n\n### Added\n\n- Layout shell: `layouts/base`, header, footer, search form (no JavaScript; narrow nav via `<details>`).\n- Stylesheet in `@layer teme.theme` with committed Vite-style `public/build`.\n- Footer navigation slot.\n\n## [0.1.0] - 22/11/2026\n\n### Added\n\n- Package foundation: `teme-theme.json` (v0.1.0), Composer package `kraftysprouts/zenith`, licence, agent and human docs.\n- Floor templates: `index` and `single` (enough for `teme:theme:check` and a readable site before the skin lands).\n- Brand tokens (indigo accent, Outfit/Nunito stacks) in the manifest for later CSS work.\n- Description kept plain: a simple list-shaped theme.\n",
+    "screenshots": [
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/0e07dc5eed6bcd70.png",
+            "caption": "The front page: the lead story, then the list"
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/d0739e4569ad4f39.png",
+            "caption": "An article: its picture beside its title"
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/3f0e6c35931114fb.png",
+            "caption": "A category, in its own soft colour"
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/2c3f20a5222828b9.png",
+            "caption": "The dark scheme"
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/a4828abf8f320b84.png",
+            "caption": "The front page on a phone"
+        },
+        {
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/zenith/0.4.0/0e07dc5eed6bcd70.png",
+            "caption": null
+        }
+    ],
+    "capabilities": [],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/zenith",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/zenith/issues",
+        "docs": null,
+        "support": null,
+        "security": null
+    },
+    "license": "MIT",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 0,
+    "releases": [
+        {
+            "version": "0.4.0",
+            "date": "2026-12-27",
+            "works_with": [
+                "1.23",
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/zenith/zipball/1207308d132e63a4c310b11af6b25741f04bff1f",
+                "sha256": "60afedd979c5034b98fd553791837c87ad4a422805d8a8b505bb4d28bd660743"
+            },
+            "held": false
+        }
+    ]
+}
