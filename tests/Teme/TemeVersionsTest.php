@@ -58,6 +58,19 @@ final class TemeVersionsTest extends TestCase
         self::assertSame(['v2.0.0', 'v2.1.0', 'v2.2.0'], $asked);
     }
 
+    public function test_a_range_the_last_teme_2_met_is_met_by_every_later_teme(): void
+    {
+        $versions = TemeVersions::fromTags(['v2.3.0', 'v2.4.0', 'v2.14.1', 'v3.0.0-beta.1', 'v3.0.0', 'v4.9.11']);
+
+        self::assertSame(['2.4', '2.14', '3.0', '4.9'], $versions->worksWith('^2.4'));
+        self::assertSame(['v2.4.0', 'v2.14.1', 'v3.0.0', 'v4.9.11'], $versions->tagsToTest('^2.4'));
+        // One that stops before the last Teme 2, or starts after it, says only what it says.
+        self::assertSame(['2.4'], $versions->worksWith('~2.4.0'));
+        self::assertSame(['2.3', '2.4'], $versions->worksWith('>=2.3 <2.14'));
+        self::assertSame(['3.0'], $versions->worksWith('^3.0'));
+        self::assertSame(['4.9'], $versions->worksWith('^4.1'));
+    }
+
     public function test_the_kit_version_is_read_from_temes_composer_file(): void
     {
         self::assertSame('1.25.0', GitHubApi::kitVersion('{"repositories": [{"type": "path", "url": "packages/other"}, {"type": "path", "options": {"versions": {"teme/contracts": "1.25.0"}}}]}'));
