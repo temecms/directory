@@ -87,19 +87,31 @@ final class TemeVersions
     }
 
     /**
-     * The newest release of each series inside the range: the Teme versions a
-     * package is installed on to check it.
+     * The Teme versions a package is installed on to check it: the oldest series
+     * inside the range, the newest release, and one release for each minor of the
+     * plugin kit in between, since that kit is what a package is built on. A Teme
+     * without a kit version of its own is tried once a series.
      *
      * @return list<string>
      */
     public function tagsToTest(?string $range): array
     {
-        $newest = [];
-        foreach ($this->matching($range) as $tag) {
-            $newest[self::series($tag)] = $tag;
+        $matching = $this->matching($range);
+        if ($matching === []) {
+            return [];
         }
 
-        return array_values($newest);
+        $oldest = self::series($matching[0]);
+        $chosen = [];
+        foreach ($matching as $tag) {
+            if (self::series($tag) === $oldest) {
+                $chosen['oldest'] = $tag;
+            }
+            $kit = $this->kits[$tag] ?? null;
+            $chosen[$kit === null ? 'teme '.self::series($tag) : 'kit '.self::series($kit)] = $tag;
+        }
+
+        return array_values(array_intersect($matching, $chosen));
     }
 
     /**

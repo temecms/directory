@@ -56,10 +56,11 @@ final class PackageInspector
 
         $range = $this->temeRange($composer, $manifest);
         $worksWith = $teme->worksWith($range);
+        $temeTags = $teme->tagsToTest($range);
         if ($range === null) {
             $this->fail("Neither composer.json nor {$manifestFile} names the Teme versions it works with.");
         } else {
-            $this->check($worksWith !== [], 'It works with Teme '.implode(', ', $worksWith).'.', "The Teme range {$range} matches no released Teme version.");
+            $this->check($worksWith !== [], self::claim($worksWith, $temeTags), "The Teme range {$range} matches no released Teme version.");
         }
 
         [$capabilities, $hosts] = $this->capabilities($manifest, $listing->kind, $manifestFile);
@@ -106,11 +107,26 @@ final class PackageInspector
             $hosts,
             $range,
             $worksWith,
-            $teme->tagsToTest($range),
+            $temeTags,
             $this->text($manifest['code'] ?? null),
             $this->assets,
             $this->checks,
         );
+    }
+
+    /**
+     * What the package claims, and which of it the checks try.
+     *
+     * @param  list<string>  $worksWith
+     * @param  list<string>  $temeTags
+     */
+    private static function claim(array $worksWith, array $temeTags): string
+    {
+        $claim = 'It says it works with Teme '.implode(', ', $worksWith).'.';
+
+        return count($temeTags) < count($worksWith)
+            ? $claim.' It is tried on '.implode(', ', $temeTags).'; the others are not tried, and each has the same minor version of the plugin kit as one of those.'
+            : $claim;
     }
 
     /**

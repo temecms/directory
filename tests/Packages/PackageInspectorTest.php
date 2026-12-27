@@ -25,6 +25,19 @@ final class PackageInspectorTest extends TestCase
         self::assertSame(['content.read'], $inspection->capabilities);
     }
 
+    public function test_the_report_tells_what_is_claimed_from_what_is_tried(): void
+    {
+        $words = static fn (Inspection $inspection): array => array_column($inspection->checks, 'words');
+        $kits = ['v2.0.0' => '1.24.0', 'v2.1.0' => '1.25.0', 'v2.2.0' => '1.25.0', 'v2.3.0' => '1.25.1'];
+        $shared = TemeVersions::fromTags(array_keys($kits), static fn (string $tag): string => $kits[$tag]);
+
+        self::assertContains('It says it works with Teme 1.1, 1.2.', $words($this->inspect(PackageZip::plugin())));
+        self::assertContains(
+            'It says it works with Teme 2.0, 2.1, 2.2, 2.3. It is tried on v2.0.0, v2.3.0; the others are not tried, and each has the same minor version of the plugin kit as one of those.',
+            $words($this->inspect(PackageZip::plugin(), teme: $shared)),
+        );
+    }
+
     public function test_the_archive_is_pinned_by_its_checksums(): void
     {
         $bytes = PackageZip::bytes(PackageZip::plugin());
@@ -150,7 +163,7 @@ final class PackageInspectorTest extends TestCase
     /**
      * @param  array<string, string>  $files
      */
-    private function inspect(array $files, ?Listing $listing = null): Inspection
+    private function inspect(array $files, ?Listing $listing = null, ?TemeVersions $teme = null): Inspection
     {
         $listing ??= new Listing('acme/seo-audit', 'acme', 'seo-audit', 'plugin', ['seo'], false);
         $fetcher = new class implements ImageFetcher
@@ -166,7 +179,7 @@ final class PackageInspectorTest extends TestCase
             $listing,
             '1.0.0',
             'v1.0.0',
-            TemeVersions::fromTags(['v1.0.0', 'v1.1.0', 'v1.2.0']),
+            $teme ?? TemeVersions::fromTags(['v1.0.0', 'v1.1.0', 'v1.2.0']),
         );
     }
 }
