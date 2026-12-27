@@ -62,6 +62,24 @@
     "issues": 0,
     "releases": [
         {
+            "version": "0.3.0",
+            "date": "2026-12-27",
+            "works_with": [
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/9fa20a6ccb613c4275d5bf8c8fdc91c01df24672",
+                "sha256": "be320a0509bac925b047ac47df42ce5f6d0f2b01b083b8b2c188c5b2f0bfd527"
+            },
+            "held": true
+        },
+        {
             "version": "0.2.0",
             "date": "2026-12-26",
             "works_with": [

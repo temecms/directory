@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 33,
-    "generated": "2026-12-27T11:12:50Z",
-    "expires": "2027-01-10T11:12:50Z",
+    "sequence": 34,
+    "generated": "2026-12-27T17:55:10Z",
+    "expires": "2027-01-10T17:55:10Z",
     "composer": {
         "path": "composer/packages.json",
         "sha256": "6a535ea1c25b6b9339e5b9f0d438c47fd12233f382d5952c03fce981fc4b21b3"
@@ -42,7 +42,7 @@
             ],
             "icon": null,
             "detail": "packages/krafty-sprouts/adplacr.json",
-            "detail_sha256": "c91e360df0dff1882599fb9daa08cfe015e7bf48d8db973623cefa2556b0248d"
+            "detail_sha256": "69df07284c82fbe20be465bd007ba7085501c98bab0dccb560e2c44757399911"
         },
         {
             "name": "krafty-sprouts/apple-news",
