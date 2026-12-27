@@ -39,6 +39,45 @@
                     "reference": "12330f7f1fbf8bf861909ab9b400a751be8239f9"
                 },
                 "time": "2026-12-26T16:16:11Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/9fa20a6ccb613c4275d5bf8c8fdc91c01df24672",
+                    "reference": "9fa20a6ccb613c4275d5bf8c8fdc91c01df24672",
+                    "shasum": "ac96eefbaeb0d0d9ac2228953485560ebaaf2c79"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "9fa20a6ccb613c4275d5bf8c8fdc91c01df24672"
+                },
+                "time": "2026-12-27T17:53:50Z"
             }
         },
         "krafty-sprouts/apple-news": {
