@@ -14,6 +14,11 @@ use Teme\Directory\Json;
  * Builds the files the directory publishes from the package records:
  * index.json, a detail file per package and the static Composer repository.
  * Only listed releases are offered to Composer; held ones are shown as held.
+ *
+ * A site keeps the index for up to an hour, then fetches the files it names.
+ * So the index names each by its contents, under files/, where it stays the
+ * same for as long as an index a site may keep still names it. The same bytes
+ * are written under their plain names too, for people and other tools.
  */
 final class IndexBuilder
 {
@@ -22,6 +27,9 @@ final class IndexBuilder
     public const LIFETIME = 'P14D';
 
     public const COMPOSER_PATH = 'composer/packages.json';
+
+    /** The folder of the files named by their contents. */
+    public const FILES = 'files';
 
     /**
      * @param  list<array<string, mixed>>  $packages  Package records as the state keeps them.
@@ -55,9 +63,13 @@ final class IndexBuilder
             'sequence' => $sequence,
             'generated' => $now->format('Y-m-d\TH:i:s\Z'),
             'expires' => $now->add(new DateInterval(self::LIFETIME))->format('Y-m-d\TH:i:s\Z'),
-            'composer' => ['path' => self::COMPOSER_PATH, 'sha256' => hash('sha256', $files[self::COMPOSER_PATH])],
-            'packages' => array_map(static fn (array $entry): array => $entry + ['detail_sha256' => hash('sha256', $files[$entry['detail']])], $entries),
+            'composer' => ['path' => self::named($files[self::COMPOSER_PATH]), 'sha256' => hash('sha256', $files[self::COMPOSER_PATH])],
+            'packages' => array_map(static fn (array $entry): array => array_replace($entry, ['detail' => self::named($files[$entry['detail']]), 'detail_sha256' => hash('sha256', $files[$entry['detail']])]), $entries),
         ];
+        $plain = $files;
+        foreach ($plain as $bytes) {
+            $files[self::named($bytes)] = $bytes;
+        }
         $files = ['index.json' => Json::encode($index)] + $files;
 
         $withoutFigures = array_map(static function (array $detail): array {
@@ -69,9 +81,18 @@ final class IndexBuilder
 
         return new Build(
             $files,
+            // From the plain names: a name made from the contents would change with GitHub's figures.
             hash('sha256', Json::encode([$entries, $withoutFigures, $files[self::COMPOSER_PATH]])),
             hash('sha256', Json::encode($figures)),
         );
+    }
+
+    /**
+     * The path these bytes are published at for good: a name made from them.
+     */
+    public static function named(string $bytes): string
+    {
+        return self::FILES.'/'.hash('sha256', $bytes).'.json';
     }
 
     /**

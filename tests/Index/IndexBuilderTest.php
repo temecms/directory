@@ -29,9 +29,22 @@ final class IndexBuilderTest extends TestCase
         $index = $this->json($build->files['index.json']);
 
         $entry = $index['packages'][0];
-        self::assertSame('packages/acme/seo-audit.json', $entry['detail']);
-        self::assertSame(hash('sha256', $build->files['packages/acme/seo-audit.json']), $entry['detail_sha256']);
-        self::assertSame(['path' => 'composer/packages.json', 'sha256' => hash('sha256', $build->files['composer/packages.json'])], $index['composer']);
+        $detail = hash('sha256', $build->files['packages/acme/seo-audit.json']);
+        $composer = hash('sha256', $build->files['composer/packages.json']);
+        self::assertSame(["files/{$detail}.json", $detail], [$entry['detail'], $entry['detail_sha256']]);
+        self::assertSame(['path' => "files/{$composer}.json", 'sha256' => $composer], $index['composer']);
+        self::assertSame($build->files['packages/acme/seo-audit.json'], $build->files["files/{$detail}.json"]);
+        self::assertSame($build->files['composer/packages.json'], $build->files["files/{$composer}.json"]);
+    }
+
+    public function test_new_stars_change_the_figures_and_not_the_content(): void
+    {
+        $now = new DateTimeImmutable('2026-11-19T19:00:00Z');
+        $before = (new IndexBuilder)->build([Records::package('acme/seo-audit', ['stars' => 3])], 1, $now);
+        $after = (new IndexBuilder)->build([Records::package('acme/seo-audit', ['stars' => 4])], 1, $now);
+
+        self::assertSame($before->contentHash, $after->contentHash);
+        self::assertNotSame($before->figuresHash, $after->figuresHash);
     }
 
     public function test_an_index_entry_has_the_fields_the_pages_filter_on(): void
@@ -54,7 +67,7 @@ final class IndexBuilderTest extends TestCase
             'listed' => '2026-11-01',
             'works_with' => ['1.1', '1.2'],
             'icon' => 'https://temecms.github.io/directory/assets/acme/seo-audit/1.0.0/icon.png',
-            'detail' => 'packages/acme/seo-audit.json',
+            'detail' => 'files/'.hash('sha256', $build->files['packages/acme/seo-audit.json']).'.json',
             'detail_sha256' => hash('sha256', $build->files['packages/acme/seo-audit.json']),
         ], $entry);
     }

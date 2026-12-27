@@ -56,21 +56,33 @@ final class IndexVerifierTest extends TestCase
     public function test_a_changed_detail_file_or_composer_repository_is_refused(): void
     {
         $files = $this->build->files;
-        $files['packages/acme/seo-audit.json'] .= ' ';
-        $files['composer/packages.json'] = '{}';
+        [$composer, $detail] = $this->named();
+        $files[$detail] .= ' ';
+        $files[$composer] = '{}';
 
         self::assertSame([
-            'composer/packages.json does not match its checksum.',
-            'packages/acme/seo-audit.json does not match its checksum.',
+            "{$composer} does not match its checksum.",
+            "{$detail} does not match its checksum.",
         ], $this->verify($files, $this->signature, 0, '2026-11-20T00:00:00Z'));
     }
 
     public function test_a_missing_detail_file_is_refused(): void
     {
         $files = $this->build->files;
-        unset($files['packages/acme/seo-audit.json']);
+        [, $detail] = $this->named();
+        unset($files[$detail]);
 
-        self::assertSame(['packages/acme/seo-audit.json is missing.'], $this->verify($files, $this->signature, 0, '2026-11-20T00:00:00Z'));
+        self::assertSame(["{$detail} is missing."], $this->verify($files, $this->signature, 0, '2026-11-20T00:00:00Z'));
+    }
+
+    /**
+     * The Composer repository and the detail file, as the index names them.
+     *
+     * @return array{string, string}
+     */
+    private function named(): array
+    {
+        return [IndexBuilder::named($this->build->files['composer/packages.json']), IndexBuilder::named($this->build->files['packages/acme/seo-audit.json'])];
     }
 
     /**
