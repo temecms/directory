@@ -12,12 +12,19 @@ use Throwable;
  * Teme's released versions, read from its tags, and which of them a package's
  * Teme range takes in. From 2.0.0 the plugin kit (teme/contracts) has its own
  * version, and Teme accepts a range that either number meets, so both are
- * compared here too.
+ * compared here too. From 3.0.0 Teme also accepts a range that the last Teme 2
+ * met, since nothing a package uses changed there (temecms/teme#1410).
  */
 final class TemeVersions
 {
     /** The first Teme whose plugin kit is numbered on its own. */
     private const string OWN_KIT_SINCE = '2.0.0.0';
+
+    /** The first Teme that accepts what the last Teme 2 did, pre-releases included. */
+    private const string KEEPS_TEME_2_SINCE = '3.0.0.0-dev';
+
+    /** The last Teme 2 a range may name, as Teme's own TemeVersion::LAST_NAMED. */
+    private const string LAST_TEME_2 = '2.14.99.0';
 
     /**
      * @param  array<string, string>  $tags  Tag, then its normalised version, oldest first.
@@ -106,10 +113,12 @@ final class TemeVersions
         }
 
         $parser = new VersionParser;
+        $namesTeme2 = $constraint->matches($parser->parseConstraints(self::LAST_TEME_2));
         $matching = [];
         foreach ($this->tags as $tag => $normalized) {
             $kit = $this->kits[$tag] ?? null;
             if ($constraint->matches($parser->parseConstraints($normalized))
+                || ($namesTeme2 && version_compare($normalized, self::KEEPS_TEME_2_SINCE, '>='))
                 || ($kit !== null && $constraint->matches($parser->parseConstraints($kit)))) {
                 $matching[] = (string) $tag;
             }
