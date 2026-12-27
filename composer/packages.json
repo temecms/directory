@@ -78,6 +78,45 @@
                     "reference": "9fa20a6ccb613c4275d5bf8c8fdc91c01df24672"
                 },
                 "time": "2026-12-27T17:53:50Z"
+            },
+            "0.3.1": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.1",
+                "version_normalized": "0.3.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/6d8bfac58c572a55301e07c70bfb54378827a395",
+                    "reference": "6d8bfac58c572a55301e07c70bfb54378827a395",
+                    "shasum": "9a10f1a028ea5f5a0192838274e3bf97bd4dd36d"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "6d8bfac58c572a55301e07c70bfb54378827a395"
+                },
+                "time": "2026-12-27T19:07:57Z"
             }
         },
         "krafty-sprouts/apple-news": {
@@ -796,6 +835,26 @@
                     "reference": "48b61e0728b4e3d47317ad105e7a0dc7682095cc"
                 },
                 "time": "2026-12-26T20:20:54Z"
+            },
+            "0.6.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.6.0",
+                "version_normalized": "0.6.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/912de5d0e4eb770e413b32574a5ea20971e8eea9",
+                    "reference": "912de5d0e4eb770e413b32574a5ea20971e8eea9",
+                    "shasum": "42bae608b9a9a896063420e0b00fab720a050112"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "912de5d0e4eb770e413b32574a5ea20971e8eea9"
+                },
+                "time": "2026-12-27T18:56:36Z"
             }
         }
     }
