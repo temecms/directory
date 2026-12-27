@@ -972,6 +972,26 @@
                     "reference": "912de5d0e4eb770e413b32574a5ea20971e8eea9"
                 },
                 "time": "2026-12-27T18:56:36Z"
+            },
+            "0.6.1": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.6.1",
+                "version_normalized": "0.6.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/1cb7b1b3777951faf715048a4e7308523bfc09db",
+                    "reference": "1cb7b1b3777951faf715048a4e7308523bfc09db",
+                    "shasum": "81deda4f02775c81c71236639a23ec6c8a1a0557"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "1cb7b1b3777951faf715048a4e7308523bfc09db"
+                },
+                "time": "2026-12-27T22:29:21Z"
             }
         }
     }
