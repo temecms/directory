@@ -38,6 +38,30 @@ final class TemeVersionsTest extends TestCase
         self::assertSame(['v1.0.3'], $this->versions->tagsToTest('1.0.*'));
     }
 
+    public function test_versions_that_share_a_plugin_kit_are_tried_once_besides_the_oldest_and_the_newest(): void
+    {
+        $kits = [
+            'v2.8.0' => '1.30.0', 'v2.8.1' => '1.30.0', 'v2.9.0' => '1.30.0', 'v2.10.0' => '1.30.1',
+            'v2.11.0' => '1.31.0', 'v2.12.0' => '1.31.0', 'v2.12.3' => '1.31.2',
+            'v2.13.0' => '1.32.0', 'v2.14.0' => '1.32.0',
+        ];
+        $versions = TemeVersions::fromTags(array_keys($kits), static fn (string $tag): string => $kits[$tag]);
+
+        self::assertSame(['v2.8.1', 'v2.10.0', 'v2.12.3', 'v2.14.0'], $versions->tagsToTest('^2.8'));
+        self::assertSame(['2.8', '2.9', '2.10', '2.11', '2.12', '2.13', '2.14'], $versions->worksWith('^2.8'));
+        // The oldest and the newest are there once each, also when they are the same or share a kit.
+        self::assertSame(['v2.14.0'], $versions->tagsToTest('^2.14'));
+        self::assertSame(['v2.13.0', 'v2.14.0'], $versions->tagsToTest('^2.13'));
+    }
+
+    public function test_a_teme_without_a_kit_version_is_tried_once_a_series(): void
+    {
+        $kits = ['v2.0.0' => '1.24.0', 'v2.1.0' => '1.24.0', 'v2.2.0' => null, 'v2.3.0' => null, 'v2.4.0' => '1.25.0'];
+        $versions = TemeVersions::fromTags(['v1.8.0', 'v1.8.2', 'v1.9.0', ...array_keys($kits)], static fn (string $tag): ?string => $kits[$tag]);
+
+        self::assertSame(['v1.8.2', 'v1.9.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v2.4.0'], $versions->tagsToTest('>=1.8'));
+    }
+
     public function test_a_range_is_met_by_the_teme_version_or_by_its_plugin_kit(): void
     {
         $kits = ['v1.24.7' => '1.24.0', 'v2.0.0' => '1.24.0', 'v2.1.0' => '1.25.0', 'v2.2.0' => null];

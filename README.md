@@ -72,7 +72,7 @@ On a pull request, and on every new release:
 - `README.md` is at the root;
 - the icon and screenshots exist and are PNG, JPEG or WebP images under 2 MB;
 - a plugin lists its capabilities;
-- it installs with Composer on a fresh Teme of each Teme version it claims (the newest release in each minor series), and a plugin can be enabled there, or a theme passes Teme's theme check;
+- it installs with Composer on a fresh Teme, and a plugin can be enabled there, or a theme passes Teme's theme check. From the Teme versions it claims, the checks try the oldest minor series, the newest release, and one release for each minor version of the plugin kit (`teme/contracts`) in between. Before 2.0.0 the kit had no version of its own, so each of those minor series is tried;
 - if it ships its own tests (a `test` script in `composer.json`, or a PHPUnit or Pest configuration), they pass. When their dependencies cannot be installed, the tests are reported as not run and the release is judged on the other checks.
 
 ## How your README is shown
