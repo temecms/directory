@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 36,
-    "generated": "2026-12-27T19:18:34Z",
-    "expires": "2027-01-10T19:18:34Z",
+    "sequence": 37,
+    "generated": "2026-12-27T19:23:40Z",
+    "expires": "2027-01-10T19:23:40Z",
     "composer": {
         "path": "composer/packages.json",
-        "sha256": "d7d735829fc461cbd7384f70654afa036d4eda1c94129ad985eaaa49c4b0da3e"
+        "sha256": "8343cddc89a0205cd83839eeecd3be2ff5312cc16b26e30284e7a07b4b70e0be"
     },
     "packages": [
         {
@@ -21,7 +21,7 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.3.1",
+            "latest": "0.3.2",
             "updated": "2026-12-27",
             "listed": "2026-12-26",
             "works_with": [
@@ -36,7 +36,7 @@
             ],
             "icon": null,
             "detail": "packages/krafty-sprouts/adplacr.json",
-            "detail_sha256": "bc3047371baacdfe1aebb5b34c77f889371dc99730775fe983435de81158a293"
+            "detail_sha256": "2e6005694b11d72733a6993f7bfa9af45118cc9006b9be89f6476ce49e933a61"
         },
         {
             "name": "krafty-sprouts/apple-news",
