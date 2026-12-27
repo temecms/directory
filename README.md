@@ -108,7 +108,8 @@ The directory is published at `https://temecms.github.io/directory/`:
 - `index.json`: every listed package, with a `sequence` that rises with each publication and an `expires` time;
 - `index.json.sig`: an Ed25519 signature over the exact bytes of `index.json`, in base64;
 - `packages/<vendor>/<name>.json`: everything a package's page shows, with each release's archive address and SHA-256;
-- `composer/packages.json`: a Composer repository of the listed releases.
+- `composer/packages.json`: a Composer repository of the listed releases;
+- `files/<sha256>.json`: the same files, each named by its contents. `index.json` names these, and each stays for two days after the index last named it, so a site that keeps the index for a while still finds every file it names.
 
 `index.json` lists the SHA-256 of every other file, so the signature covers them all. Teme checks the signature, the sequence and the expiry before it trusts the index.
 

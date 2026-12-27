@@ -211,7 +211,7 @@ final class Cli
             return $this->error('The new index does not verify: '.implode(' ', $problems));
         }
 
-        (new SiteWriter($this->option('site')))->write($build->files, $signature);
+        (new SiteWriter($this->option('site')))->write($build->files, $signature, $now);
         $state->recordPublication($sequence, $build->contentHash, $build->figuresHash, $now->format('Y-m-d\TH:i:s\Z'));
         $state->save($this->option('state'));
         $this->say("Published index {$sequence}.");
