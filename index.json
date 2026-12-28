@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 48,
-    "generated": "2026-12-28T15:40:16Z",
-    "expires": "2027-01-11T15:40:16Z",
+    "sequence": 49,
+    "generated": "2026-12-28T16:31:06Z",
+    "expires": "2027-01-11T16:31:06Z",
     "composer": {
-        "path": "files/abbc6ab6b399dd4b2bd62f62339f118b4bd0015be37bea3f3162be0e45adc1c6.json",
-        "sha256": "abbc6ab6b399dd4b2bd62f62339f118b4bd0015be37bea3f3162be0e45adc1c6"
+        "path": "files/bae3b33e63ba0495f8461d6c679e1851778a552f8ed6c7c2ac5f5817a71f230d.json",
+        "sha256": "bae3b33e63ba0495f8461d6c679e1851778a552f8ed6c7c2ac5f5817a71f230d"
     },
     "packages": [
         {
@@ -470,6 +470,54 @@
             "icon": null,
             "detail": "files/0ff1b7d8dbd42523323a3be62daab8546caaf2fc64572054f8dcc7adf0b0ea60.json",
             "detail_sha256": "0ff1b7d8dbd42523323a3be62daab8546caaf2fc64572054f8dcc7adf0b0ea60"
+        },
+        {
+            "name": "krafty-sprouts/yenimibo",
+            "kind": "plugin",
+            "categories": [
+                "integrations",
+                "content"
+            ],
+            "picked": false,
+            "label": "Yenimibo",
+            "summary": "Receives the articles you write in Yenimibo, with their category, author, featured image, description and focus keyword, and updates the same article when you send it again.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "0.2.0",
+            "updated": "2026-12-28",
+            "listed": "2026-12-28",
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+            ],
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.2.0/6d5de77a94c724ec.png",
+            "detail": "files/9aca077ae747d5be0e61bcce735259cae86f7dfc6edee87b07bce37d2b4d5f52.json",
+            "detail_sha256": "9aca077ae747d5be0e61bcce735259cae86f7dfc6edee87b07bce37d2b4d5f52"
         },
         {
             "name": "krafty-sprouts/zenith",
