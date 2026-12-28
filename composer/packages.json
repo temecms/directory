@@ -554,6 +554,44 @@
                     "reference": "c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e"
                 },
                 "time": "2026-11-22T09:02:53Z"
+            },
+            "1.2.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/5bf5a33643cb44f4ed8d2965857f94dcf8f83baf",
+                    "reference": "5bf5a33643cb44f4ed8d2965857f94dcf8f83baf",
+                    "shasum": "386818e674d6f1989eb27d76b9fb32eec9601bee"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "5bf5a33643cb44f4ed8d2965857f94dcf8f83baf"
+                },
+                "time": "2026-12-28T05:32:54Z"
             }
         },
         "krafty-sprouts/smart-image-matcher": {
@@ -711,6 +749,46 @@
                     "reference": "1207308d132e63a4c310b11af6b25741f04bff1f"
                 },
                 "time": "2026-12-27T09:23:32Z"
+            }
+        },
+        "teme/counter": {
+            "0.1.1": {
+                "name": "teme/counter",
+                "description": "Private, first-party page view counts for Teme.",
+                "type": "teme-plugin",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Teme CMS",
+                        "homepage": "https://github.com/temecms"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/temecms/teme-counter/issues"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Counter\\": "src/"
+                    }
+                },
+                "version": "0.1.1",
+                "version_normalized": "0.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-counter/zipball/60d1f77fef344d4e93d7443463a3d63462978999",
+                    "reference": "60d1f77fef344d4e93d7443463a3d63462978999",
+                    "shasum": "5e0c7cdaf2d7f796970b39c8f708eb1700dea4b8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-counter.git",
+                    "reference": "60d1f77fef344d4e93d7443463a3d63462978999"
+                },
+                "time": "2026-12-28T05:35:54Z"
             }
         },
         "teme/seo": {
