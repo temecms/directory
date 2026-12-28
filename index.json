@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 45,
-    "generated": "2026-12-28T07:32:08Z",
-    "expires": "2027-01-11T07:32:08Z",
+    "sequence": 46,
+    "generated": "2026-12-28T14:00:27Z",
+    "expires": "2027-01-11T14:00:27Z",
     "composer": {
-        "path": "files/627ae5574984645ed080016547781367a8f4178fa0d1c9e9d73e6aa4f5395cc6.json",
-        "sha256": "627ae5574984645ed080016547781367a8f4178fa0d1c9e9d73e6aa4f5395cc6"
+        "path": "files/458d65a25d464e263e84ef85dd6717daf7ae06445a932b1544c627ed8956e03d.json",
+        "sha256": "458d65a25d464e263e84ef85dd6717daf7ae06445a932b1544c627ed8956e03d"
     },
     "packages": [
         {
@@ -357,7 +357,7 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.2.0",
+            "latest": "1.3.0",
             "updated": "2026-12-28",
             "listed": "2026-11-22",
             "works_with": [
@@ -373,9 +373,9 @@
                 "4.11",
                 "4.12"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.2.0/afb7cb1d7bfa2b74.png",
-            "detail": "files/1378e8aeacc82c1232ee4ffabe7b438db532fb80731089fcb517d2a4511702b3.json",
-            "detail_sha256": "1378e8aeacc82c1232ee4ffabe7b438db532fb80731089fcb517d2a4511702b3"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.3.0/afb7cb1d7bfa2b74.png",
+            "detail": "files/3b5ff87d2fb1d7b3b9c295101a1694c66f831323f9e9a83fe76433135f743bd0.json",
+            "detail_sha256": "3b5ff87d2fb1d7b3b9c295101a1694c66f831323f9e9a83fe76433135f743bd0"
         },
         {
             "name": "krafty-sprouts/smart-image-matcher",
