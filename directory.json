@@ -1,9 +1,9 @@
 {
     "format": 1,
-    "sequence": 42,
+    "sequence": 43,
     "published": {
-        "content": "a35f6b2a7e2065883af1ab3020a42d62120f4d21e4f8ec254c0d18184edc852d",
-        "figures": "296d4a28e47b134333d2d1f22d2e1eff5e8b10ca9badc86331d45cf13984b2b3",
-        "at": "2026-12-28T04:04:04Z"
+        "content": "7dc5278e971151f465528dc0c22afc64a1aca508756e06eaaaa5d28609dcd041",
+        "figures": "efc137820c00733a465cce23aeb0892a29068a3c23e45509cd3ee50168328106",
+        "at": "2026-12-28T04:58:03Z"
     }
 }
