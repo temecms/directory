@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 51,
-    "generated": "2026-12-28T19:59:54Z",
-    "expires": "2027-01-11T19:59:54Z",
+    "sequence": 52,
+    "generated": "2026-12-28T20:33:04Z",
+    "expires": "2027-01-11T20:33:04Z",
     "composer": {
-        "path": "files/aade201f08aee4bb775ec068905a57e81b647db64741ede4fda746ef889cc97e.json",
-        "sha256": "aade201f08aee4bb775ec068905a57e81b647db64741ede4fda746ef889cc97e"
+        "path": "files/fd8e40e725eef51418cf5557288f497490c328c7b0d2aef2d8cf86f731d45b24.json",
+        "sha256": "fd8e40e725eef51418cf5557288f497490c328c7b0d2aef2d8cf86f731d45b24"
     },
     "packages": [
         {
@@ -433,8 +433,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.1.0",
-            "updated": "2026-12-26",
+            "latest": "1.2.0",
+            "updated": "2026-12-28",
             "listed": "2026-12-18",
             "works_with": [
                 "2.4",
@@ -468,8 +468,8 @@
                 "4.12"
             ],
             "icon": null,
-            "detail": "files/3f5c4934be0f29f38abec99cf066d225f254050c672708541e1edc860dc49c6b.json",
-            "detail_sha256": "3f5c4934be0f29f38abec99cf066d225f254050c672708541e1edc860dc49c6b"
+            "detail": "files/863c1cb987d711892dbeb1b837977bf0ea82d17a470f3b5fc1074a2686f61574.json",
+            "detail_sha256": "863c1cb987d711892dbeb1b837977bf0ea82d17a470f3b5fc1074a2686f61574"
         },
         {
             "name": "krafty-sprouts/yenimibo",

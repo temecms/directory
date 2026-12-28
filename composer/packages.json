@@ -913,6 +913,46 @@
                     "reference": "766e9e56c3e1846d6d58a9cadecbf97d176cd771"
                 },
                 "time": "2026-12-26T15:36:39Z"
+            },
+            "1.2.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.27"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b",
+                    "reference": "b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b",
+                    "shasum": "68a5a5c840d4e4d500e3ffc956a58fd0ad10404b"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b"
+                },
+                "time": "2026-12-28T20:00:45Z"
             }
         },
         "krafty-sprouts/yenimibo": {
