@@ -1,0 +1,6 @@
+{
+    "repository": "https://github.com/temecms/teme-counter",
+    "kind": "plugin",
+    "categories": ["analytics"],
+    "picked": false
+}
