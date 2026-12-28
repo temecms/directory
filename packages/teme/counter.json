@@ -1,0 +1,148 @@
+{
+    "name": "teme/counter",
+    "listed": "2026-12-28",
+    "stars": 0,
+    "issues": 0,
+    "seen": [
+        "v0.1.0",
+        "v0.1.1"
+    ],
+    "releases": {
+        "0.1.1": {
+            "version": "0.1.1",
+            "tag": "v0.1.1",
+            "reference": "60d1f77fef344d4e93d7443463a3d63462978999",
+            "date": "2026-12-28T05:35:54Z",
+            "dist": {
+                "url": "https://api.github.com/repos/temecms/teme-counter/zipball/60d1f77fef344d4e93d7443463a3d63462978999",
+                "sha256": "e64e60db810cef8b20fcdc04180e300e3ef39647156a1cec1edc078498b053ef",
+                "sha1": "5e0c7cdaf2d7f796970b39c8f708eb1700dea4b8"
+            },
+            "works_with": [
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11"
+            ],
+            "teme_range": "^1.24",
+            "teme_tags": [
+                "v1.24.7",
+                "v2.0.4",
+                "v2.3.0",
+                "v2.3.1",
+                "v2.4.0",
+                "v2.5.0",
+                "v2.7.1",
+                "v2.8.2",
+                "v2.9.1",
+                "v2.10.0",
+                "v2.11.0",
+                "v2.12.0",
+                "v3.0.0",
+                "v4.1.0",
+                "v4.2.0",
+                "v4.3.1",
+                "v4.9.0",
+                "v4.10.1",
+                "v4.11.0"
+            ],
+            "code": "counter",
+            "capabilities": [
+                "figures.provide",
+                "jobs"
+            ],
+            "hosts": [],
+            "composer": {
+                "name": "teme/counter",
+                "description": "Private, first-party page view counts for Teme.",
+                "type": "teme-plugin",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Teme CMS",
+                        "homepage": "https://github.com/temecms"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/temecms/teme-counter/issues"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Counter\\": "src/"
+                    }
+                }
+            },
+            "page": {
+                "label": "Teme Counter",
+                "summary": "Counts page views on your site without cookies or an external service.",
+                "author": {
+                    "name": "Teme CMS"
+                },
+                "icon": null,
+                "screenshots": [],
+                "capabilities": [
+                    {
+                        "key": "figures.provide",
+                        "words": "figures.provide"
+                    },
+                    {
+                        "key": "jobs",
+                        "words": "jobs"
+                    }
+                ],
+                "readme": "Teme Counter is a free, first-party plugin for Teme 1.24 and later. It counts views on your own server without cookies, stored IP addresses, or an external service. Teme displays the counts in the content lists, the editor, and Home, and uses them for **Most read** sorting.\n\n## Set up\n\n1. Install `teme/counter` or add its folder to your site's configured plugin paths.\n2. Enable **Teme Counter** in **Plugins** and agree to its capabilities.\n3. If another enabled plugin also supplies figures, choose **Teme Counter** for **Figures (views and visitors)** in **Plugins → Provider choices**. When it is the only one, Teme uses it by itself.\n\nKeep Teme's scheduler and queue workers running. The plugin folds completed minutes into daily totals using the site's time zone. Teme refreshes its figures separately, generally every 15 minutes. Version 0.1 counts page views only.\n\n## Settings\n\nOn the plugin's page, opened from **Plugins**, **Keep counts for** offers 3, 6, 13, or 25 months. The default is 13 months. A daily job removes totals older than the selected period.\n\n**Delete all counts** removes every view the plugin has counted, after asking you to confirm. It can't be undone. Teme keeps its own copy of recent figures, which the plugin can't clear, so old numbers can stay in the lists, the editor, Home and **Most read** for up to 30 days.\n\n## Known limits\n\n- **Views only.** Visitors aren't counted yet ([temecms/teme#1056](https://github.com/temecms/teme/issues/1056)).\n- **Delete all counts doesn't show yet.** Teme 4.9.13 doesn't draw the button for a plugin like this one ([temecms/teme#1901](https://github.com/temecms/teme/issues/1901)). It should appear once Teme fixes that.\n- **Sites with more than 500 posts** may see the right total on Home but no views for some posts, in the lists, the editor and **Most read** ([temecms/teme#1514](https://github.com/temecms/teme/issues/1514)). The plugin still counts them.\n- **Some bots are counted.** A bot that runs a page's scripts looks like a reader.\n\n## Privacy notice\n\nCopy this text to your site's privacy page. Update the retention period in the last sentence if you change the setting.\n\n> This site counts how many times each page is read, on its own server. It uses no cookies, keeps no address or other detail about you, and doesn't count you if your browser asks not to be tracked or if you are signed in. Counts are kept for 13 months.\n\n## Tests\n\nFrom a Teme development checkout with a dedicated PostgreSQL test database, run `php artisan test /path/to/teme-counter/tests`.\n",
+                "changelog": "## 0.1.1 — 2026-12-28\n\n- Require Teme 1.24 or later. 0.1.0 also named Teme 1.23, where it could not be installed.\n\n## 0.1.0 — 2026-12-28\n\n- Count first-party page views using Teme's beacon.\n- Fold views into site and item totals for Teme's figures provider.\n- Prune daily totals according to the site's retention setting.\n- Delete all counts from the plugin's settings page, after a confirmation.\n",
+                "links": {
+                    "source": "https://github.com/temecms/teme-counter",
+                    "issues": "https://github.com/temecms/teme-counter/issues",
+                    "docs": null,
+                    "support": null,
+                    "security": null
+                },
+                "license": "MIT",
+                "php": "^8.4"
+            },
+            "status": "listed"
+        }
+    },
+    "kind": "plugin",
+    "categories": [
+        "analytics"
+    ],
+    "picked": false,
+    "repository": "https://github.com/temecms/teme-counter",
+    "owner": "temecms"
+}
