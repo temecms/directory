@@ -914,6 +914,44 @@
                     "reference": "c6e70d45749b7cda0c1a74afee60a22f59cf651a"
                 },
                 "time": "2026-12-28T16:20:21Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/868c2c8392b5abb8d2d4575f93fa34bb043deb44",
+                    "reference": "868c2c8392b5abb8d2d4575f93fa34bb043deb44",
+                    "shasum": "a3509a4abb4493283b9df9b8291624cb1ffe49b8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme.git",
+                    "reference": "868c2c8392b5abb8d2d4575f93fa34bb043deb44"
+                },
+                "time": "2026-12-28T19:37:33Z"
             }
         },
         "krafty-sprouts/zenith": {
