@@ -1,0 +1,126 @@
+{
+    "name": "krafty-sprouts/imgverse",
+    "kind": "plugin",
+    "categories": [
+        "media"
+    ],
+    "picked": false,
+    "repository": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme",
+    "label": "IMGVerse",
+    "summary": "Search Unsplash, Pexels, Pixabay and Openverse from the media picker, and bring a picture into the library with its credit and licence.",
+    "author": {
+        "name": "Krafty Sprouts Media, LLC",
+        "github": "Krafty-Sprouts-Media-LLC"
+    },
+    "latest": "1.0.0",
+    "updated": "2026-12-28",
+    "listed": "2026-12-28",
+    "works_with": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "4.10",
+        "4.11",
+        "4.12"
+    ],
+    "icon": null,
+    "readme": "Find a free picture without leaving Teme. IMGVerse adds two tabs to the media picker:\n\n- **Stock photos** searches Unsplash, Pexels and Pixabay together.\n- **Openverse** searches Creative Commons and public domain pictures from Flickr, iNaturalist, the New York Public Library and Rawpixel.\n\nChoose a picture and it is copied into your library with its credit and licence.\n\n## Requirements\n\nTeme 2.2 or later (developer kit 1.25), and PHP 8.4.\n\n## Set up\n\n1. Enable IMGVerse in **Plugins**, as an administrator. From the command line, name one:\n\n   ```sh\n   php artisan teme:plugins:enable krafty-sprouts/imgverse --agree --as=admin@example.com\n   ```\n\n2. Add your keys in its settings. All are free.\n\n   | Service | Where to get a key |\n   |---|---|\n   | Unsplash | https://unsplash.com/developers |\n   | Pexels | https://www.pexels.com/api/ |\n   | Pixabay | https://pixabay.com/api/docs/, when signed in |\n\nStock photos searches each service that has a key. A service that is slow to answer is left out of that search. Openverse needs none, and allows about 10 searches a day.\n\n## Settings\n\nPictures per page, shape (wide, portrait, square), Openverse's collections and licences, the caption's wording, and how files are named. By default Openverse shows only pictures that allow commercial use.\n\nA licence can ask for more than credit. Check it before you publish.\n\n## Unsplash\n\nUnsplash’s API guidelines ask that pictures load from its own addresses. IMGVerse copies a chosen picture into your library, as Teme does with every picture, so check that this suits your agreement with Unsplash before you add a key. Use this site’s own key. IMGVerse tells Unsplash of a download each time a picture is chosen, as its guidelines ask.\n\n## What leaves your site\n\nThe words you search for go to the services you search, from your server. Search results are kept for 24 hours in the plugin's own table, without the words. Nothing is sent to Krafty Sprouts Media.\n\n## Not in this version\n\n- **Choosing a shape, licence or collection in the tab.** They are settings, for the whole site.\n- **An Openverse key**, for more than about 10 searches a day.\n- **Wikimedia Commons, The Met and the Smithsonian** in the Openverse tab.\n- **A message when no key is saved.** Stock photos then says nothing matches.\n\nTeme has added what these need, and they are planned for the next version.\n\n## License\n\nGPL-2.0-or-later.\n",
+    "changelog": "All notable changes to this package are documented in this file.\n\nThe format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [1.0.0] - 28/12/2026\n\n### Added\n\n- A Stock photos tab in the media picker, which searches Unsplash, Pexels and Pixabay together.\n- An Openverse tab, for Flickr, iNaturalist, the New York Public Library and Rawpixel.\n- A chosen picture is stored with its title, alt text, caption, credit, licence and file name.\n- Settings for keys, pictures per page, shape, Openverse's collections and licences, captions and file names.\n- Searches are kept for 24 hours.\n\n## [0.1.0] - 25/11/2026\n\n### Added\n\n- Foundation for the Teme port of WordPress IMGVerse: package shell and an\n  inventory of the WordPress plugin's features.\n",
+    "screenshots": [],
+    "capabilities": [
+        {
+            "key": "media.sources",
+            "words": "media.sources"
+        },
+        {
+            "key": "http",
+            "words": "Connect to services outside this site: api.unsplash.com, images.unsplash.com, plus.unsplash.com, api.pexels.com, images.pexels.com, pixabay.com, cdn.pixabay.com, api.openverse.org, live.staticflickr.com, inaturalist-open-data.s3.amazonaws.com, images.nypl.org, images.rawpixel.com"
+        },
+        {
+            "key": "jobs",
+            "words": "jobs"
+        }
+    ],
+    "links": {
+        "source": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme",
+        "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+        "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+        "support": null,
+        "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+    },
+    "license": "GPL-2.0-or-later",
+    "php": "^8.4",
+    "stars": 0,
+    "issues": 0,
+    "releases": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-28",
+            "works_with": [
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/d645ecb5fcefe30ca6e1e518cb96dd16fcb4b42e",
+                "sha256": "e1f0334df3e0053c80bd7d2ea401ee92b8acdfa36f288c16eb82de9cbb3cfd4f"
+            },
+            "held": false
+        }
+    ]
+}
