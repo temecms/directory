@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 55,
-    "generated": "2026-12-29T23:17:32Z",
-    "expires": "2027-01-12T23:17:32Z",
+    "sequence": 56,
+    "generated": "2026-12-29T23:28:18Z",
+    "expires": "2027-01-12T23:28:18Z",
     "composer": {
-        "path": "files/83691c2b58e6bd6f037204083bb7f33a3e6ad6b1a1affc44e238a3006d89e28c.json",
-        "sha256": "83691c2b58e6bd6f037204083bb7f33a3e6ad6b1a1affc44e238a3006d89e28c"
+        "path": "files/9054fabb0e9fd10a3993663be6c891140861f03c206efe7a24e9afb7a7d6574d.json",
+        "sha256": "9054fabb0e9fd10a3993663be6c891140861f03c206efe7a24e9afb7a7d6574d"
     },
     "packages": [
         {
@@ -291,6 +291,86 @@
             "detail_sha256": "ab471712a09144948d9ef86dcee4f79a403fec0a9eb282778b13ac648b32bb3e"
         },
         {
+            "name": "krafty-sprouts/pollen",
+            "kind": "plugin",
+            "categories": [
+                "seo"
+            ],
+            "picked": false,
+            "label": "Pollen",
+            "summary": "Shares your content to social networks when it is published. It sends only to the channels you connect, and tracks no readers.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "1.0.0",
+            "updated": "2026-12-29",
+            "listed": "2026-12-29",
+            "works_with": [
+                "1.0",
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4",
+                "1.5",
+                "1.6",
+                "1.7",
+                "1.8",
+                "1.9",
+                "1.10",
+                "1.11",
+                "1.12",
+                "1.13",
+                "1.14",
+                "1.15",
+                "1.16",
+                "1.17",
+                "1.18",
+                "1.19",
+                "1.20",
+                "1.21",
+                "1.22",
+                "1.23",
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+            ],
+            "icon": null,
+            "detail": "files/cedb2c2215ebdb634d772c521ed601742c74c04ebd469a8f3f4bcfba3ee05621.json",
+            "detail_sha256": "cedb2c2215ebdb634d772c521ed601742c74c04ebd469a8f3f4bcfba3ee05621"
+        },
+        {
             "name": "krafty-sprouts/schedulely",
             "kind": "plugin",
             "categories": [
@@ -426,7 +506,7 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.3.0",
+            "latest": "1.4.0",
             "updated": "2026-12-29",
             "listed": "2026-12-18",
             "works_with": [
@@ -441,8 +521,8 @@
                 "4.12"
             ],
             "icon": null,
-            "detail": "files/66b596aa97c5a30406534e50f375740ddb3e0e7dd7df8a717583f5e2334cc1d0.json",
-            "detail_sha256": "66b596aa97c5a30406534e50f375740ddb3e0e7dd7df8a717583f5e2334cc1d0"
+            "detail": "files/cc001b4193e477889e1461e93698c7f4d91f8156c9e793ce507f222c1c77d0ba.json",
+            "detail_sha256": "cc001b4193e477889e1461e93698c7f4d91f8156c9e793ce507f222c1c77d0ba"
         },
         {
             "name": "krafty-sprouts/yenimibo",
