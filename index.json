@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 56,
-    "generated": "2026-12-29T23:28:18Z",
-    "expires": "2027-01-12T23:28:18Z",
+    "sequence": 57,
+    "generated": "2026-12-29T23:32:29Z",
+    "expires": "2027-01-12T23:32:29Z",
     "composer": {
-        "path": "files/9054fabb0e9fd10a3993663be6c891140861f03c206efe7a24e9afb7a7d6574d.json",
-        "sha256": "9054fabb0e9fd10a3993663be6c891140861f03c206efe7a24e9afb7a7d6574d"
+        "path": "files/6b14507a2b33c39bd9b3644ad607f410bd934a7f1757f39797d68237763e6bb9.json",
+        "sha256": "6b14507a2b33c39bd9b3644ad607f410bd934a7f1757f39797d68237763e6bb9"
     },
     "packages": [
         {
@@ -242,6 +242,53 @@
             "detail_sha256": "023bb870014e473607acbe636ba71343451fae591cd3afd47e15b944816f4fad"
         },
         {
+            "name": "krafty-sprouts/junction",
+            "kind": "plugin",
+            "categories": [
+                "integrations"
+            ],
+            "picked": false,
+            "label": "Junction",
+            "summary": "Sends the site's events, signed, to Make, Zapier, n8n, Pipedream or any webhook address an administrator adds and agrees to.",
+            "author": {
+                "name": "Krafty Sprouts Media, LLC",
+                "github": "Krafty-Sprouts-Media-LLC"
+            },
+            "latest": "1.0.0",
+            "updated": "2026-12-29",
+            "listed": "2026-12-29",
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+            ],
+            "icon": null,
+            "detail": "files/bf601e48b834beb840104bf2933daf593d02a7198b1ce227046439d4f1d0d348.json",
+            "detail_sha256": "bf601e48b834beb840104bf2933daf593d02a7198b1ce227046439d4f1d0d348"
+        },
+        {
             "name": "krafty-sprouts/listing-cards",
             "kind": "plugin",
             "categories": [
@@ -447,8 +494,8 @@
                 "4.12"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.3.2/afb7cb1d7bfa2b74.png",
-            "detail": "files/7a2cc49a652c98d5a42569a2fb9d10ce65b7e17e477ff3066f3efc8281f46cc0.json",
-            "detail_sha256": "7a2cc49a652c98d5a42569a2fb9d10ce65b7e17e477ff3066f3efc8281f46cc0"
+            "detail": "files/6c00e1c3045f8093ca1554031962084e540f47c3c7dcb73f73d6e0f767a415e3.json",
+            "detail_sha256": "6c00e1c3045f8093ca1554031962084e540f47c3c7dcb73f73d6e0f767a415e3"
         },
         {
             "name": "krafty-sprouts/smart-image-matcher",

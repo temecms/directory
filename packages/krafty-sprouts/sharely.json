@@ -89,7 +89,7 @@
     "license": "GPL-2.0-or-later",
     "php": "^8.4",
     "stars": 0,
-    "issues": 16,
+    "issues": 17,
     "releases": [
         {
             "version": "1.3.2",
