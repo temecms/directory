@@ -512,6 +512,46 @@
                     "reference": "d645ecb5fcefe30ca6e1e518cb96dd16fcb4b42e"
                 },
                 "time": "2026-12-28T07:14:38Z"
+            },
+            "1.1.0": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "version": "1.1.0",
+                "version_normalized": "1.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/7219431ce4891a09d4ab0540775cd1937139ed8c",
+                    "reference": "7219431ce4891a09d4ab0540775cd1937139ed8c",
+                    "shasum": "a03d3a11ff808f50a5147a0fe1140c2a00bbcf4c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme.git",
+                    "reference": "7219431ce4891a09d4ab0540775cd1937139ed8c"
+                },
+                "time": "2026-12-28T21:21:46Z"
             }
         },
         "krafty-sprouts/listing-cards": {
