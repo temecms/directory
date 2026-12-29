@@ -428,6 +428,38 @@
                     "reference": "a5c48c82b9c7073dea021db81b39c63719a22023"
                 },
                 "time": "2026-12-28T04:45:39Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/causerie",
+                "description": "Causerie, a magazine theme for Teme, with a bold colour rail and room for any number of languages",
+                "type": "teme-theme",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/causerie/issues"
+                },
+                "require": {
+                    "php": "^8.4"
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/causerie/zipball/d22e62c67df8bebd614b8ded3d736d05d61a6e9d",
+                    "reference": "d22e62c67df8bebd614b8ded3d736d05d61a6e9d",
+                    "shasum": "8d45a8c3759ee67b20f5785d49cb75f62de11b14"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/causerie.git",
+                    "reference": "d22e62c67df8bebd614b8ded3d736d05d61a6e9d"
+                },
+                "time": "2026-12-29T23:06:09Z"
             }
         },
         "krafty-sprouts/editorial-planner": {

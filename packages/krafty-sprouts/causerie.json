@@ -13,8 +13,8 @@
         "name": "Krafty Sprouts Media, LLC",
         "github": "Krafty-Sprouts-Media-LLC"
     },
-    "latest": "0.2.1",
-    "updated": "2026-12-28",
+    "latest": "0.3.0",
+    "updated": "2026-12-29",
     "listed": "2026-12-28",
     "works_with": [
         "1.23",
@@ -53,36 +53,36 @@
         "4.11",
         "4.12"
     ],
-    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/3076ac031b3c8365.png",
-    "readme": "A magazine theme for [Teme](https://github.com/temecms/teme), for sites about everyday life. A causerie is a chat, and a short, friendly newspaper column.\n\nBy [Krafty Sprouts Media](https://kraftysprouts.com). Any Teme site can use it.\n\n![The front page: the colour rail, the top stories and the cover story](https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/dd9d90bcd115f3fc.png)\n\n## Features\n\n- **A bold colour rail** holds the site's name, search, its sections and its follow icons. Phones get a bar with a menu and a search button.\n- **A top bar on every page** says who publishes the site and opens its sister sites. At the other end it opens the page's other languages, however many there are.\n- **A front page** with a strip of top stories, a cover story, three more beside it, a long read, the newest stories and the most read.\n- **Articles** set for long reading, with a list of their headings in the rail.\n- **Places for ads** that belong to no ad network and take no room while they are empty.\n\nIt works with no JavaScript, and has a light look only.\n\n## Install\n\nIn your site's admin, open **Themes › Add theme**, install Causerie, then activate it under **Themes**. It needs Teme 1.23 or later, and runs on Teme 2, 3 and 4.\n\n## Set it up\n\n1. Under **Structure › Navigation**, give its places a menu. Each is optional.\n   - **Sections (the rail)**: your sections. A section's own links open under it.\n   - **Sister sites (the top bar)**: the publisher first, then its sites. To add a few words, put them after a bar in the label, as in `Inquiral | Answers and explainers`.\n   - **Footer**: about, contact, privacy.\n   - **Follow icons**: your social pages. Without a menu it shows your feed.\n2. Under **Settings › Design**, write the publisher's name. It shows as \"A … publication\".\n3. Under **Structure › Regions**, fill the places you want: the long read, the most read, the newsletter, and the ads.\n\nBefore Teme 4, Navigation and Regions are under **Content**.\n\nThe rail, links and buttons take the accent colour chosen under **Settings › Design**.\n\n## Languages\n\nA site with one language shows no language button. With more, the button lists only the languages the page can be read in. Pages in Arabic and other right-to-left languages turn round.\n\nThe theme's own words come in German, Spanish, French, Hindi, Italian, Japanese and Brazilian Portuguese. In any other language they show in English. Its two typefaces cover Latin letters; other scripts use the reader's own system fonts.\n\nBefore Teme 3.3.1, the first step of the trail above a page in a second language goes to the main language's home page.\n\n## Support\n\nTell us what is wrong, or what you need, in [the issues](https://github.com/Krafty-Sprouts-Media-LLC/causerie/issues).\n\n## Licence\n\nMIT. The fonts are under the SIL Open Font License 1.1 (`public/fonts/OFL-*.txt`); the icons are [Phosphor](https://phosphoricons.com) (MIT).\n",
-    "changelog": "What changed, for the people who run a site. Versions follow [Semantic Versioning](https://semver.org).\n\n## 0.2.1 - 28/12/2026\n\nNothing changes on your pages.\n\n- **An icon and pictures,** shown where you choose a theme.\n- **The theme can be uploaded as a ZIP,** because `composer.json` now gives its version.\n- The README says where menus and regions are in Teme 4.\n\n## 0.2.0 - 24/12/2026\n\nThe first version under the name Causerie. The design was the Fable skin of Egberipiribo, at 0.1.5.\n\n- **A top bar on every page:** the publisher and its sister sites, and the page's other languages in one list of any length.\n- **Readers stay in their language** from the site's name, the menu, search and \"Go to the home page\".\n- **Pages turn round** for languages written right to left.\n- **26 settings instead of 128.** Whole blocks can be switched off; parts of blocks can't.\n- **Much less script:** 1.4 KB, down from 24.9 KB, and every menu works without it.\n- Sister sites are in the top bar and no longer in the footer.\n- **More of what Teme knows:** how many stories a section has, a writer’s picture, role, subjects and links, the reading time beside a date, the orders a site offers, and the latest stories on \"page not found\".\n- On phones the long read’s picture fills its width.\n",
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/3076ac031b3c8365.png",
+    "readme": "A magazine theme for [Teme](https://github.com/temecms/teme), for sites about everyday life. A causerie is a chat, and a short, friendly newspaper column.\n\nBy [Krafty Sprouts Media](https://kraftysprouts.com). Any Teme site can use it.\n\n![The front page: the colour rail, the top stories and the cover story](https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/bdcdb597d6f4e3b3.png)\n\n## Features\n\n- **A bold colour rail** holds the site's name, search, its sections and its follow icons. Phones get a bar with a menu and a search button.\n- **A top bar on every page** says who publishes the site and opens its sister sites. At the other end it opens the page's other languages, however many there are.\n- **A front page** with a strip of top stories, a cover story, three more beside it, a long read, the newest stories and the most read.\n- **Articles** set for long reading, with a list of their headings in the rail.\n- **Places for ads** that belong to no ad network and take no room while they are empty.\n\nIt works with no JavaScript, and has a light look only.\n\n## Install\n\nIn your site's admin, open **Themes › Add theme**, install Causerie, then activate it under **Themes**. It needs Teme 1.23 or later, and runs on Teme 2, 3 and 4.\n\n## Set it up\n\n1. Under **Structure › Navigation**, give its places a menu. Each is optional.\n   - **Sections (the rail)**: your sections. A section's own links open under it.\n   - **Sister sites (the top bar)**: the publisher first, then its sites. To add a few words under one, write them as the link's description. Before Teme 3.1, put them after a bar in the label, as in `Inquiral | Answers and explainers`.\n   - **Footer**: about, contact, privacy.\n   - **Follow icons**: your social pages. Without a menu it shows the social links under **Settings › General** (Teme 3.1 or later), or else your feed.\n2. Under **Settings › Design**, write the publisher's name. It shows as \"A … publication\".\n3. Under **Structure › Regions**, fill the places you want: the long read, the most read, the newsletter, and the ads.\n\nBefore Teme 4, Navigation and Regions are under **Content**.\n\nThe rail, links and buttons take the accent colour chosen under **Settings › Design**.\n\n## Languages\n\nA site with one language shows no language button. With more, the button lists only the languages the page can be read in. Pages in Arabic and other right-to-left languages turn round.\n\nThe theme's own words come in German, Spanish, French, Hindi, Italian, Japanese and Brazilian Portuguese. In any other language they show in English. Its two typefaces cover Latin letters; other scripts use the reader's own system fonts.\n\nBefore Teme 3.3.1, the first step of the trail above a page in a second language goes to the main language's home page.\n\n## Support\n\nTell us what is wrong, or what you need, in [the issues](https://github.com/Krafty-Sprouts-Media-LLC/causerie/issues).\n\n## Licence\n\nMIT. The fonts are under the SIL Open Font License 1.1 (`public/fonts/OFL-*.txt`); the icons are [Phosphor](https://phosphoricons.com) (MIT).\n",
+    "changelog": "What changed, for the people who run a site. Versions follow [Semantic Versioning](https://semver.org).\n\n## 0.3.0 - 30/12/2026\n\nThe first three need Teme 3.1 or later. On an older Teme, those parts stay as they were.\n\n- **Follow icons from Settings › General:** with no Follow icons menu, the theme shows the site's social links, and only then the feed.\n- **The words under a sister site** can be the menu link's description. Words after a bar in the label still work.\n- **The front page says how many stories the whole site has,** not how many are on the page.\n- **More networks have their icon:** YouTube, TikTok, GitHub, Threads and Mastodon.\n\n## 0.2.1 - 28/12/2026\n\nNothing changes on your pages.\n\n- **An icon and pictures,** shown where you choose a theme.\n- **The theme can be uploaded as a ZIP,** because `composer.json` now gives its version.\n- The README says where menus and regions are in Teme 4.\n\n## 0.2.0 - 24/12/2026\n\nThe first version under the name Causerie. The design was the Fable skin of Egberipiribo, at 0.1.5.\n\n- **A top bar on every page:** the publisher and its sister sites, and the page's other languages in one list of any length.\n- **Readers stay in their language** from the site's name, the menu, search and \"Go to the home page\".\n- **Pages turn round** for languages written right to left.\n- **26 settings instead of 128.** Whole blocks can be switched off; parts of blocks can't.\n- **Much less script:** 1.4 KB, down from 24.9 KB, and every menu works without it.\n- Sister sites are in the top bar and no longer in the footer.\n- **More of what Teme knows:** how many stories a section has, a writer’s picture, role, subjects and links, the reading time beside a date, the orders a site offers, and the latest stories on \"page not found\".\n- On phones the long read’s picture fills its width.\n",
     "screenshots": [
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/dd9d90bcd115f3fc.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/bdcdb597d6f4e3b3.png",
             "caption": "The front page: the colour rail, the top stories and the cover story"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/61184b8ab577ba5d.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/5e3b14f3c0462bc6.png",
             "caption": "The long read, and more stories under it"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/6e5d34a034350b09.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/0bd9ca973a835a6c.png",
             "caption": "An article, with its headings listed in the rail"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/f6f9a512427ba4d4.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/ba82a5adc08bbf23.png",
             "caption": "A section, led by its newest story"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/132a99609eef553d.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/1933694ad02e016d.png",
             "caption": "The language list, open on a site with twelve languages"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/8499fabb380f63ec.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/897fc368488ab679.png",
             "caption": "The front page on a phone"
         },
         {
-            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/dd9d90bcd115f3fc.png",
+            "url": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/bdcdb597d6f4e3b3.png",
             "caption": null
         }
     ],
@@ -99,6 +99,52 @@
     "stars": 0,
     "issues": 0,
     "releases": [
+        {
+            "version": "0.3.0",
+            "date": "2026-12-29",
+            "works_with": [
+                "1.23",
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/causerie/zipball/d22e62c67df8bebd614b8ded3d736d05d61a6e9d",
+                "sha256": "82c0ce26910fe1d8f2ddf16b1657b583957186e3d1e401262e293f846b802958"
+            },
+            "held": false
+        },
         {
             "version": "0.2.1",
             "date": "2026-12-28",

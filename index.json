@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 54,
-    "generated": "2026-12-29T22:41:04Z",
-    "expires": "2027-01-12T22:41:04Z",
+    "sequence": 55,
+    "generated": "2026-12-29T23:17:32Z",
+    "expires": "2027-01-12T23:17:32Z",
     "composer": {
-        "path": "files/3c9e9fea5f1a379730793f6fa90ab187d26b0b532a5ec6da9f9aac6157b83876.json",
-        "sha256": "3c9e9fea5f1a379730793f6fa90ab187d26b0b532a5ec6da9f9aac6157b83876"
+        "path": "files/83691c2b58e6bd6f037204083bb7f33a3e6ad6b1a1affc44e238a3006d89e28c.json",
+        "sha256": "83691c2b58e6bd6f037204083bb7f33a3e6ad6b1a1affc44e238a3006d89e28c"
     },
     "packages": [
         {
@@ -94,8 +94,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.2.1",
-            "updated": "2026-12-28",
+            "latest": "0.3.0",
+            "updated": "2026-12-29",
             "listed": "2026-12-28",
             "works_with": [
                 "1.23",
@@ -134,9 +134,9 @@
                 "4.11",
                 "4.12"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.2.1/3076ac031b3c8365.png",
-            "detail": "files/206992244f7559d75d6dda30ff3ba8689e56aafd47d8605fd6ad05c30678340c.json",
-            "detail_sha256": "206992244f7559d75d6dda30ff3ba8689e56aafd47d8605fd6ad05c30678340c"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/causerie/0.3.0/3076ac031b3c8365.png",
+            "detail": "files/8bdf93f82901a6b859ef664b0dbeaf0f732eac72cc58b27a00fe4d44f1a4a6bc.json",
+            "detail_sha256": "8bdf93f82901a6b859ef664b0dbeaf0f732eac72cc58b27a00fe4d44f1a4a6bc"
         },
         {
             "name": "krafty-sprouts/editorial-planner",
@@ -441,8 +441,8 @@
                 "4.12"
             ],
             "icon": null,
-            "detail": "files/80f8eb89fe3f2f44edfe685aeb3cee792eb69704be802862ae3d1c5439011b88.json",
-            "detail_sha256": "80f8eb89fe3f2f44edfe685aeb3cee792eb69704be802862ae3d1c5439011b88"
+            "detail": "files/66b596aa97c5a30406534e50f375740ddb3e0e7dd7df8a717583f5e2334cc1d0.json",
+            "detail_sha256": "66b596aa97c5a30406534e50f375740ddb3e0e7dd7df8a717583f5e2334cc1d0"
         },
         {
             "name": "krafty-sprouts/yenimibo",
