@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 57,
-    "generated": "2026-12-29T23:32:29Z",
-    "expires": "2027-01-12T23:32:29Z",
+    "sequence": 58,
+    "generated": "2026-12-30T21:21:11Z",
+    "expires": "2027-01-13T21:21:11Z",
     "composer": {
-        "path": "files/6b14507a2b33c39bd9b3644ad607f410bd934a7f1757f39797d68237763e6bb9.json",
-        "sha256": "6b14507a2b33c39bd9b3644ad607f410bd934a7f1757f39797d68237763e6bb9"
+        "path": "files/d86240b1ba7ae6d430a40ebe6cbf7f7d2943aab4ab22aecd857c4f91d39b355e.json",
+        "sha256": "d86240b1ba7ae6d430a40ebe6cbf7f7d2943aab4ab22aecd857c4f91d39b355e"
     },
     "packages": [
         {
@@ -37,8 +37,8 @@
                 "4.12"
             ],
             "icon": null,
-            "detail": "files/9852a395f0cb58a08f5f406d92f82cb9734654fbf2226786f9c9101b6320f535.json",
-            "detail_sha256": "9852a395f0cb58a08f5f406d92f82cb9734654fbf2226786f9c9101b6320f535"
+            "detail": "files/a05d0ed69efbc67312649a6cb6e8bd8e554208910e3fb417962fd43329688931.json",
+            "detail_sha256": "a05d0ed69efbc67312649a6cb6e8bd8e554208910e3fb417962fd43329688931"
         },
         {
             "name": "krafty-sprouts/apple-news",
@@ -191,8 +191,8 @@
                 "4.12"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/28eca4cb076310d1.png",
-            "detail": "files/00e9e828efd1d7a3339e4042615bfc7110f34fd1e066adbde5677537e72f303c.json",
-            "detail_sha256": "00e9e828efd1d7a3339e4042615bfc7110f34fd1e066adbde5677537e72f303c"
+            "detail": "files/9b60535dfa00bea037fd249500dd9aa31b69bef28b90ae8fdbf1da46cce53e33.json",
+            "detail_sha256": "9b60535dfa00bea037fd249500dd9aa31b69bef28b90ae8fdbf1da46cce53e33"
         },
         {
             "name": "krafty-sprouts/imgverse",
@@ -254,8 +254,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.0.0",
-            "updated": "2026-12-29",
+            "latest": "1.0.1",
+            "updated": "2026-12-30",
             "listed": "2026-12-29",
             "works_with": [
                 "2.8",
@@ -285,8 +285,8 @@
                 "4.12"
             ],
             "icon": null,
-            "detail": "files/bf601e48b834beb840104bf2933daf593d02a7198b1ce227046439d4f1d0d348.json",
-            "detail_sha256": "bf601e48b834beb840104bf2933daf593d02a7198b1ce227046439d4f1d0d348"
+            "detail": "files/415ee032abbdc28b52899ce281b2b13a4be015ffe204d4165293bd25199875f3.json",
+            "detail_sha256": "415ee032abbdc28b52899ce281b2b13a4be015ffe204d4165293bd25199875f3"
         },
         {
             "name": "krafty-sprouts/listing-cards",
@@ -461,8 +461,8 @@
                 "4.12"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/schedulely/0.1.0/28e67440f941389b.png",
-            "detail": "files/7dd9432aff0e4b6a3b02bd637821f6407ced67bd50beebd875c5268b0e1d419a.json",
-            "detail_sha256": "7dd9432aff0e4b6a3b02bd637821f6407ced67bd50beebd875c5268b0e1d419a"
+            "detail": "files/27f3fc3138688493fbe14734741fe202900b230512a6032120fc41974fbc0d82.json",
+            "detail_sha256": "27f3fc3138688493fbe14734741fe202900b230512a6032120fc41974fbc0d82"
         },
         {
             "name": "krafty-sprouts/sharely",

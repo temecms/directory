@@ -626,6 +626,46 @@
                     "reference": "778538d24fbd5562ec493e93e8beb4f0dd8db2b3"
                 },
                 "time": "2026-12-29T23:08:13Z"
+            },
+            "1.0.1": {
+                "name": "krafty-sprouts/junction",
+                "type": "teme-plugin",
+                "description": "Junction for TemeCMS: send the site's events to Make, Zapier, n8n, Pipedream or any webhook address.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/junction/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/junction#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/junction/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Junction\\": "src/"
+                    }
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/junction/zipball/55289d09a8a7b497a7ffcb032fc342fd818a611d",
+                    "reference": "55289d09a8a7b497a7ffcb032fc342fd818a611d",
+                    "shasum": "d3aae7595eed60e9300520be74b59266182418b6"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/junction.git",
+                    "reference": "55289d09a8a7b497a7ffcb032fc342fd818a611d"
+                },
+                "time": "2026-12-30T18:26:38Z"
             }
         },
         "krafty-sprouts/listing-cards": {

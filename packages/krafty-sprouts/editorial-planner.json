@@ -108,7 +108,7 @@
     "license": "GPL-2.0-or-later",
     "php": "^8.4",
     "stars": 0,
-    "issues": 11,
+    "issues": 13,
     "releases": [
         {
             "version": "0.2.2",
