@@ -49,7 +49,8 @@
         "4.9",
         "4.10",
         "4.11",
-        "4.12"
+        "4.12",
+        "5.0"
     ],
     "icon": null,
     "readme": "Teme Counter is a free, first-party plugin for Teme 1.24 and later. It counts views on your own server without cookies, stored IP addresses, or an external service. Teme displays the counts in the content lists, the editor, and Home, and uses them for **Most read** sorting.\n\n## Set up\n\n1. Install `teme/counter` or add its folder to your site's configured plugin paths.\n2. Enable **Teme Counter** in **Plugins** and agree to its capabilities.\n3. If another enabled plugin also supplies figures, choose **Teme Counter** for **Figures (views and visitors)** in **Plugins → Provider choices**. When it is the only one, Teme uses it by itself.\n\nKeep Teme's scheduler and queue workers running. The plugin folds completed minutes into daily totals using the site's time zone. Teme refreshes its figures separately, generally every 15 minutes. Version 0.1 counts page views only.\n\n## Settings\n\nOn the plugin's page, opened from **Plugins**, **Keep counts for** offers 3, 6, 13, or 25 months. The default is 13 months. A daily job removes totals older than the selected period.\n\n**Delete all counts** removes every view the plugin has counted, after asking you to confirm. It can't be undone. Teme keeps its own copy of recent figures, which the plugin can't clear, so old numbers can stay in the lists, the editor, Home and **Most read** for up to 30 days.\n\n## Known limits\n\n- **Views only.** Visitors aren't counted yet ([temecms/teme#1056](https://github.com/temecms/teme/issues/1056)).\n- **Delete all counts doesn't show yet.** Teme 4.9.13 doesn't draw the button for a plugin like this one ([temecms/teme#1901](https://github.com/temecms/teme/issues/1901)). It should appear once Teme fixes that.\n- **Sites with more than 500 posts** may see the right total on Home but no views for some posts, in the lists, the editor and **Most read** ([temecms/teme#1514](https://github.com/temecms/teme/issues/1514)). The plugin still counts them.\n- **Some bots are counted.** A bot that runs a page's scripts looks like a reader.\n\n## Privacy notice\n\nCopy this text to your site's privacy page. Update the retention period in the last sentence if you change the setting.\n\n> This site counts how many times each page is read, on its own server. It uses no cookies, keeps no address or other detail about you, and doesn't count you if your browser asks not to be tracked or if you are signed in. Counts are kept for 13 months.\n\n## Tests\n\nFrom a Teme development checkout with a dedicated PostgreSQL test database, run `php artisan test /path/to/teme-counter/tests`.\n",
@@ -75,7 +76,7 @@
     "license": "MIT",
     "php": "^8.4",
     "stars": 0,
-    "issues": 0,
+    "issues": 1,
     "releases": [
         {
             "version": "0.1.1",
@@ -114,7 +115,8 @@
                 "4.9",
                 "4.10",
                 "4.11",
-                "4.12"
+                "4.12",
+                "5.0"
             ],
             "dist": {
                 "url": "https://api.github.com/repos/temecms/teme-counter/zipball/60d1f77fef344d4e93d7443463a3d63462978999",

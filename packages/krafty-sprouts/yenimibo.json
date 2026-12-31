@@ -41,7 +41,8 @@
         "4.9",
         "4.10",
         "4.11",
-        "4.12"
+        "4.12",
+        "5.0"
     ],
     "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.3.0/6d5de77a94c724ec.png",
     "readme": "Receives the articles you write in [Yenimibo](https://yenimibo.com) and keeps them up to date on your Teme site.\n\n## What it does\n\n- Adds an article with its title, address, category, author, featured image, description, focus keyword and language: as a draft, in review, published, or published for signed-in people only. Teme turns it into its own blocks.\n- Updates the same article when you send it again. A published article stays live: sent as a draft, the changes wait until someone publishes them.\n- Links the language versions of one article.\n- Gives Teme SEO the focus keyword as the article's target keyword, where that plugin is on. A target keyword the article already has is never replaced. Without Teme SEO the keyword stays in Yenimibo.\n\nIt keeps no data of its own, and it never contacts another service: Yenimibo calls your site, not the other way round.\n\n## Set it up\n\n1. Install and enable **Yenimibo** under **Plugins**.\n2. Under **Settings › API tokens** (**Management API** on older versions of Teme), turn the API on and create a token. Choose the person articles are sent as: Yenimibo can do only what that person may do.\n3. Give the token **Read the site**, **Upload media** and **Run plugin tools**.\n4. In Yenimibo, open **Sites**, choose **Teme**, and enter your site's address and the token.\n\nYour site must be reachable on the public internet.\n\n## What it asks for\n\n| Permission | Why |\n|---|---|\n| Read posts and pages, drafts included | To find the article sent before, so it can be updated |\n| Create and change content | To add and update articles, for the token's person |\n| Ask Teme SEO to act | To set an article's target keyword, where Teme SEO is on. The plugin works without it |\n| Offer tools | The four tools Yenimibo calls: check the connection, find an article, save an article, link language versions |\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30). PHP 8.4.\n\n## Licence\n\nGPL-2.0-or-later.\n",
@@ -105,7 +106,8 @@
                 "4.9",
                 "4.10",
                 "4.11",
-                "4.12"
+                "4.12",
+                "5.0"
             ],
             "dist": {
                 "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/868c2c8392b5abb8d2d4575f93fa34bb043deb44",
@@ -141,7 +143,8 @@
                 "4.9",
                 "4.10",
                 "4.11",
-                "4.12"
+                "4.12",
+                "5.0"
             ],
             "dist": {
                 "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/c6e70d45749b7cda0c1a74afee60a22f59cf651a",
