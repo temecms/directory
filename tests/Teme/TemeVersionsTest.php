@@ -95,6 +95,30 @@ final class TemeVersionsTest extends TestCase
         self::assertSame(['4.9'], $versions->worksWith('^4.1'));
     }
 
+    public function test_kit_2_is_told_from_teme_2_by_what_composer_asks_for(): void
+    {
+        $kits = ['v2.4.0' => '1.25.0', 'v4.12.5' => '1.42.0', 'v5.0.0-rc.2' => '2.0.0', 'v5.0.0' => '2.0.0', 'v5.1.0' => '2.1.0'];
+        $versions = TemeVersions::fromTags(array_keys($kits), static fn (string $tag): string => $kits[$tag]);
+
+        self::assertSame(['5.0', '5.1'], $versions->worksWith('^2.0', '^2.0'));
+        self::assertSame(['v5.0.0', 'v5.1.0'], $versions->tagsToTest('^2.0', '^2.0'));
+        self::assertSame(['5.1'], $versions->worksWith('^2.1', '^2.1'));
+        // One built on kit 1 that names Teme 2 keeps every Teme it had.
+        self::assertSame(['2.4', '4.12', '5.0', '5.1'], $versions->worksWith('^2.4', '^1.25'));
+        // Without Composer's word the range is all there is.
+        self::assertSame(['2.4', '4.12', '5.0', '5.1'], $versions->worksWith('^2.0'));
+    }
+
+    public function test_what_is_built_on_kit_1_works_on_the_teme_whose_kit_is_2(): void
+    {
+        $kits = ['v4.11.0' => '1.40.0', 'v4.12.5' => '1.42.0', 'v5.0.0' => '2.0.0', 'v5.1.0' => '2.1.0'];
+        $versions = TemeVersions::fromTags(array_keys($kits), static fn (string $tag): string => $kits[$tag]);
+
+        self::assertSame(['4.12', '5.0', '5.1'], $versions->worksWith('^1.41', '^1.41'));
+        self::assertSame(['v4.12.5', 'v5.0.0', 'v5.1.0'], $versions->tagsToTest('^1.41', '^1.41'));
+        self::assertSame([], $versions->worksWith('^1.99', '^1.99'));
+    }
+
     public function test_the_kit_version_is_read_from_temes_composer_file(): void
     {
         self::assertSame('1.25.0', GitHubApi::kitVersion('{"repositories": [{"type": "path", "url": "packages/other"}, {"type": "path", "options": {"versions": {"teme/contracts": "1.25.0"}}}]}'));

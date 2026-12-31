@@ -55,8 +55,9 @@ final class PackageInspector
         $this->check($license !== '', "It is released under the {$license} licence.", 'composer.json must name a licence.');
 
         $range = $this->temeRange($composer, $manifest);
-        $worksWith = $teme->worksWith($range);
-        $temeTags = $teme->tagsToTest($range);
+        $contracts = $this->text($composer['require']['teme/contracts'] ?? null);
+        $worksWith = $teme->worksWith($range, $contracts);
+        $temeTags = $teme->tagsToTest($range, $contracts);
         if ($range === null) {
             $this->fail("Neither composer.json nor {$manifestFile} names the Teme versions it works with.");
         } else {
