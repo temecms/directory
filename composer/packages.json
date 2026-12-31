@@ -312,6 +312,45 @@
                     "reference": "6ef93a1cb7364e6fae043b2d87600b907eea3da2"
                 },
                 "time": "2026-12-28T15:38:20Z"
+            },
+            "0.3.7": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.7",
+                "version_normalized": "0.3.7.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a",
+                    "reference": "e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a",
+                    "shasum": "c299bc18b50f171fe7962f0c6732ad7fc3a2ac5b"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a"
+                },
+                "time": "2026-12-31T04:44:36Z"
             }
         },
         "krafty-sprouts/apple-news": {
