@@ -245,8 +245,8 @@
                         "words": "tools"
                     }
                 ],
-                "readme": "Receives the articles you write in [Yenimibo](https://yenimibo.com) and keeps them up to date on your Teme site.\n\n## What it does\n\n- Adds an article with its title, address, category, author, featured image, description, focus keyword and language: as a draft, in review, published, or published for signed-in people only. Teme turns it into its own blocks.\n- Updates the same article when you send it again. A published article stays live: sent as a draft, the changes wait until someone publishes them.\n- Links the language versions of one article.\n- Gives Teme SEO the focus keyword as the article's target keyword, where that plugin is on. A target keyword the article already has is never replaced. Without Teme SEO the keyword stays in Yenimibo.\n\nIt keeps no data of its own, and it never contacts another service: Yenimibo calls your site, not the other way round.\n\n## Set it up\n\n1. Install and enable **Yenimibo** under **Plugins**.\n2. Under **Settings › API tokens** (**Management API** on older versions of Teme), turn the API on and create a token. Choose the person articles are sent as: Yenimibo can do only what that person may do.\n3. Give the token **Read the site**, **Upload media** and **Run plugin tools**.\n4. In Yenimibo, open **Sites**, choose **Teme**, and enter your site's address and the token.\n\nYour site must be reachable on the public internet.\n\n## What it asks for\n\n| Permission | Why |\n|---|---|\n| Read posts and pages, drafts included | To find the article sent before, so it can be updated |\n| Create and change content | To add and update articles, for the token's person |\n| Ask Teme SEO to act | To set an article's target keyword, where Teme SEO is on. The plugin works without it |\n| Offer tools | The four tools Yenimibo calls: check the connection, find an article, save an article, link language versions |\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30). PHP 8.4.\n\n## Licence\n\nGPL-2.0-or-later.\n",
-                "changelog": "## 0.3.0 - 28/12/2026\n\n### Removed\n\n- The **Yenimibo** tab in Search and social. It repeated Teme SEO's target keyword, and changing it there changed nothing else. The keyword still goes to Teme SEO.\n\n## 0.2.0 - 28/12/2026\n\nFirst public release.\n\n### Added\n\n- Sending an article again changes its category and leaves its tags.\n- An article sent before can be put in review.\n- Articles only signed-in people may read.\n- Teme SEO's target keyword is set when the article has none.\n\n### Changed\n\n- Needs Teme 2.8 or later.\n- A new article arrives in one revision.\n\n## 0.1.0 - 23/12/2026\n\n- First version: check the connection, find an article, add or update an article, and link its language versions. Never released.\n",
+                "readme": null,
+                "changelog": null,
                 "links": {
                     "source": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme",
                     "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
@@ -389,12 +389,13 @@
                 "license": "GPL-2.0-or-later",
                 "php": "^8.4"
             },
-            "status": "held",
+            "status": "listed",
             "hold": {
                 "reasons": [
                     "It asks for more than 0.3.0 did: terms.write."
                 ],
-                "issue": 49
+                "issue": 49,
+                "released": "2027-01-01"
             }
         }
     },
