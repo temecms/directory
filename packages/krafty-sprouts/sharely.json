@@ -90,8 +90,31 @@
     "license": "GPL-2.0-or-later",
     "php": "^8.4",
     "stars": 0,
-    "issues": 17,
+    "issues": 16,
     "releases": [
+        {
+            "version": "1.4.0",
+            "date": "2027-01-01",
+            "works_with": [
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12",
+                "5.0"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/91ceb42a08278a6c4bce472116d26cd8368deee5",
+                "sha256": "4aea7d08f738075a9bc35310aadcd716501718f26ac4223ce3addd113cb0f925"
+            },
+            "held": true
+        },
         {
             "version": "1.3.2",
             "date": "2026-12-28",

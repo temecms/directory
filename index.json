@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 60,
-    "generated": "2026-12-31T20:46:57Z",
-    "expires": "2027-01-14T20:46:57Z",
+    "sequence": 61,
+    "generated": "2027-01-01T08:34:10Z",
+    "expires": "2027-01-15T08:34:10Z",
     "composer": {
-        "path": "files/721f058dbdf99418c79549d045c720efaf053a92fdddb1e8df92298cd0be5911.json",
-        "sha256": "721f058dbdf99418c79549d045c720efaf053a92fdddb1e8df92298cd0be5911"
+        "path": "files/6c97444f9e3577bf22dffc9dea9b47e7d038105714a966e6c0a1d18a4f9971a0.json",
+        "sha256": "6c97444f9e3577bf22dffc9dea9b47e7d038105714a966e6c0a1d18a4f9971a0"
     },
     "packages": [
         {
@@ -38,8 +38,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/1b129add65a9095400bcdc83b0d61bfe0f7661354d3562de8f42953888890e35.json",
-            "detail_sha256": "1b129add65a9095400bcdc83b0d61bfe0f7661354d3562de8f42953888890e35"
+            "detail": "files/03aacdbff6c0a044093e0b2d536516e83ff6d62dfae288a0605b470cdeb7de08.json",
+            "detail_sha256": "03aacdbff6c0a044093e0b2d536516e83ff6d62dfae288a0605b470cdeb7de08"
         },
         {
             "name": "krafty-sprouts/apple-news",
@@ -55,8 +55,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.1.1",
-            "updated": "2026-12-27",
+            "latest": "0.1.2",
+            "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
                 "3.1",
@@ -78,9 +78,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.1/bd3f98d43cc7b7bf.png",
-            "detail": "files/808f9d9b906842287b391d74c3b501253bc223ad4bb9d94eb192e8a6cabb7489.json",
-            "detail_sha256": "808f9d9b906842287b391d74c3b501253bc223ad4bb9d94eb192e8a6cabb7489"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/apple-news/0.1.2/bd3f98d43cc7b7bf.png",
+            "detail": "files/cd3185399273e5602e3987177e3cd7b09ffb31b4702a5684b5ad3b51dab4488a.json",
+            "detail_sha256": "cd3185399273e5602e3987177e3cd7b09ffb31b4702a5684b5ad3b51dab4488a"
         },
         {
             "name": "krafty-sprouts/causerie",
@@ -154,8 +154,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.2.2",
-            "updated": "2026-12-26",
+            "latest": "0.2.3",
+            "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
                 "1.24",
@@ -194,9 +194,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.2/28eca4cb076310d1.png",
-            "detail": "files/c50aff14bb92b385007989c3b8299447ffbdbebc4f139165281b4ca5d4d19bb4.json",
-            "detail_sha256": "c50aff14bb92b385007989c3b8299447ffbdbebc4f139165281b4ca5d4d19bb4"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.3/28eca4cb076310d1.png",
+            "detail": "files/ac8c87a6410aa91b609b8e3ef582dde9056c67a430881ed1fbe661f9eedef47d.json",
+            "detail_sha256": "ac8c87a6410aa91b609b8e3ef582dde9056c67a430881ed1fbe661f9eedef47d"
         },
         {
             "name": "krafty-sprouts/imgverse",
@@ -211,8 +211,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.1.1",
-            "updated": "2026-12-31",
+            "latest": "1.1.2",
+            "updated": "2027-01-01",
             "listed": "2026-12-28",
             "works_with": [
                 "2.8",
@@ -242,9 +242,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/imgverse/1.1.1/72a2b99591dc7c1f.png",
-            "detail": "files/02d7ac0529e9480a4a7d7f99de19a756553e7f93fb70514e7ba6a7641bcbeeb7.json",
-            "detail_sha256": "02d7ac0529e9480a4a7d7f99de19a756553e7f93fb70514e7ba6a7641bcbeeb7"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/imgverse/1.1.2/72a2b99591dc7c1f.png",
+            "detail": "files/585bd265d8f28684b3ead57a7cfd8fe358ceb8bd5f16e7d482a3590753e7a90b.json",
+            "detail_sha256": "585bd265d8f28684b3ead57a7cfd8fe358ceb8bd5f16e7d482a3590753e7a90b"
         },
         {
             "name": "krafty-sprouts/junction",
@@ -259,8 +259,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.0.1",
-            "updated": "2026-12-30",
+            "latest": "1.0.2",
+            "updated": "2027-01-01",
             "listed": "2026-12-29",
             "works_with": [
                 "2.8",
@@ -291,8 +291,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/08a8bbd6a77b55351ce6ba32f289466bc35403f6743ff433a6419ea7253323e2.json",
-            "detail_sha256": "08a8bbd6a77b55351ce6ba32f289466bc35403f6743ff433a6419ea7253323e2"
+            "detail": "files/b0dbfe38a379082c80532a1aa9650b74bba69289fa1995507c517033e0e5e2ae.json",
+            "detail_sha256": "b0dbfe38a379082c80532a1aa9650b74bba69289fa1995507c517033e0e5e2ae"
         },
         {
             "name": "krafty-sprouts/listing-cards",
@@ -307,8 +307,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.2.1",
-            "updated": "2026-12-26",
+            "latest": "0.2.2",
+            "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
                 "2.6",
@@ -340,9 +340,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.1/b397ed684ab5ff82.png",
-            "detail": "files/6146876d7c91e6acc896d56ce89ba2741102c3095ed5ff3b981cf917a7885021.json",
-            "detail_sha256": "6146876d7c91e6acc896d56ce89ba2741102c3095ed5ff3b981cf917a7885021"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/listing-cards/0.2.2/b397ed684ab5ff82.png",
+            "detail": "files/a9d792fa97287662d2666fc656cfe636557bd1402abd265136b24e45f642aa10.json",
+            "detail_sha256": "a9d792fa97287662d2666fc656cfe636557bd1402abd265136b24e45f642aa10"
         },
         {
             "name": "krafty-sprouts/pollen",
@@ -357,8 +357,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.0.0",
-            "updated": "2026-12-29",
+            "latest": "1.0.1",
+            "updated": "2027-01-01",
             "listed": "2026-12-29",
             "works_with": [
                 "1.0",
@@ -422,8 +422,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/ed5f6523851106b3ac4f81a5348cc721a101eebbac346cb27cdeb8eb5ef0bf1f.json",
-            "detail_sha256": "ed5f6523851106b3ac4f81a5348cc721a101eebbac346cb27cdeb8eb5ef0bf1f"
+            "detail": "files/5a5b83e9f6911ba7829ab56e0febbce302ab2dba4eae018c75469e0bc0bc68ce.json",
+            "detail_sha256": "5a5b83e9f6911ba7829ab56e0febbce302ab2dba4eae018c75469e0bc0bc68ce"
         },
         {
             "name": "krafty-sprouts/schedulely",
@@ -438,8 +438,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.1.0",
-            "updated": "2026-12-26",
+            "latest": "0.1.1",
+            "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
                 "2.8",
@@ -469,9 +469,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/schedulely/0.1.0/28e67440f941389b.png",
-            "detail": "files/2bd74b1922358f15d635dc52611c8f021bf296724d7b0deb6bfe4db9344f495f.json",
-            "detail_sha256": "2bd74b1922358f15d635dc52611c8f021bf296724d7b0deb6bfe4db9344f495f"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/schedulely/0.1.1/28e67440f941389b.png",
+            "detail": "files/5e072af7c6ac036a8616b6aa01b1fd1b8c7d425f3e149f496bc5a939ebc720e3.json",
+            "detail_sha256": "5e072af7c6ac036a8616b6aa01b1fd1b8c7d425f3e149f496bc5a939ebc720e3"
         },
         {
             "name": "krafty-sprouts/sharely",
@@ -504,8 +504,8 @@
                 "5.0"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/sharely/1.3.2/afb7cb1d7bfa2b74.png",
-            "detail": "files/5f3805c00a3c6ffb9269b8074498f83e37aaf813b64af98fbcaf1975ede458b6.json",
-            "detail_sha256": "5f3805c00a3c6ffb9269b8074498f83e37aaf813b64af98fbcaf1975ede458b6"
+            "detail": "files/0202c088908777dfba914c5b5b4a4b2d6f94df1c124454c48906acb7613372cd.json",
+            "detail_sha256": "0202c088908777dfba914c5b5b4a4b2d6f94df1c124454c48906acb7613372cd"
         },
         {
             "name": "krafty-sprouts/smart-image-matcher",
@@ -520,8 +520,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.0.1",
-            "updated": "2026-12-26",
+            "latest": "1.0.2",
+            "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
                 "2.12",
@@ -547,9 +547,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/smart-image-matcher/1.0.1/279f166d9c76ccaa.png",
-            "detail": "files/69fb95ca166863e11818d33d2ff04831d67a24418f3929c769fce4c9d5f9f172.json",
-            "detail_sha256": "69fb95ca166863e11818d33d2ff04831d67a24418f3929c769fce4c9d5f9f172"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/smart-image-matcher/1.0.2/279f166d9c76ccaa.png",
+            "detail": "files/e355e4b1ff49e2e7fa6b230d7e4ede5a4532cd5fe1ccec47729a9082f4ad306b.json",
+            "detail_sha256": "e355e4b1ff49e2e7fa6b230d7e4ede5a4532cd5fe1ccec47729a9082f4ad306b"
         },
         {
             "name": "krafty-sprouts/telema-for-teme",
@@ -564,8 +564,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.4.0",
-            "updated": "2026-12-29",
+            "latest": "1.4.1",
+            "updated": "2027-01-01",
             "listed": "2026-12-18",
             "works_with": [
                 "4.4",
@@ -580,8 +580,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/cc8af6a281cb2eaf50758a6fcce5d0b1c41cf4cb310e8ac5379d3249c1710158.json",
-            "detail_sha256": "cc8af6a281cb2eaf50758a6fcce5d0b1c41cf4cb310e8ac5379d3249c1710158"
+            "detail": "files/cf5e7207fe05ce592b6237a1f3bd0658cac108fa5de39ea2105db54631c4af79.json",
+            "detail_sha256": "cf5e7207fe05ce592b6237a1f3bd0658cac108fa5de39ea2105db54631c4af79"
         },
         {
             "name": "krafty-sprouts/yenimibo",
@@ -629,8 +629,8 @@
                 "5.0"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.3.0/6d5de77a94c724ec.png",
-            "detail": "files/f8028f335da9987831363bcd76e2ed362d5b5a3841a54abc5c48cc964db3b931.json",
-            "detail_sha256": "f8028f335da9987831363bcd76e2ed362d5b5a3841a54abc5c48cc964db3b931"
+            "detail": "files/564fcb49223430fa1481bc7cbc8a51744b3993336e6ebf6a087dbcd323a7c8ca.json",
+            "detail_sha256": "564fcb49223430fa1481bc7cbc8a51744b3993336e6ebf6a087dbcd323a7c8ca"
         },
         {
             "name": "krafty-sprouts/zenith",
@@ -699,54 +699,20 @@
             ],
             "picked": false,
             "label": "Teme Counter",
-            "summary": "Counts page views on your site without cookies or an external service.",
+            "summary": "Counts views and visitors on your site without cookies or an external service.",
             "author": {
                 "name": "Teme CMS",
                 "github": "temecms"
             },
-            "latest": "0.1.1",
-            "updated": "2026-12-28",
+            "latest": "0.2.0",
+            "updated": "2027-01-01",
             "listed": "2026-12-28",
             "works_with": [
-                "1.24",
-                "2.0",
-                "2.1",
-                "2.2",
-                "2.3",
-                "2.4",
-                "2.5",
-                "2.6",
-                "2.7",
-                "2.8",
-                "2.9",
-                "2.10",
-                "2.11",
-                "2.12",
-                "2.13",
-                "2.14",
-                "3.0",
-                "3.1",
-                "3.2",
-                "3.3",
-                "3.4",
-                "4.0",
-                "4.1",
-                "4.2",
-                "4.3",
-                "4.4",
-                "4.5",
-                "4.6",
-                "4.7",
-                "4.8",
-                "4.9",
-                "4.10",
-                "4.11",
-                "4.12",
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/a208756dc02f7b9b44c9f9d1d9635a3b3568113fd9651c25127dc122dd9960d8.json",
-            "detail_sha256": "a208756dc02f7b9b44c9f9d1d9635a3b3568113fd9651c25127dc122dd9960d8"
+            "detail": "files/a684e20f493c6f8f54994725635df55e400cc366474fb18f328b9e2bd3c7b3f7.json",
+            "detail_sha256": "a684e20f493c6f8f54994725635df55e400cc366474fb18f328b9e2bd3c7b3f7"
         },
         {
             "name": "teme/seo",
@@ -761,44 +727,15 @@
                 "name": "The Teme maintainers",
                 "github": "temecms"
             },
-            "latest": "1.3.1",
-            "updated": "2026-12-27",
+            "latest": "1.4.0",
+            "updated": "2027-01-01",
             "listed": "2026-11-20",
             "works_with": [
-                "2.4",
-                "2.5",
-                "2.6",
-                "2.7",
-                "2.8",
-                "2.9",
-                "2.10",
-                "2.11",
-                "2.12",
-                "2.13",
-                "2.14",
-                "3.0",
-                "3.1",
-                "3.2",
-                "3.3",
-                "3.4",
-                "4.0",
-                "4.1",
-                "4.2",
-                "4.3",
-                "4.4",
-                "4.5",
-                "4.6",
-                "4.7",
-                "4.8",
-                "4.9",
-                "4.10",
-                "4.11",
-                "4.12",
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/232a5562ea03e74c7c6660dea79b66b4674f4ee7e76680cab5f4b1b18779d4d1.json",
-            "detail_sha256": "232a5562ea03e74c7c6660dea79b66b4674f4ee7e76680cab5f4b1b18779d4d1"
+            "detail": "files/41a1855e255ed6b6c712b3a447355d89ec4edcee6fd70b8fe4d53723bcd95b92.json",
+            "detail_sha256": "41a1855e255ed6b6c712b3a447355d89ec4edcee6fd70b8fe4d53723bcd95b92"
         },
         {
             "name": "temecms/theme-temecms",
