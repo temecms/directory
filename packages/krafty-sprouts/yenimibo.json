@@ -2,10 +2,11 @@
     "name": "krafty-sprouts/yenimibo",
     "listed": "2026-12-28",
     "stars": 0,
-    "issues": 2,
+    "issues": 0,
     "seen": [
         "v0.2.0",
-        "v0.3.0"
+        "v0.3.0",
+        "v0.4.0"
     ],
     "releases": {
         "0.2.0": {
@@ -257,6 +258,144 @@
                 "php": "^8.4"
             },
             "status": "listed"
+        },
+        "0.4.0": {
+            "version": "0.4.0",
+            "tag": "v0.4.0",
+            "reference": "b102201ea6a2b2a72ada377a4a4cab643a750dac",
+            "date": "2027-01-01T07:56:52Z",
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/b102201ea6a2b2a72ada377a4a4cab643a750dac",
+                "sha256": "84b673740d13bc5b49cb1874fc73093570930c5ecfb8ae28161708b9fe623d74",
+                "sha1": "40bf12d98aea89a257a3a45cc54da4625eb66449"
+            },
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12",
+                "5.0"
+            ],
+            "teme_range": "^1.30 || ^2.0",
+            "teme_tags": [
+                "v2.8.2",
+                "v2.9.1",
+                "v2.10.0",
+                "v2.11.0",
+                "v2.12.0",
+                "v3.0.0",
+                "v4.1.0",
+                "v4.2.0",
+                "v4.3.1",
+                "v4.9.0",
+                "v4.10.1",
+                "v4.12.5",
+                "v5.0.0-rc.1",
+                "v5.0.0"
+            ],
+            "code": "yenimibo",
+            "capabilities": [
+                "content.read",
+                "content.write",
+                "terms.write",
+                "plugins.ask",
+                "tools"
+            ],
+            "hosts": [],
+            "composer": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                }
+            },
+            "page": {
+                "label": "Yenimibo",
+                "summary": "Receives the articles you write in Yenimibo, with their category, author, featured image, description and focus keyword, and updates the same article when you send it again.",
+                "author": {
+                    "name": "Krafty Sprouts Media, LLC"
+                },
+                "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.4.0/6d5de77a94c724ec.png",
+                "screenshots": [],
+                "capabilities": [
+                    {
+                        "key": "content.read",
+                        "words": "Read your posts, pages and other content, including drafts"
+                    },
+                    {
+                        "key": "content.write",
+                        "words": "content.write"
+                    },
+                    {
+                        "key": "terms.write",
+                        "words": "terms.write"
+                    },
+                    {
+                        "key": "plugins.ask",
+                        "words": "plugins.ask"
+                    },
+                    {
+                        "key": "tools",
+                        "words": "tools"
+                    }
+                ],
+                "readme": "Receives the articles you write in [Yenimibo](https://yenimibo.com) and keeps them up to date on your Teme site.\n\n## What it does\n\n- Adds an article with its title, address, category, author, featured image, description, focus keyword and language: as a draft, in review, published, or published for signed-in people only. Teme turns it into its own blocks.\n- Updates the same article when you send it again. A published article stays live: sent as a draft, the changes wait until someone publishes them.\n- Links the language versions of one article.\n- Gives Teme SEO the focus keyword as the article's target keyword, where that plugin is on. A target keyword the article already has is never replaced. Without Teme SEO the keyword stays in Yenimibo.\n\nIt keeps no data of its own, and it never contacts another service: Yenimibo calls your site, not the other way round.\n\n## Set it up\n\n1. Install and enable **Yenimibo** under **Plugins**.\n2. Under **Settings › API tokens** (**Management API** on older versions of Teme), turn the API on and create a token. Choose the person articles are sent as: Yenimibo can do only what that person may do.\n3. Give the token **Read the site**, **Upload media** and **Run plugin tools**.\n4. In Yenimibo, open **Sites**, choose **Teme**, and enter your site's address and the token.\n\nYour site must be reachable on the public internet.\n\n## What it asks for\n\n| Permission | Why |\n|---|---|\n| Read posts and pages, drafts included | To find the article sent before, so it can be updated |\n| Create and change content | To add and update articles, for the token's person |\n| Add categories and tags | To add a category or tag an article names and your site doesn't have yet, where the token's person may |\n| Ask Teme SEO to act | To set an article's target keyword, where Teme SEO is on. The plugin works without it |\n| Offer tools | The four tools Yenimibo calls: check the connection, find an article, save an article, link language versions |\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30). PHP 8.4.\n\n## Licence\n\nGPL-2.0-or-later.\n",
+                "changelog": "## 0.4.0 - 01/01/2027\n\n### Changed\n\n- Ready for Teme 5. It works on earlier versions as before.\n- The update asks for one more permission: to add categories and tags. An article you send with a tag your site doesn't have yet adds it, as before; Teme 5 asks you about that.\n\n## 0.3.0 - 28/12/2026\n\n### Removed\n\n- The **Yenimibo** tab in Search and social. It repeated Teme SEO's target keyword, and changing it there changed nothing else. The keyword still goes to Teme SEO.\n\n## 0.2.0 - 28/12/2026\n\nFirst public release.\n\n### Added\n\n- Sending an article again changes its category and leaves its tags.\n- An article sent before can be put in review.\n- Articles only signed-in people may read.\n- Teme SEO's target keyword is set when the article has none.\n\n### Changed\n\n- Needs Teme 2.8 or later.\n- A new article arrives in one revision.\n\n## 0.1.0 - 23/12/2026\n\n- First version: check the connection, find an article, add or update an article, and link its language versions. Never released.\n",
+                "links": {
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme",
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme",
+                    "support": null,
+                    "security": null
+                },
+                "license": "GPL-2.0-or-later",
+                "php": "^8.4"
+            },
+            "status": "held",
+            "hold": {
+                "reasons": [
+                    "It asks for more than 0.3.0 did: terms.write."
+                ],
+                "issue": 49
+            }
         }
     },
     "kind": "plugin",

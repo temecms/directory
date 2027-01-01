@@ -2,9 +2,10 @@
     "name": "krafty-sprouts/pollen",
     "listed": "2026-12-29",
     "stars": 0,
-    "issues": 2,
+    "issues": 0,
     "seen": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.0.1"
     ],
     "releases": {
         "1.0.0": {
@@ -182,8 +183,199 @@
                         "words": "jobs"
                     }
                 ],
-                "readme": "Pollen shares your TemeCMS site's content to social networks: when an item is published, and (in later versions) on a plan and by re-sharing older items. Like pollen, it carries your work to places that can't see your site.\n\nBy Krafty Sprouts Media, LLC. Package `krafty-sprouts/pollen`, plugin code `pollen`. Needs Teme 1.0 or later.\n\n> **Where this stands.** Pollen 1.0.0 is an **early release and not ready for everyday use**. In code, it shares a newly published item to a Telegram channel through background jobs, with a template per network, retries, and shares held while a channel needs signing in again. You **can't yet add a channel from the admin**, so installing it doesn't let you share anything yet. Pollen's own screens come next. Facebook Pages, X and LinkedIn, the editor panel and notices follow. [ROADMAP.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.0/ROADMAP.md) says exactly where each stands.\n\n## What Pollen does\n\n- **Shares on publish.** When an item of a type you choose is published, or a scheduled item goes live, Pollen shares it to the channels you chose, after a wait you set. It never works while a visitor loads a page: everything runs as queued jobs.\n- **Writes for each network.** One template for everything, a text for each network, and a text for each channel. It fits the text to the network's length limit without cutting a link, and can tag links with UTM campaign tags.\n- **Holds, retries and tells you.** A busy network is tried again. A channel whose sign-in stopped working is marked \"connect again\", and its shares wait instead of failing. A refusal is recorded with the network's own words.\n- **Respects the writer.** A writer can turn sharing off for one item.\n- **Sends only where you tell it.** Pollen talks only to the networks of the channels you connect, through Teme's outbound door, which lists every host. It tracks no readers.\n\nPlanned next: Facebook Pages, X and LinkedIn channels; Pollen's screens for channels and the log with a re-send; a panel in the editor to choose channels and edit the text per network; and notices when a channel needs connecting again. Later versions: re-sharing older items (1.1), a planner and composer (1.2), AI captions, image copies, and hooks for other plugins (1.3), then more networks a group at a time.\n\n## Install\n\nUntil its screens are built, Pollen is mainly of use to developers. Install it from **Plugins › Add plugin** once Teme's directory lists it, or from its folder:\n\n1. In your site's `.env`, add the folder's absolute path to `TEME_PLUGIN_PATHS` (separate several with commas).\n2. Run `php artisan migrate`, then start the scheduler and a queue worker (`php artisan schedule:work` and `php artisan queue:work`). Pollen's jobs and its minute-by-minute pass don't run without them.\n3. Enable it under **Plugins**, or with `php artisan teme:plugins:enable krafty-sprouts/pollen --agree --as=you@example.com`. Scheduled work runs as the administrator who enabled the plugin, so the console form needs `--as`.\n\nTeme shows what Pollen asks for, and nothing starts until you agree:\n\n| It asks to | Why |\n|---|---|\n| Read your posts, pages and other content, including drafts | To write the share from the item as it is when it goes out, and to read a writer's own drafts for the editor panel |\n| See the names of the people who write on this site | For `{author}`, and to name who may post to a channel |\n| Connect to services outside this site: `api.telegram.org` | To post. More hosts are listed as networks are added |\n| Run work in the background and on a schedule | Sharing never happens while a page loads |\n\n## Set it up\n\nOpen **Settings › Pollen**.\n\n1. **Lock key.** Type a long phrase of at least 24 characters. Pollen seals each channel's sign-in with it, so a stolen database alone can't use your accounts. Choose it once and keep it: if you change it, every channel must be connected again. Teme never shows it back.\n2. **Share text.** What a share says unless a network, a channel or a writer says otherwise.\n3. **Text for each network.** Optional. Add a row to write differently for Telegram (and, as they arrive, the other networks).\n4. **Wait after publishing.** Minutes before an item is shared, so a quick fix to a typo makes it in. The default is 2.\n5. **Tag shared links.** Adds `utm_source`, `utm_medium` and `utm_campaign` to each link, so your own statistics can tell where readers came from. Each takes a pattern.\n6. **Pause all sharing.** While on, nothing is sent; shares wait and go when it is off.\n\n### What a template can say\n\n| Variable | What it becomes |\n|---|---|\n| `{title}` | The item's title |\n| `{excerpt}` | The item's excerpt field if its type has one, else the first words of the article |\n| `{content}` | The article's text, cut |\n| `{link}` | The item's address, with UTM tags if turned on |\n| `{author}` | The item's first credited person (see \"Known limits\") |\n| `{hashtags}` | The item's categories and tags as hashtags, up to the number set |\n| `{categories}`, `{tags}` | Their names, separated by commas |\n| `{site}`, `{type}` | The site's name, the item's content type |\n\nA word Pollen doesn't know is refused when you save. If a text leaves the link out, Pollen adds it. A channel can instead put the link as a preview card, in the first comment, or leave it out. Pollen picks the text this way: the writer's own words, then the channel's, then the network's, then the one for all.\n\n### Hashtags and length\n\nEach network's limit is kept: 4096 for Telegram, 280 for X (a link counts as 23, as X counts it), 3000 for LinkedIn, and so on. A text that is too long is cut at a word with an ellipsis, and a link is never cut.\n\n## Connect a network\n\n### Telegram (works today in code; no screen yet)\n\n1. In Telegram, message **@BotFather**, send `/newbot`, and keep the token it gives you.\n2. Add the bot to your channel or group as an administrator who may post.\n3. The channel's account is its public name (`@yourchannel`) or its number (for groups, usually starting with `-100`).\n4. When Pollen's area has a Channels page (the next step), add a channel, give it the account and token, and save. Pollen asks Telegram whether the bot and chat work, and marks the channel connected, or \"connect again\" with Telegram's own reason.\n\n### Facebook Pages, X and LinkedIn (coming in step 5)\n\nThese networks need an **app of your own**, because the network won't let one plugin sign in for every site. You make the app once, give its keys to Pollen in Settings, and Pollen signs your channels in through it. The keys stay in Teme's secret settings, never in plain text. Pollen's address for the sign-in to come back to will be `https://your-site/pollen/callback`; give that to each network as the redirect address.\n\n| Network | Where you make the app | What Pollen needs |\n|---|---|---|\n| Facebook Pages | developers.facebook.com, a Business app with Facebook Login | App ID and App Secret; permission to manage a Page's posts |\n| X | developer.x.com, a project with an OAuth 2.0 app, \"Read and write\" | Client ID and Client Secret |\n| LinkedIn profile | linkedin.com/developers, a new app with \"Share on LinkedIn\" | Client ID and Client Secret |\n| LinkedIn pages | the same app with the Community Management API added (LinkedIn must approve it) | the same keys |\n\nEach network sets its own limits and may need to review the app before it can post to accounts that aren't yours. Pollen records every network's terms and limits in [DECISIONS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.0/DECISIONS.md) as that network is built.\n\n## Privacy\n\n- Pollen sends an item's title, text, link and an image address **only** to the networks of channels you connected, and only when sharing is on.\n- It does no tracking of readers, and calls no service run by its author.\n- The only data about a person that it keeps is the ID of whoever published each item, so `{author}` has a name when an item credits nobody. Remove the plugin's data (on the Plugins page, once Pollen is disabled) to delete it, along with every table Pollen made.\n- Tokens are sealed with your lock key and are never logged, shown, or sent to a browser. A network's reply is kept in short in the log.\n- UTM tags only add words to the links you share. If your site measures visits, those words are how you see where they came from.\n\n## Known limits\n\n- **No screens to add channels yet.** The next step builds them.\n- **`{author}`.** Teme leaves an item's credits empty when it credits its owner and doesn't tell plugins who the owner is. Pollen uses the first credited person, and when there are none, whoever published the item. That is wrong when an editor publishes an author's post.\n- **Images.** Teme doesn't let plugins read an item's featured image. Pollen uses an image a writer gives, else the first image in the article. It can only give a network an image's address; networks that need a file uploaded (X, Bluesky, Mastodon) get the link's card instead.\n- **Times.** Teme tells a plugin the site's time zone only inside its admin screens, so when a writer can type a time (the editor panel and planner, still to come), Pollen will read it in the time zone that writer last used Pollen's screens in, or UTC. Today, shares go out after the wait you set, with no clock time.\n- **Lock key.** There is one for the whole site.\n\nAll of these, and every other place Teme was missing something Pollen needed, are in [FINDINGS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.0/FINDINGS.md), written so Teme can add them.\n\n## If something goes wrong\n\n| You see | It means |\n|---|---|\n| A channel says \"Connect again\" | The network no longer accepts its sign-in. Its shares are held; open the channel's sign-in address, or retype its token, and save. They go once it is connected |\n| \"Pollen's lock key changed…\" | The key that sealed a channel isn't the one set now. Connect the channel again |\n| A share says \"Try 1 failed\" | The network was busy; Teme tries again after a wait |\n| A share is \"failed\" with words from the network | The network refused it (too long, a duplicate, a closed chat). Fix the cause and use Duplicate to send it again |\n| Nothing is shared | Check \"Pause all sharing\", that a channel lists the item's type, that the scheduler and a queue worker run, and Tools › Jobs |\n\n## For developers\n\n[CONTRIBUTING.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.0/CONTRIBUTING.md) has the layout, how to run the tests, and the rules. [AGENTS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.0/AGENTS.md) is the short version for an agent.\n\n## License\n\nGPL-2.0-or-later.\n",
-                "changelog": "Each version's changes, newest first. Pollen follows semantic versioning.\n\n## 1.0.0 (2026-12-30)\n\nAn early release: the sharing engine, without screens. A channel can't be added from the admin yet, so a site owner can't share with it.\n\n### Added\n\n- Posting on publish: Pollen hears an item being published, or a scheduled item going live, plans one share for each channel that shares new items of its type, and sends each in a queued job after the wait set in Settings. Items unpublished, trashed or deleted before they go have their waiting shares cancelled.\n- Retries and states: a busy network is tried up to three times, waiting 1 and then 5 minutes. A share is planned, sending, sent, failed, held or cancelled, with the network's own words. A channel whose sign-in is refused is marked \"connect again\" and its shares are held, then go when it connects.\n- Templates: Pollen's text, a text for each network, and a text for each channel. Variables `{title}`, `{excerpt}`, `{content}`, `{link}`, `{author}`, `{hashtags}`, `{categories}`, `{tags}`, `{site}`, `{type}`. Text is cut at a word to each network's limit, counting a link as the network counts it and never cutting one. The link can be a card, in the text, in the first comment, or left out.\n- UTM tags for shared links, from patterns for source, medium and campaign.\n- Telegram: a channel is checked with Telegram by its typed bot token and chat (the `check-channel` job); a message is sent with a link preview.\n- Settings › Pollen: the lock key, share text, text for each network, most hashtags, the wait after publishing, link tags, and a switch that pauses all sharing.\n- Tokens are sealed with libsodium under the lock key and kept in Pollen's own table.\n- `{author}` is the item's first credited person, or whoever published it when it credits nobody (FINDINGS W3b).\n- Items whose writers turn sharing off aren't shared.\n- Tests for each of these on Teme's testing kit, with outside networks faked.\n\n### Not built yet\n\nPollen's screens (channels, the log with re-send), sign-in with the owner's own app for Facebook Pages, X and LinkedIn, the editor panel, and notices. See ROADMAP.md.\n\n### Planned for later versions\n\nRe-sharing older items (1.1), the planner and composer (1.2), AI captions, image copies, the watermark and hooks for other plugins (1.3), and more networks, a group at a time.\n",
+                "readme": null,
+                "changelog": null,
+                "links": {
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/pollen",
+                    "issues": null,
+                    "docs": null,
+                    "support": null,
+                    "security": null
+                },
+                "license": "GPL-2.0-or-later",
+                "php": "^8.4"
+            },
+            "status": "listed"
+        },
+        "1.0.1": {
+            "version": "1.0.1",
+            "tag": "v1.0.1",
+            "reference": "95d9bb5ad29496ad79712cd090d3098805673700",
+            "date": "2027-01-01T07:56:12Z",
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/pollen/zipball/95d9bb5ad29496ad79712cd090d3098805673700",
+                "sha256": "a663cf84f3d70e9886ca6c45959b4e6bb46fa4667b49a2c0d13477865295a15c",
+                "sha1": "76cc1459f479cc19507b7ec0bba945aa85a544a9"
+            },
+            "works_with": [
+                "1.0",
+                "1.1",
+                "1.2",
+                "1.3",
+                "1.4",
+                "1.5",
+                "1.6",
+                "1.7",
+                "1.8",
+                "1.9",
+                "1.10",
+                "1.11",
+                "1.12",
+                "1.13",
+                "1.14",
+                "1.15",
+                "1.16",
+                "1.17",
+                "1.18",
+                "1.19",
+                "1.20",
+                "1.21",
+                "1.22",
+                "1.23",
+                "1.24",
+                "2.0",
+                "2.1",
+                "2.2",
+                "2.3",
+                "2.4",
+                "2.5",
+                "2.6",
+                "2.7",
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12",
+                "5.0"
+            ],
+            "teme_range": "^1.0 || ^2.0",
+            "teme_tags": [
+                "v1.0.1",
+                "v1.1.1",
+                "v1.2.0",
+                "v1.3.3",
+                "v1.4.3",
+                "v1.5.1",
+                "v1.6.1",
+                "v1.7.1",
+                "v1.8.1",
+                "v1.9.1",
+                "v1.10.2",
+                "v1.11.0",
+                "v1.12.0",
+                "v1.13.0",
+                "v1.14.0",
+                "v1.15.2",
+                "v1.16.0",
+                "v1.17.2",
+                "v1.18.0",
+                "v1.19.6",
+                "v1.20.1",
+                "v1.21.0",
+                "v1.22.0",
+                "v1.23.2",
+                "v1.24.7",
+                "v2.0.4",
+                "v2.3.0",
+                "v2.3.1",
+                "v2.4.0",
+                "v2.5.0",
+                "v2.7.1",
+                "v2.8.2",
+                "v2.9.1",
+                "v2.10.0",
+                "v2.11.0",
+                "v2.12.0",
+                "v3.0.0",
+                "v4.1.0",
+                "v4.2.0",
+                "v4.3.1",
+                "v4.9.0",
+                "v4.10.1",
+                "v4.12.5",
+                "v5.0.0-rc.1",
+                "v5.0.0"
+            ],
+            "code": "pollen",
+            "capabilities": [
+                "content.read",
+                "people.read",
+                "http",
+                "jobs"
+            ],
+            "hosts": [
+                "api.telegram.org"
+            ],
+            "composer": {
+                "name": "krafty-sprouts/pollen",
+                "description": "Pollen shares a Teme site's content to social networks: on publish, on a plan, and by re-sharing older items.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "require": {
+                    "php": "^8.4",
+                    "ext-gd": "*",
+                    "ext-sodium": "*",
+                    "teme/contracts": "^1.0 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Pollen\\": "src/"
+                    }
+                }
+            },
+            "page": {
+                "label": "Pollen",
+                "summary": "Shares your content to social networks when it is published. It sends only to the channels you connect, and tracks no readers.",
+                "author": {
+                    "name": "Krafty Sprouts Media, LLC"
+                },
+                "icon": null,
+                "screenshots": [],
+                "capabilities": [
+                    {
+                        "key": "content.read",
+                        "words": "Read your posts, pages and other content, including drafts"
+                    },
+                    {
+                        "key": "people.read",
+                        "words": "people.read"
+                    },
+                    {
+                        "key": "http",
+                        "words": "Connect to services outside this site: api.telegram.org"
+                    },
+                    {
+                        "key": "jobs",
+                        "words": "jobs"
+                    }
+                ],
+                "readme": "Pollen shares your TemeCMS site's content to social networks: when an item is published, and (in later versions) on a plan and by re-sharing older items. Like pollen, it carries your work to places that can't see your site.\n\nBy Krafty Sprouts Media, LLC. Package `krafty-sprouts/pollen`, plugin code `pollen`. Needs Teme 1.0 or later.\n\n> **Where this stands.** Pollen 1.0.0 is an **early release and not ready for everyday use**. In code, it shares a newly published item to a Telegram channel through background jobs, with a template per network, retries, and shares held while a channel needs signing in again. You **can't yet add a channel from the admin**, so installing it doesn't let you share anything yet. Pollen's own screens come next. Facebook Pages, X and LinkedIn, the editor panel and notices follow. [ROADMAP.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.1/ROADMAP.md) says exactly where each stands.\n\n## What Pollen does\n\n- **Shares on publish.** When an item of a type you choose is published, or a scheduled item goes live, Pollen shares it to the channels you chose, after a wait you set. It never works while a visitor loads a page: everything runs as queued jobs.\n- **Writes for each network.** One template for everything, a text for each network, and a text for each channel. It fits the text to the network's length limit without cutting a link, and can tag links with UTM campaign tags.\n- **Holds, retries and tells you.** A busy network is tried again. A channel whose sign-in stopped working is marked \"connect again\", and its shares wait instead of failing. A refusal is recorded with the network's own words.\n- **Respects the writer.** A writer can turn sharing off for one item.\n- **Sends only where you tell it.** Pollen talks only to the networks of the channels you connect, through Teme's outbound door, which lists every host. It tracks no readers.\n\nPlanned next: Facebook Pages, X and LinkedIn channels; Pollen's screens for channels and the log with a re-send; a panel in the editor to choose channels and edit the text per network; and notices when a channel needs connecting again. Later versions: re-sharing older items (1.1), a planner and composer (1.2), AI captions, image copies, and hooks for other plugins (1.3), then more networks a group at a time.\n\n## Install\n\nUntil its screens are built, Pollen is mainly of use to developers. Install it from **Plugins › Add plugin** once Teme's directory lists it, or from its folder:\n\n1. In your site's `.env`, add the folder's absolute path to `TEME_PLUGIN_PATHS` (separate several with commas).\n2. Run `php artisan migrate`, then start the scheduler and a queue worker (`php artisan schedule:work` and `php artisan queue:work`). Pollen's jobs and its minute-by-minute pass don't run without them.\n3. Enable it under **Plugins**, or with `php artisan teme:plugins:enable krafty-sprouts/pollen --agree --as=you@example.com`. Scheduled work runs as the administrator who enabled the plugin, so the console form needs `--as`.\n\nTeme shows what Pollen asks for, and nothing starts until you agree:\n\n| It asks to | Why |\n|---|---|\n| Read your posts, pages and other content, including drafts | To write the share from the item as it is when it goes out, and to read a writer's own drafts for the editor panel |\n| See the names of the people who write on this site | For `{author}`, and to name who may post to a channel |\n| Connect to services outside this site: `api.telegram.org` | To post. More hosts are listed as networks are added |\n| Run work in the background and on a schedule | Sharing never happens while a page loads |\n\n## Set it up\n\nOpen **Settings › Pollen**.\n\n1. **Lock key.** Type a long phrase of at least 24 characters. Pollen seals each channel's sign-in with it, so a stolen database alone can't use your accounts. Choose it once and keep it: if you change it, every channel must be connected again. Teme never shows it back.\n2. **Share text.** What a share says unless a network, a channel or a writer says otherwise.\n3. **Text for each network.** Optional. Add a row to write differently for Telegram (and, as they arrive, the other networks).\n4. **Wait after publishing.** Minutes before an item is shared, so a quick fix to a typo makes it in. The default is 2.\n5. **Tag shared links.** Adds `utm_source`, `utm_medium` and `utm_campaign` to each link, so your own statistics can tell where readers came from. Each takes a pattern.\n6. **Pause all sharing.** While on, nothing is sent; shares wait and go when it is off.\n\n### What a template can say\n\n| Variable | What it becomes |\n|---|---|\n| `{title}` | The item's title |\n| `{excerpt}` | The item's excerpt field if its type has one, else the first words of the article |\n| `{content}` | The article's text, cut |\n| `{link}` | The item's address, with UTM tags if turned on |\n| `{author}` | The item's first credited person (see \"Known limits\") |\n| `{hashtags}` | The item's categories and tags as hashtags, up to the number set |\n| `{categories}`, `{tags}` | Their names, separated by commas |\n| `{site}`, `{type}` | The site's name, the item's content type |\n\nA word Pollen doesn't know is refused when you save. If a text leaves the link out, Pollen adds it. A channel can instead put the link as a preview card, in the first comment, or leave it out. Pollen picks the text this way: the writer's own words, then the channel's, then the network's, then the one for all.\n\n### Hashtags and length\n\nEach network's limit is kept: 4096 for Telegram, 280 for X (a link counts as 23, as X counts it), 3000 for LinkedIn, and so on. A text that is too long is cut at a word with an ellipsis, and a link is never cut.\n\n## Connect a network\n\n### Telegram (works today in code; no screen yet)\n\n1. In Telegram, message **@BotFather**, send `/newbot`, and keep the token it gives you.\n2. Add the bot to your channel or group as an administrator who may post.\n3. The channel's account is its public name (`@yourchannel`) or its number (for groups, usually starting with `-100`).\n4. When Pollen's area has a Channels page (the next step), add a channel, give it the account and token, and save. Pollen asks Telegram whether the bot and chat work, and marks the channel connected, or \"connect again\" with Telegram's own reason.\n\n### Facebook Pages, X and LinkedIn (coming in step 5)\n\nThese networks need an **app of your own**, because the network won't let one plugin sign in for every site. You make the app once, give its keys to Pollen in Settings, and Pollen signs your channels in through it. The keys stay in Teme's secret settings, never in plain text. Pollen's address for the sign-in to come back to will be `https://your-site/pollen/callback`; give that to each network as the redirect address.\n\n| Network | Where you make the app | What Pollen needs |\n|---|---|---|\n| Facebook Pages | developers.facebook.com, a Business app with Facebook Login | App ID and App Secret; permission to manage a Page's posts |\n| X | developer.x.com, a project with an OAuth 2.0 app, \"Read and write\" | Client ID and Client Secret |\n| LinkedIn profile | linkedin.com/developers, a new app with \"Share on LinkedIn\" | Client ID and Client Secret |\n| LinkedIn pages | the same app with the Community Management API added (LinkedIn must approve it) | the same keys |\n\nEach network sets its own limits and may need to review the app before it can post to accounts that aren't yours. Pollen records every network's terms and limits in [DECISIONS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.1/DECISIONS.md) as that network is built.\n\n## Privacy\n\n- Pollen sends an item's title, text, link and an image address **only** to the networks of channels you connected, and only when sharing is on.\n- It does no tracking of readers, and calls no service run by its author.\n- The only data about a person that it keeps is the ID of whoever published each item, so `{author}` has a name when an item credits nobody. Remove the plugin's data (on the Plugins page, once Pollen is disabled) to delete it, along with every table Pollen made.\n- Tokens are sealed with your lock key and are never logged, shown, or sent to a browser. A network's reply is kept in short in the log.\n- UTM tags only add words to the links you share. If your site measures visits, those words are how you see where they came from.\n\n## Known limits\n\n- **No screens to add channels yet.** The next step builds them.\n- **`{author}`.** Teme leaves an item's credits empty when it credits its owner and doesn't tell plugins who the owner is. Pollen uses the first credited person, and when there are none, whoever published the item. That is wrong when an editor publishes an author's post.\n- **Images.** Teme doesn't let plugins read an item's featured image. Pollen uses an image a writer gives, else the first image in the article. It can only give a network an image's address; networks that need a file uploaded (X, Bluesky, Mastodon) get the link's card instead.\n- **Times.** Teme tells a plugin the site's time zone only inside its admin screens, so when a writer can type a time (the editor panel and planner, still to come), Pollen will read it in the time zone that writer last used Pollen's screens in, or UTC. Today, shares go out after the wait you set, with no clock time.\n- **Lock key.** There is one for the whole site.\n\nAll of these, and every other place Teme was missing something Pollen needed, are in [FINDINGS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.1/FINDINGS.md), written so Teme can add them.\n\n## If something goes wrong\n\n| You see | It means |\n|---|---|\n| A channel says \"Connect again\" | The network no longer accepts its sign-in. Its shares are held; open the channel's sign-in address, or retype its token, and save. They go once it is connected |\n| \"Pollen's lock key changed…\" | The key that sealed a channel isn't the one set now. Connect the channel again |\n| A share says \"Try 1 failed\" | The network was busy; Teme tries again after a wait |\n| A share is \"failed\" with words from the network | The network refused it (too long, a duplicate, a closed chat). Fix the cause and use Duplicate to send it again |\n| Nothing is shared | Check \"Pause all sharing\", that a channel lists the item's type, that the scheduler and a queue worker run, and Tools › Jobs |\n\n## For developers\n\n[CONTRIBUTING.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.1/CONTRIBUTING.md) has the layout, how to run the tests, and the rules. [AGENTS.md](https://github.com/Krafty-Sprouts-Media-LLC/pollen/blob/v1.0.1/AGENTS.md) is the short version for an agent.\n\n## License\n\nGPL-2.0-or-later.\n",
+                "changelog": "Each version's changes, newest first. Pollen follows semantic versioning.\n\n## 1.0.1 (2027-01-01)\n\n- Ready for Teme 5. It works on earlier versions as before.\n\n## 1.0.0 (2026-12-30)\n\nAn early release: the sharing engine, without screens. A channel can't be added from the admin yet, so a site owner can't share with it.\n\n### Added\n\n- Posting on publish: Pollen hears an item being published, or a scheduled item going live, plans one share for each channel that shares new items of its type, and sends each in a queued job after the wait set in Settings. Items unpublished, trashed or deleted before they go have their waiting shares cancelled.\n- Retries and states: a busy network is tried up to three times, waiting 1 and then 5 minutes. A share is planned, sending, sent, failed, held or cancelled, with the network's own words. A channel whose sign-in is refused is marked \"connect again\" and its shares are held, then go when it connects.\n- Templates: Pollen's text, a text for each network, and a text for each channel. Variables `{title}`, `{excerpt}`, `{content}`, `{link}`, `{author}`, `{hashtags}`, `{categories}`, `{tags}`, `{site}`, `{type}`. Text is cut at a word to each network's limit, counting a link as the network counts it and never cutting one. The link can be a card, in the text, in the first comment, or left out.\n- UTM tags for shared links, from patterns for source, medium and campaign.\n- Telegram: a channel is checked with Telegram by its typed bot token and chat (the `check-channel` job); a message is sent with a link preview.\n- Settings › Pollen: the lock key, share text, text for each network, most hashtags, the wait after publishing, link tags, and a switch that pauses all sharing.\n- Tokens are sealed with libsodium under the lock key and kept in Pollen's own table.\n- `{author}` is the item's first credited person, or whoever published it when it credits nobody (FINDINGS W3b).\n- Items whose writers turn sharing off aren't shared.\n- Tests for each of these on Teme's testing kit, with outside networks faked.\n\n### Not built yet\n\nPollen's screens (channels, the log with re-send), sign-in with the owner's own app for Facebook Pages, X and LinkedIn, the editor panel, and notices. See ROADMAP.md.\n\n### Planned for later versions\n\nRe-sharing older items (1.1), the planner and composer (1.2), AI captions, image copies, the watermark and hooks for other plugins (1.3), and more networks, a group at a time.\n",
                 "links": {
                     "source": "https://github.com/Krafty-Sprouts-Media-LLC/pollen",
                     "issues": null,

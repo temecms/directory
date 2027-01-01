@@ -2,11 +2,12 @@
     "name": "krafty-sprouts/imgverse",
     "listed": "2026-12-28",
     "stars": 0,
-    "issues": 2,
+    "issues": 0,
     "seen": [
         "v1.0.0",
         "v1.1.0",
-        "v1.1.1"
+        "v1.1.1",
+        "v1.1.2"
     ],
     "releases": {
         "1.0.0": {
@@ -414,8 +415,145 @@
                         "words": "jobs"
                     }
                 ],
+                "readme": null,
+                "changelog": null,
+                "links": {
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme",
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "support": null,
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "license": "GPL-2.0-or-later",
+                "php": "^8.4"
+            },
+            "status": "listed"
+        },
+        "1.1.2": {
+            "version": "1.1.2",
+            "tag": "v1.1.2",
+            "reference": "534a8188bd79b23f19a00d70fb0e7a6332bee502",
+            "date": "2027-01-01T07:55:51Z",
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/534a8188bd79b23f19a00d70fb0e7a6332bee502",
+                "sha256": "b5b4dc0cec02c077030b53c86b77c3681c340c1c04eac8ee29c0c984de383f13",
+                "sha1": "a897e0727411c49625993acb3bb6cadd795bbb50"
+            },
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12",
+                "5.0"
+            ],
+            "teme_range": "^1.30 || ^2.0",
+            "teme_tags": [
+                "v2.8.2",
+                "v2.9.1",
+                "v2.10.0",
+                "v2.11.0",
+                "v2.12.0",
+                "v3.0.0",
+                "v4.1.0",
+                "v4.2.0",
+                "v4.3.1",
+                "v4.9.0",
+                "v4.10.1",
+                "v4.12.5",
+                "v5.0.0-rc.1",
+                "v5.0.0"
+            ],
+            "code": "imgverse",
+            "capabilities": [
+                "media.sources",
+                "http",
+                "jobs"
+            ],
+            "hosts": [
+                "api.unsplash.com",
+                "images.unsplash.com",
+                "plus.unsplash.com",
+                "api.pexels.com",
+                "images.pexels.com",
+                "pixabay.com",
+                "cdn.pixabay.com",
+                "api.openverse.org",
+                "live.staticflickr.com",
+                "inaturalist-open-data.s3.amazonaws.com",
+                "images.nypl.org",
+                "images.rawpixel.com"
+            ],
+            "composer": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                }
+            },
+            "page": {
+                "label": "IMGVerse",
+                "summary": "Search Unsplash, Pexels, Pixabay and Openverse from the media picker, and bring a picture into the library with its credit and licence.",
+                "author": {
+                    "name": "Krafty Sprouts Media, LLC"
+                },
+                "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/imgverse/1.1.2/72a2b99591dc7c1f.png",
+                "screenshots": [],
+                "capabilities": [
+                    {
+                        "key": "media.sources",
+                        "words": "media.sources"
+                    },
+                    {
+                        "key": "http",
+                        "words": "Connect to services outside this site: api.unsplash.com, images.unsplash.com, plus.unsplash.com, api.pexels.com, images.pexels.com, pixabay.com, cdn.pixabay.com, api.openverse.org, live.staticflickr.com, inaturalist-open-data.s3.amazonaws.com, images.nypl.org, images.rawpixel.com"
+                    },
+                    {
+                        "key": "jobs",
+                        "words": "jobs"
+                    }
+                ],
                 "readme": "Find a free picture without leaving Teme. IMGVerse adds two tabs to the media picker:\n\n- **Stock photos** searches Unsplash, Pexels and Pixabay together.\n- **Openverse** searches Creative Commons and public domain pictures from Flickr, iNaturalist, the New York Public Library and Rawpixel.\n\nNarrow a search by shape, by service or collection, and on Openverse by licence. Choose a picture and it is copied into your library with its credit and licence.\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30), and PHP 8.4. Teme 2.2 to 2.7 can use version 1.0.0.\n\n## Set up\n\n1. Enable IMGVerse in **Plugins**, as an administrator. From the command line, name one:\n\n   ```sh\n   php artisan teme:plugins:enable krafty-sprouts/imgverse --agree --as=admin@example.com\n   ```\n\n2. Add your keys in its settings. All are free.\n\n   | Service | Where to get a key |\n   |---|---|\n   | Unsplash | https://unsplash.com/developers |\n   | Pexels | https://www.pexels.com/api/ |\n   | Pixabay | https://pixabay.com/api/docs/, when signed in |\n\nStock photos searches each service that has a key. A service that is slow to answer is left out of that search. Openverse needs none, and allows about 10 searches a day.\n\n## Settings\n\nPictures per page, which licences Openverse may show, the caption's wording, and how files are named. By default Openverse shows only pictures that allow commercial use, and a filter never goes past that.\n\nA licence can ask for more than credit. Check it before you publish.\n\n## Unsplash\n\nUnsplash’s API guidelines ask that pictures load from its own addresses. IMGVerse copies a chosen picture into your library, as Teme does with every picture, so check that this suits your agreement with Unsplash before you add a key. Use this site’s own key. IMGVerse tells Unsplash of a download each time a picture is chosen, as its guidelines ask.\n\n## What leaves your site\n\nThe words you search for go to the services you search, from your server. Search results are kept for 24 hours in the plugin's own table, without the words. Nothing is sent to Krafty Sprouts Media.\n\n## When Openverse blocks your server\n\nOpenverse refuses requests from some hosting networks, and a key doesn't change that. The Openverse tab then says so. Stock photos isn't affected.\n\nSearching from the editor's browser avoids it. That is planned for Teme 5.1 ([temecms/teme#2049](https://github.com/temecms/teme/issues/2049)), and IMGVerse is to use it after that.\n\n## Not in this version\n\n- **Wikimedia Commons, The Met and the Smithsonian** in the Openverse tab. They are planned for the next version.\n\n## License\n\nGPL-2.0-or-later.\n",
-                "changelog": "All notable changes to this package are documented in this file.\n\nThe format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [1.1.1] - 31/12/2026\n\n### Changed\n\n- When Openverse blocks a site's server, the message says so instead of suggesting to try again.\n\n## [1.1.0] - 28/12/2026\n\n### Added\n\n- Filters beside the search box. Stock photos: service and shape. Openverse: collection, shape and licence.\n- Messages that say what to do: which key is missing, a key the service refused, a search limit that is used up, or a picture that is gone.\n- An icon.\n\n### Changed\n\n- Stock photos asks its services at the same time, so a search takes about as long as the slowest one.\n- Pixabay is left out of a search for square pictures, which it can't do, instead of showing other shapes.\n- Needs Teme 2.8 or later (developer kit 1.30).\n\n### Removed\n\n- The Shape and Openverse collections settings, now chosen for each search in the tab. The Openverse licences setting stays, and a search never goes past it.\n\n## [1.0.0] - 28/12/2026\n\n### Added\n\n- A Stock photos tab in the media picker, which searches Unsplash, Pexels and Pixabay together.\n- An Openverse tab, for Flickr, iNaturalist, the New York Public Library and Rawpixel.\n- A chosen picture is stored with its title, alt text, caption, credit, licence and file name.\n- Settings for keys, pictures per page, shape, Openverse's collections and licences, captions and file names.\n- Searches are kept for 24 hours.\n\n## [0.1.0] - 25/11/2026\n\n### Added\n\n- Foundation for the Teme port of WordPress IMGVerse: package shell and an\n  inventory of the WordPress plugin's features.\n",
+                "changelog": "All notable changes to this package are documented in this file.\n\nThe format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [1.1.2] - 01/01/2027\n\n### Changed\n\n- Ready for Teme 5. It works on earlier versions as before.\n\n## [1.1.1] - 31/12/2026\n\n### Changed\n\n- When Openverse blocks a site's server, the message says so instead of suggesting to try again.\n\n## [1.1.0] - 28/12/2026\n\n### Added\n\n- Filters beside the search box. Stock photos: service and shape. Openverse: collection, shape and licence.\n- Messages that say what to do: which key is missing, a key the service refused, a search limit that is used up, or a picture that is gone.\n- An icon.\n\n### Changed\n\n- Stock photos asks its services at the same time, so a search takes about as long as the slowest one.\n- Pixabay is left out of a search for square pictures, which it can't do, instead of showing other shapes.\n- Needs Teme 2.8 or later (developer kit 1.30).\n\n### Removed\n\n- The Shape and Openverse collections settings, now chosen for each search in the tab. The Openverse licences setting stays, and a search never goes past it.\n\n## [1.0.0] - 28/12/2026\n\n### Added\n\n- A Stock photos tab in the media picker, which searches Unsplash, Pexels and Pixabay together.\n- An Openverse tab, for Flickr, iNaturalist, the New York Public Library and Rawpixel.\n- A chosen picture is stored with its title, alt text, caption, credit, licence and file name.\n- Settings for keys, pictures per page, shape, Openverse's collections and licences, captions and file names.\n- Searches are kept for 24 hours.\n\n## [0.1.0] - 25/11/2026\n\n### Added\n\n- Foundation for the Teme port of WordPress IMGVerse: package shell and an\n  inventory of the WordPress plugin's features.\n",
                 "links": {
                     "source": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme",
                     "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
