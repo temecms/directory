@@ -351,6 +351,45 @@
                     "reference": "e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a"
                 },
                 "time": "2026-12-31T04:44:36Z"
+            },
+            "0.4.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/68c2a9018f5f11568666348caf6cd16766fee6d7",
+                    "reference": "68c2a9018f5f11568666348caf6cd16766fee6d7",
+                    "shasum": "72bcfb9458e237d68c85441a5f48a7deee1fc963"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "68c2a9018f5f11568666348caf6cd16766fee6d7"
+                },
+                "time": "2027-01-01T07:55:35Z"
             }
         },
         "krafty-sprouts/apple-news": {
@@ -1336,6 +1375,45 @@
                     "reference": "41cf002d445dc789a01cff180c9259b0d0c5aeb3"
                 },
                 "time": "2026-12-28T19:56:28Z"
+            },
+            "1.4.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "homepage": "https://temecms.com/plugins/sharely/",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.4.0",
+                "version_normalized": "1.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/91ceb42a08278a6c4bce472116d26cd8368deee5",
+                    "reference": "91ceb42a08278a6c4bce472116d26cd8368deee5",
+                    "shasum": "e7e108573d625a7d52aea43d042866a7a67453b3"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "91ceb42a08278a6c4bce472116d26cd8368deee5"
+                },
+                "time": "2027-01-01T07:56:46Z"
             }
         },
         "krafty-sprouts/smart-image-matcher": {
@@ -1736,6 +1814,44 @@
                     "reference": "868c2c8392b5abb8d2d4575f93fa34bb043deb44"
                 },
                 "time": "2026-12-28T19:37:33Z"
+            },
+            "0.4.0": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/b102201ea6a2b2a72ada377a4a4cab643a750dac",
+                    "reference": "b102201ea6a2b2a72ada377a4a4cab643a750dac",
+                    "shasum": "40bf12d98aea89a257a3a45cc54da4625eb66449"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme.git",
+                    "reference": "b102201ea6a2b2a72ada377a4a4cab643a750dac"
+                },
+                "time": "2027-01-01T07:56:52Z"
             }
         },
         "krafty-sprouts/zenith": {
