@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 62,
-    "generated": "2027-01-01T09:06:04Z",
-    "expires": "2027-01-15T09:06:04Z",
+    "sequence": 63,
+    "generated": "2027-01-01T17:26:41Z",
+    "expires": "2027-01-15T17:26:41Z",
     "composer": {
-        "path": "files/6c8e9a8cad1313e4d3add32007af8b53cee287e5fe3a0af6539451a410af6826.json",
-        "sha256": "6c8e9a8cad1313e4d3add32007af8b53cee287e5fe3a0af6539451a410af6826"
+        "path": "files/54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee.json",
+        "sha256": "54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee"
     },
     "packages": [
         {
@@ -21,25 +21,15 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.4.0",
+            "latest": "0.5.0",
             "updated": "2027-01-01",
             "listed": "2026-12-26",
             "works_with": [
-                "4.3",
-                "4.4",
-                "4.5",
-                "4.6",
-                "4.7",
-                "4.8",
-                "4.9",
-                "4.10",
-                "4.11",
-                "4.12",
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/2c3dc03f3213ebd20077e6e2de12e42b2602ba56dc807678614d52cdb93ea18f.json",
-            "detail_sha256": "2c3dc03f3213ebd20077e6e2de12e42b2602ba56dc807678614d52cdb93ea18f"
+            "detail": "files/4a83f87b8dceee1fb449efc7f0bddbb21db9f97e9c50f59289fcfaf5ed6636d8.json",
+            "detail_sha256": "4a83f87b8dceee1fb449efc7f0bddbb21db9f97e9c50f59289fcfaf5ed6636d8"
         },
         {
             "name": "krafty-sprouts/apple-news",
