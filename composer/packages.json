@@ -2446,6 +2446,41 @@
                     "reference": "648d4a35e02813c94dd9423de5051e0608af2c02"
                 },
                 "time": "2027-01-01T07:43:48Z"
+            },
+            "1.5.0": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.5.0",
+                "version_normalized": "1.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/1f2fd7bd72d13c58c7546b75ce6fafa354453eb3",
+                    "reference": "1f2fd7bd72d13c58c7546b75ce6fafa354453eb3",
+                    "shasum": "8ca129fff850769067631a4d8be8d74cd376ff55"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "1f2fd7bd72d13c58c7546b75ce6fafa354453eb3"
+                },
+                "time": "2027-01-02T10:08:05Z"
             }
         },
         "temecms/theme-temecms": {
