@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 63,
-    "generated": "2027-01-01T17:26:41Z",
-    "expires": "2027-01-15T17:26:41Z",
+    "sequence": 64,
+    "generated": "2027-01-02T07:16:30Z",
+    "expires": "2027-01-16T07:16:30Z",
     "composer": {
         "path": "files/54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee.json",
         "sha256": "54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee"
@@ -28,8 +28,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/4a83f87b8dceee1fb449efc7f0bddbb21db9f97e9c50f59289fcfaf5ed6636d8.json",
-            "detail_sha256": "4a83f87b8dceee1fb449efc7f0bddbb21db9f97e9c50f59289fcfaf5ed6636d8"
+            "detail": "files/9c1a83a35544694d3faeeaa208ea970b336009ec12c61f5a1be2a84d4ca41bc6.json",
+            "detail_sha256": "9c1a83a35544694d3faeeaa208ea970b336009ec12c61f5a1be2a84d4ca41bc6"
         },
         {
             "name": "krafty-sprouts/apple-news",
@@ -185,8 +185,8 @@
                 "5.0"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/editorial-planner/0.2.3/28eca4cb076310d1.png",
-            "detail": "files/ac8c87a6410aa91b609b8e3ef582dde9056c67a430881ed1fbe661f9eedef47d.json",
-            "detail_sha256": "ac8c87a6410aa91b609b8e3ef582dde9056c67a430881ed1fbe661f9eedef47d"
+            "detail": "files/cc8764f041f5b72f5bf671dc78bc6fef199bbc15383a05ebc17bb7c21fe2d641.json",
+            "detail_sha256": "cc8764f041f5b72f5bf671dc78bc6fef199bbc15383a05ebc17bb7c21fe2d641"
         },
         {
             "name": "krafty-sprouts/imgverse",

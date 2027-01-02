@@ -58,8 +58,20 @@
     "license": "GPL-2.0-or-later",
     "php": "^8.4",
     "stars": 0,
-    "issues": 4,
+    "issues": 5,
     "releases": [
+        {
+            "version": "0.6.0",
+            "date": "2027-01-02",
+            "works_with": [
+                "5.0"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/48c125aa6f9bb77fee3218aa526bddefd8cb3f65",
+                "sha256": "22675710d5d2a2200943ddcfade7f9003df240d824130e86cb907ad4c6340fef"
+            },
+            "held": true
+        },
         {
             "version": "0.5.0",
             "date": "2027-01-01",
