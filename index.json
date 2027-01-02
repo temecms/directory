@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 67,
-    "generated": "2027-01-02T10:10:51Z",
-    "expires": "2027-01-16T10:10:51Z",
+    "sequence": 68,
+    "generated": "2027-01-02T10:23:16Z",
+    "expires": "2027-01-16T10:23:16Z",
     "composer": {
-        "path": "files/0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850.json",
-        "sha256": "0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850"
+        "path": "files/682c26a0a3acf897c32eb6d66136555a2d8102b4d13702cac69f394123a122f4.json",
+        "sha256": "682c26a0a3acf897c32eb6d66136555a2d8102b4d13702cac69f394123a122f4"
     },
     "packages": [
         {
@@ -554,7 +554,7 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.5.0",
+            "latest": "1.6.0",
             "updated": "2027-01-02",
             "listed": "2026-12-18",
             "works_with": [
@@ -570,8 +570,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/48ff4ae57accf0d32b8df1c58868ff60fac1b51317e353189719760bd8e9ebd8.json",
-            "detail_sha256": "48ff4ae57accf0d32b8df1c58868ff60fac1b51317e353189719760bd8e9ebd8"
+            "detail": "files/d20692064bef92ed51ce59c027bcb075675e8233eb8764179766d42e811ecc2a.json",
+            "detail_sha256": "d20692064bef92ed51ce59c027bcb075675e8233eb8764179766d42e811ecc2a"
         },
         {
             "name": "krafty-sprouts/yenimibo",
@@ -587,8 +587,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.4.0",
-            "updated": "2027-01-01",
+            "latest": "0.5.0",
+            "updated": "2027-01-02",
             "listed": "2026-12-28",
             "works_with": [
                 "2.8",
@@ -618,9 +618,9 @@
                 "4.12",
                 "5.0"
             ],
-            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.4.0/6d5de77a94c724ec.png",
-            "detail": "files/845fc265729972901a1a46b9eb1c4619fa0bf492f64adb31bf258a83b607828f.json",
-            "detail_sha256": "845fc265729972901a1a46b9eb1c4619fa0bf492f64adb31bf258a83b607828f"
+            "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.5.0/6d5de77a94c724ec.png",
+            "detail": "files/ee1c1bc72ba698231a4ff7c603526cb0440f205f294be9d826e90456fae7124b.json",
+            "detail_sha256": "ee1c1bc72ba698231a4ff7c603526cb0440f205f294be9d826e90456fae7124b"
         },
         {
             "name": "krafty-sprouts/zenith",

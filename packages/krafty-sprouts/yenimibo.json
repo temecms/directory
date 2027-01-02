@@ -13,8 +13,8 @@
         "name": "Krafty Sprouts Media, LLC",
         "github": "Krafty-Sprouts-Media-LLC"
     },
-    "latest": "0.4.0",
-    "updated": "2027-01-01",
+    "latest": "0.5.0",
+    "updated": "2027-01-02",
     "listed": "2026-12-28",
     "works_with": [
         "2.8",
@@ -44,9 +44,9 @@
         "4.12",
         "5.0"
     ],
-    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.4.0/6d5de77a94c724ec.png",
-    "readme": "Receives the articles you write in [Yenimibo](https://yenimibo.com) and keeps them up to date on your Teme site.\n\n## What it does\n\n- Adds an article with its title, address, category, author, featured image, description, focus keyword and language: as a draft, in review, published, or published for signed-in people only. Teme turns it into its own blocks.\n- Updates the same article when you send it again. A published article stays live: sent as a draft, the changes wait until someone publishes them.\n- Links the language versions of one article.\n- Gives Teme SEO the focus keyword as the article's target keyword, where that plugin is on. A target keyword the article already has is never replaced. Without Teme SEO the keyword stays in Yenimibo.\n\nIt keeps no data of its own, and it never contacts another service: Yenimibo calls your site, not the other way round.\n\n## Set it up\n\n1. Install and enable **Yenimibo** under **Plugins**.\n2. Under **Settings › API tokens** (**Management API** on older versions of Teme), turn the API on and create a token. Choose the person articles are sent as: Yenimibo can do only what that person may do.\n3. Give the token **Read the site**, **Upload media** and **Run plugin tools**.\n4. In Yenimibo, open **Sites**, choose **Teme**, and enter your site's address and the token.\n\nYour site must be reachable on the public internet.\n\n## What it asks for\n\n| Permission | Why |\n|---|---|\n| Read posts and pages, drafts included | To find the article sent before, so it can be updated |\n| Create and change content | To add and update articles, for the token's person |\n| Add categories and tags | To add a category or tag an article names and your site doesn't have yet, where the token's person may |\n| Ask Teme SEO to act | To set an article's target keyword, where Teme SEO is on. The plugin works without it |\n| Offer tools | The four tools Yenimibo calls: check the connection, find an article, save an article, link language versions |\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30). PHP 8.4.\n\n## Licence\n\nGPL-2.0-or-later.\n",
-    "changelog": "## 0.4.0 - 01/01/2027\n\n### Changed\n\n- Ready for Teme 5. It works on earlier versions as before.\n- The update asks for one more permission: to add categories and tags. An article you send with a tag your site doesn't have yet adds it, as before; Teme 5 asks you about that.\n\n## 0.3.0 - 28/12/2026\n\n### Removed\n\n- The **Yenimibo** tab in Search and social. It repeated Teme SEO's target keyword, and changing it there changed nothing else. The keyword still goes to Teme SEO.\n\n## 0.2.0 - 28/12/2026\n\nFirst public release.\n\n### Added\n\n- Sending an article again changes its category and leaves its tags.\n- An article sent before can be put in review.\n- Articles only signed-in people may read.\n- Teme SEO's target keyword is set when the article has none.\n\n### Changed\n\n- Needs Teme 2.8 or later.\n- A new article arrives in one revision.\n\n## 0.1.0 - 23/12/2026\n\n- First version: check the connection, find an article, add or update an article, and link its language versions. Never released.\n",
+    "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.5.0/6d5de77a94c724ec.png",
+    "readme": "Receives the articles you write in [Yenimibo](https://yenimibo.com) and keeps them up to date on your Teme site.\n\n## What it does\n\n- Adds an article with its title, address, category, author, featured image, description, focus keyword and language: as a draft, in review, published, or published for signed-in people only. Teme turns it into its own blocks.\n- Updates the same article when you send it again. A published article stays live: sent as a draft, the changes wait until someone publishes them.\n- Links the language versions of one article.\n- Gives Teme SEO the focus keyword as the article's target keyword, where that plugin is on. A target keyword the article already has is never replaced. Without Teme SEO the keyword stays in Yenimibo.\n- Tells Telema which keyword the article was written for, where that plugin is on. The article is linked to it, whatever its headline and address say.\n\nIt keeps no data of its own, and it never contacts another service: Yenimibo calls your site, not the other way round.\n\n## Set it up\n\n1. Install and enable **Yenimibo** under **Plugins**.\n2. Under **Settings › API tokens** (**Management API** on older versions of Teme), turn the API on and create a token. Choose the person articles are sent as: Yenimibo can do only what that person may do.\n3. Give the token **Read the site**, **Upload media** and **Run plugin tools**.\n4. In Yenimibo, open **Sites**, choose **Teme**, and enter your site's address and the token.\n\nYour site must be reachable on the public internet.\n\n## What it asks for\n\n| Permission | Why |\n|---|---|\n| Read posts and pages, drafts included | To find the article sent before, so it can be updated |\n| Create and change content | To add and update articles, for the token's person |\n| Add categories and tags | To add a category or tag an article names and your site doesn't have yet, where the token's person may |\n| Ask Teme SEO to act | To set an article's target keyword, where Teme SEO is on. The plugin works without it |\n| Ask Telema to act | To link an article to its keyword, where Telema is on. The plugin works without it |\n| Offer tools | The four tools Yenimibo calls: check the connection, find an article, save an article, link language versions |\n\n## Requirements\n\nTeme 2.8 or later (developer kit 1.30). PHP 8.4.\n\n## Licence\n\nGPL-2.0-or-later.\n",
+    "changelog": "## 0.5.0 - 02/01/2027\n\n**After updating, open Plugins and agree to the update.** It asks for one new thing: to ask Telema to act. Articles can't be sent until someone agrees.\n\n### Added\n\n- Telema's plugin is told which keyword an article was written for (#4). The article is linked to it even when its headline and address don't contain the keyword. This needs Telema for Teme 1.6; without it, nothing changes.\n\n## 0.4.0 - 01/01/2027\n\n### Changed\n\n- Ready for Teme 5. It works on earlier versions as before.\n- The update asks for one more permission: to add categories and tags. An article you send with a tag your site doesn't have yet adds it, as before; Teme 5 asks you about that.\n\n## 0.3.0 - 28/12/2026\n\n### Removed\n\n- The **Yenimibo** tab in Search and social. It repeated Teme SEO's target keyword, and changing it there changed nothing else. The keyword still goes to Teme SEO.\n\n## 0.2.0 - 28/12/2026\n\nFirst public release.\n\n### Added\n\n- Sending an article again changes its category and leaves its tags.\n- An article sent before can be put in review.\n- Articles only signed-in people may read.\n- Teme SEO's target keyword is set when the article has none.\n\n### Changed\n\n- Needs Teme 2.8 or later.\n- A new article arrives in one revision.\n\n## 0.1.0 - 23/12/2026\n\n- First version: check the connection, find an article, add or update an article, and link its language versions. Never released.\n",
     "screenshots": [],
     "capabilities": [
         {
@@ -82,6 +82,43 @@
     "stars": 0,
     "issues": 1,
     "releases": [
+        {
+            "version": "0.5.0",
+            "date": "2027-01-02",
+            "works_with": [
+                "2.8",
+                "2.9",
+                "2.10",
+                "2.11",
+                "2.12",
+                "2.13",
+                "2.14",
+                "3.0",
+                "3.1",
+                "3.2",
+                "3.3",
+                "3.4",
+                "4.0",
+                "4.1",
+                "4.2",
+                "4.3",
+                "4.4",
+                "4.5",
+                "4.6",
+                "4.7",
+                "4.8",
+                "4.9",
+                "4.10",
+                "4.11",
+                "4.12",
+                "5.0"
+            ],
+            "dist": {
+                "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/f77ac6e0772644bbddaa6be6cdd051a65a88fc61",
+                "sha256": "bc94f42f5bcfca8392d6286eb2beea88e3a5644da6f3e25bc068f4fa3dbb7730"
+            },
+            "held": false
+        },
         {
             "version": "0.4.0",
             "date": "2027-01-01",
