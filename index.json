@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 64,
-    "generated": "2027-01-02T07:16:30Z",
-    "expires": "2027-01-16T07:16:30Z",
+    "sequence": 65,
+    "generated": "2027-01-02T07:23:47Z",
+    "expires": "2027-01-16T07:23:47Z",
     "composer": {
-        "path": "files/54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee.json",
-        "sha256": "54b0b1e5e71f029a669f76f43b969cda6267124c991e2ddd789d2098aeb8a2ee"
+        "path": "files/4849c657bc8f71acfe8b6b395a41ff431f214f10b4df9c88a839a8f094c7be1f.json",
+        "sha256": "4849c657bc8f71acfe8b6b395a41ff431f214f10b4df9c88a839a8f094c7be1f"
     },
     "packages": [
         {
@@ -21,15 +21,15 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.5.0",
-            "updated": "2027-01-01",
+            "latest": "0.6.0",
+            "updated": "2027-01-02",
             "listed": "2026-12-26",
             "works_with": [
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/9c1a83a35544694d3faeeaa208ea970b336009ec12c61f5a1be2a84d4ca41bc6.json",
-            "detail_sha256": "9c1a83a35544694d3faeeaa208ea970b336009ec12c61f5a1be2a84d4ca41bc6"
+            "detail": "files/256167522ab98163ece7960c6643f9d4051ed603ca5d42417709b018e74164bf.json",
+            "detail_sha256": "256167522ab98163ece7960c6643f9d4051ed603ca5d42417709b018e74164bf"
         },
         {
             "name": "krafty-sprouts/apple-news",
@@ -554,8 +554,8 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "1.4.1",
-            "updated": "2027-01-01",
+            "latest": "1.5.0",
+            "updated": "2027-01-02",
             "listed": "2026-12-18",
             "works_with": [
                 "4.4",
@@ -570,8 +570,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/cf5e7207fe05ce592b6237a1f3bd0658cac108fa5de39ea2105db54631c4af79.json",
-            "detail_sha256": "cf5e7207fe05ce592b6237a1f3bd0658cac108fa5de39ea2105db54631c4af79"
+            "detail": "files/74dcf9ea41a532a245ee5b06ec87133bbf5c2ad018d6c5bcbb853714dae3ed86.json",
+            "detail_sha256": "74dcf9ea41a532a245ee5b06ec87133bbf5c2ad018d6c5bcbb853714dae3ed86"
         },
         {
             "name": "krafty-sprouts/yenimibo",

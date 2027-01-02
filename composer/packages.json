@@ -429,6 +429,45 @@
                     "reference": "bd071b76859f35f6e1b701521d962bcb5c6cc0a8"
                 },
                 "time": "2027-01-01T17:25:00Z"
+            },
+            "0.6.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.6.0",
+                "version_normalized": "0.6.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/48c125aa6f9bb77fee3218aa526bddefd8cb3f65",
+                    "reference": "48c125aa6f9bb77fee3218aa526bddefd8cb3f65",
+                    "shasum": "1347abd23e99b07e4ebf938069645adcce01fa0e"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "48c125aa6f9bb77fee3218aa526bddefd8cb3f65"
+                },
+                "time": "2027-01-02T07:14:04Z"
             }
         },
         "krafty-sprouts/apple-news": {
@@ -1775,6 +1814,46 @@
                     "reference": "103b11132af1473f07e8555391db692186c45442"
                 },
                 "time": "2027-01-01T07:56:45Z"
+            },
+            "1.5.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.39 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.5.0",
+                "version_normalized": "1.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/37741b5d880a61a0221e081865c5d20b43e6cab2",
+                    "reference": "37741b5d880a61a0221e081865c5d20b43e6cab2",
+                    "shasum": "d9776a8fed688569c9cb2405d6ffd7ae62a4c48a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "37741b5d880a61a0221e081865c5d20b43e6cab2"
+                },
+                "time": "2027-01-02T07:17:21Z"
             }
         },
         "krafty-sprouts/yenimibo": {

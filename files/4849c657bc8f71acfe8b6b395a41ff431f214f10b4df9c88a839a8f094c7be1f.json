@@ -1,0 +1,2477 @@
+{
+    "packages": {
+        "krafty-sprouts/adplacr": {
+            "0.2.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.2.0",
+                "version_normalized": "0.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/12330f7f1fbf8bf861909ab9b400a751be8239f9",
+                    "reference": "12330f7f1fbf8bf861909ab9b400a751be8239f9",
+                    "shasum": "ca094860b1f46e5f9bdeb979be582fb99ed37d21"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "12330f7f1fbf8bf861909ab9b400a751be8239f9"
+                },
+                "time": "2026-12-26T16:16:11Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/9fa20a6ccb613c4275d5bf8c8fdc91c01df24672",
+                    "reference": "9fa20a6ccb613c4275d5bf8c8fdc91c01df24672",
+                    "shasum": "ac96eefbaeb0d0d9ac2228953485560ebaaf2c79"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "9fa20a6ccb613c4275d5bf8c8fdc91c01df24672"
+                },
+                "time": "2026-12-27T17:53:50Z"
+            },
+            "0.3.1": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.1",
+                "version_normalized": "0.3.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/6d8bfac58c572a55301e07c70bfb54378827a395",
+                    "reference": "6d8bfac58c572a55301e07c70bfb54378827a395",
+                    "shasum": "9a10f1a028ea5f5a0192838274e3bf97bd4dd36d"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "6d8bfac58c572a55301e07c70bfb54378827a395"
+                },
+                "time": "2026-12-27T19:07:57Z"
+            },
+            "0.3.2": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.2",
+                "version_normalized": "0.3.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/50248c2c88734a0e5b7373468dd8f83f977fa93b",
+                    "reference": "50248c2c88734a0e5b7373468dd8f83f977fa93b",
+                    "shasum": "1642b3b06d442301430fbd2643769a818b8a57da"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "50248c2c88734a0e5b7373468dd8f83f977fa93b"
+                },
+                "time": "2026-12-27T19:21:37Z"
+            },
+            "0.3.3": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.3",
+                "version_normalized": "0.3.3.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/389bed7dc3390ff3b3b183cd836a2303980987aa",
+                    "reference": "389bed7dc3390ff3b3b183cd836a2303980987aa",
+                    "shasum": "3497544b5f76a3304af18f0f606d63205ac06d31"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "389bed7dc3390ff3b3b183cd836a2303980987aa"
+                },
+                "time": "2026-12-27T20:05:16Z"
+            },
+            "0.3.4": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.4",
+                "version_normalized": "0.3.4.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/c92d06fd8f31c7a1e8078181e2a2deddd9ad38a3",
+                    "reference": "c92d06fd8f31c7a1e8078181e2a2deddd9ad38a3",
+                    "shasum": "39e855bae49f78ac7348c700247e1dc1e38773b2"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "c92d06fd8f31c7a1e8078181e2a2deddd9ad38a3"
+                },
+                "time": "2026-12-27T21:10:16Z"
+            },
+            "0.3.5": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.5",
+                "version_normalized": "0.3.5.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/609b41609af64c3b8b6867dc3302641300222d26",
+                    "reference": "609b41609af64c3b8b6867dc3302641300222d26",
+                    "shasum": "5cedfac64936a094fd66a0e519719cdfd4870353"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "609b41609af64c3b8b6867dc3302641300222d26"
+                },
+                "time": "2026-12-28T04:01:52Z"
+            },
+            "0.3.6": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.6",
+                "version_normalized": "0.3.6.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/6ef93a1cb7364e6fae043b2d87600b907eea3da2",
+                    "reference": "6ef93a1cb7364e6fae043b2d87600b907eea3da2",
+                    "shasum": "178dd91ae34506b5386a6b3e44b6b78a1e868ed9"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "6ef93a1cb7364e6fae043b2d87600b907eea3da2"
+                },
+                "time": "2026-12-28T15:38:20Z"
+            },
+            "0.3.7": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.3.7",
+                "version_normalized": "0.3.7.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a",
+                    "reference": "e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a",
+                    "shasum": "c299bc18b50f171fe7962f0c6732ad7fc3a2ac5b"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "e3140d7eed681b8bbdb6f6c64d499d97e3eeac9a"
+                },
+                "time": "2026-12-31T04:44:36Z"
+            },
+            "0.4.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.38 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/68c2a9018f5f11568666348caf6cd16766fee6d7",
+                    "reference": "68c2a9018f5f11568666348caf6cd16766fee6d7",
+                    "shasum": "72bcfb9458e237d68c85441a5f48a7deee1fc963"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "68c2a9018f5f11568666348caf6cd16766fee6d7"
+                },
+                "time": "2027-01-01T07:55:35Z"
+            },
+            "0.5.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.5.0",
+                "version_normalized": "0.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/bd071b76859f35f6e1b701521d962bcb5c6cc0a8",
+                    "reference": "bd071b76859f35f6e1b701521d962bcb5c6cc0a8",
+                    "shasum": "26c04cdb87770f1078e8dd124a4cc1d806da73e0"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "bd071b76859f35f6e1b701521d962bcb5c6cc0a8"
+                },
+                "time": "2027-01-01T17:25:00Z"
+            },
+            "0.6.0": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.6.0",
+                "version_normalized": "0.6.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/48c125aa6f9bb77fee3218aa526bddefd8cb3f65",
+                    "reference": "48c125aa6f9bb77fee3218aa526bddefd8cb3f65",
+                    "shasum": "1347abd23e99b07e4ebf938069645adcce01fa0e"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "48c125aa6f9bb77fee3218aa526bddefd8cb3f65"
+                },
+                "time": "2027-01-02T07:14:04Z"
+            }
+        },
+        "krafty-sprouts/apple-news": {
+            "0.1.0": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "version": "0.1.0",
+                "version_normalized": "0.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/535471939646230ae9a3d80742e832b182609fdf",
+                    "reference": "535471939646230ae9a3d80742e832b182609fdf",
+                    "shasum": "17e92918d1baab334a7c00cc8edd62ea901f1b3c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news.git",
+                    "reference": "535471939646230ae9a3d80742e832b182609fdf"
+                },
+                "time": "2026-12-26T06:50:20Z"
+            },
+            "0.1.1": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "version": "0.1.1",
+                "version_normalized": "0.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/e87a805056b2884f879180f19d15cba0a53f1354",
+                    "reference": "e87a805056b2884f879180f19d15cba0a53f1354",
+                    "shasum": "f4737d423ed5ff0e07e9be5ed1b3ae0281c46ead"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news.git",
+                    "reference": "e87a805056b2884f879180f19d15cba0a53f1354"
+                },
+                "time": "2026-12-27T11:05:35Z"
+            },
+            "0.1.2": {
+                "name": "krafty-sprouts/apple-news",
+                "type": "teme-plugin",
+                "description": "Sends your articles to your Apple News channel and keeps them up to date. Early version: it can’t take articles down there yet, or send the pictures inside them.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.36 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AppleNews\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news/security"
+                },
+                "version": "0.1.2",
+                "version_normalized": "0.1.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/apple-news/zipball/0eaa460f2a1be5b4c4cafd0f031bb6ee5c7b5a89",
+                    "reference": "0eaa460f2a1be5b4c4cafd0f031bb6ee5c7b5a89",
+                    "shasum": "5e3e15ec23f39cac41672f56ad5ce5fc5039e031"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/apple-news.git",
+                    "reference": "0eaa460f2a1be5b4c4cafd0f031bb6ee5c7b5a89"
+                },
+                "time": "2027-01-01T07:55:42Z"
+            }
+        },
+        "krafty-sprouts/causerie": {
+            "0.2.1": {
+                "name": "krafty-sprouts/causerie",
+                "description": "Causerie, a magazine theme for Teme, with a bold colour rail and room for any number of languages",
+                "type": "teme-theme",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/causerie/issues"
+                },
+                "require": {
+                    "php": "^8.4"
+                },
+                "version": "0.2.1",
+                "version_normalized": "0.2.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/causerie/zipball/a5c48c82b9c7073dea021db81b39c63719a22023",
+                    "reference": "a5c48c82b9c7073dea021db81b39c63719a22023",
+                    "shasum": "5955cfc71c5669560ba4fd8fbb58ecb8bf08d449"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/causerie.git",
+                    "reference": "a5c48c82b9c7073dea021db81b39c63719a22023"
+                },
+                "time": "2026-12-28T04:45:39Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/causerie",
+                "description": "Causerie, a magazine theme for Teme, with a bold colour rail and room for any number of languages",
+                "type": "teme-theme",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/causerie/issues"
+                },
+                "require": {
+                    "php": "^8.4"
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/causerie/zipball/d22e62c67df8bebd614b8ded3d736d05d61a6e9d",
+                    "reference": "d22e62c67df8bebd614b8ded3d736d05d61a6e9d",
+                    "shasum": "8d45a8c3759ee67b20f5785d49cb75f62de11b14"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/causerie.git",
+                    "reference": "d22e62c67df8bebd614b8ded3d736d05d61a6e9d"
+                },
+                "time": "2026-12-29T23:06:09Z"
+            }
+        },
+        "krafty-sprouts/editorial-planner": {
+            "0.2.2": {
+                "name": "krafty-sprouts/editorial-planner",
+                "type": "teme-plugin",
+                "description": "Plan articles as a team: a calendar, a board, assignments, private notes and statuses of your own.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\EditorialPlanner\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/security"
+                },
+                "version": "0.2.2",
+                "version_normalized": "0.2.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/editorial-planner/zipball/93f61461f9c8e76aa38e0e8355b785dea4561a5b",
+                    "reference": "93f61461f9c8e76aa38e0e8355b785dea4561a5b",
+                    "shasum": "8b71086887efafb2b335df20019e69bfe9be5e13"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner.git",
+                    "reference": "93f61461f9c8e76aa38e0e8355b785dea4561a5b"
+                },
+                "time": "2026-12-26T16:21:33Z"
+            },
+            "0.2.3": {
+                "name": "krafty-sprouts/editorial-planner",
+                "type": "teme-plugin",
+                "description": "Plan articles as a team: a calendar, a board, assignments, private notes and statuses of your own.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\EditorialPlanner\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner/security"
+                },
+                "version": "0.2.3",
+                "version_normalized": "0.2.3.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/editorial-planner/zipball/e78922f700dc86228fbedd2876d7c25d51bdbfcf",
+                    "reference": "e78922f700dc86228fbedd2876d7c25d51bdbfcf",
+                    "shasum": "1660741789dac40b65bec0c3d4fb38d4894d3488"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/editorial-planner.git",
+                    "reference": "e78922f700dc86228fbedd2876d7c25d51bdbfcf"
+                },
+                "time": "2027-01-01T07:55:45Z"
+            }
+        },
+        "krafty-sprouts/imgverse": {
+            "1.0.0": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/d645ecb5fcefe30ca6e1e518cb96dd16fcb4b42e",
+                    "reference": "d645ecb5fcefe30ca6e1e518cb96dd16fcb4b42e",
+                    "shasum": "f81b6ae260703369551f0f01e09d83fc81e32c0c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme.git",
+                    "reference": "d645ecb5fcefe30ca6e1e518cb96dd16fcb4b42e"
+                },
+                "time": "2026-12-28T07:14:38Z"
+            },
+            "1.1.0": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "version": "1.1.0",
+                "version_normalized": "1.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/7219431ce4891a09d4ab0540775cd1937139ed8c",
+                    "reference": "7219431ce4891a09d4ab0540775cd1937139ed8c",
+                    "shasum": "a03d3a11ff808f50a5147a0fe1140c2a00bbcf4c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme.git",
+                    "reference": "7219431ce4891a09d4ab0540775cd1937139ed8c"
+                },
+                "time": "2026-12-28T21:21:46Z"
+            },
+            "1.1.1": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "version": "1.1.1",
+                "version_normalized": "1.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/a9e72059c176d1fa7ad163dcb76118449103a8dd",
+                    "reference": "a9e72059c176d1fa7ad163dcb76118449103a8dd",
+                    "shasum": "3b4ed9e93c6faffa828cf3cf989ca3f547eba775"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme.git",
+                    "reference": "a9e72059c176d1fa7ad163dcb76118449103a8dd"
+                },
+                "time": "2026-12-31T17:44:55Z"
+            },
+            "1.1.2": {
+                "name": "krafty-sprouts/imgverse",
+                "description": "Search Unsplash, Pexels, Pixabay and Openverse from Teme's media picker, and bring a picture into the library with its credit and licence.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ImgVerse\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme/security"
+                },
+                "version": "1.1.2",
+                "version_normalized": "1.1.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/imgverse-for-teme/zipball/534a8188bd79b23f19a00d70fb0e7a6332bee502",
+                    "reference": "534a8188bd79b23f19a00d70fb0e7a6332bee502",
+                    "shasum": "a897e0727411c49625993acb3bb6cadd795bbb50"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/imgverse-for-teme.git",
+                    "reference": "534a8188bd79b23f19a00d70fb0e7a6332bee502"
+                },
+                "time": "2027-01-01T07:55:51Z"
+            }
+        },
+        "krafty-sprouts/junction": {
+            "1.0.0": {
+                "name": "krafty-sprouts/junction",
+                "type": "teme-plugin",
+                "description": "Junction for TemeCMS: send the site's events to Make, Zapier, n8n, Pipedream or any webhook address.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/junction/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/junction#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/junction/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Junction\\": "src/"
+                    }
+                },
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/junction/zipball/778538d24fbd5562ec493e93e8beb4f0dd8db2b3",
+                    "reference": "778538d24fbd5562ec493e93e8beb4f0dd8db2b3",
+                    "shasum": "afd648186ab9ac70b0d3eb31201ca3a84f8462c4"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/junction.git",
+                    "reference": "778538d24fbd5562ec493e93e8beb4f0dd8db2b3"
+                },
+                "time": "2026-12-29T23:08:13Z"
+            },
+            "1.0.1": {
+                "name": "krafty-sprouts/junction",
+                "type": "teme-plugin",
+                "description": "Junction for TemeCMS: send the site's events to Make, Zapier, n8n, Pipedream or any webhook address.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/junction/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/junction#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/junction/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Junction\\": "src/"
+                    }
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/junction/zipball/55289d09a8a7b497a7ffcb032fc342fd818a611d",
+                    "reference": "55289d09a8a7b497a7ffcb032fc342fd818a611d",
+                    "shasum": "d3aae7595eed60e9300520be74b59266182418b6"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/junction.git",
+                    "reference": "55289d09a8a7b497a7ffcb032fc342fd818a611d"
+                },
+                "time": "2026-12-30T18:26:38Z"
+            },
+            "1.0.2": {
+                "name": "krafty-sprouts/junction",
+                "type": "teme-plugin",
+                "description": "Junction for TemeCMS: send the site's events to Make, Zapier, n8n, Pipedream or any webhook address.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/junction/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/junction#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/junction/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Junction\\": "src/"
+                    }
+                },
+                "version": "1.0.2",
+                "version_normalized": "1.0.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/junction/zipball/02d4798443142f682b1a743b73fdefc7be53fb54",
+                    "reference": "02d4798443142f682b1a743b73fdefc7be53fb54",
+                    "shasum": "2a347cc45a3315e9afdf596184e95fef432dd162"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/junction.git",
+                    "reference": "02d4798443142f682b1a743b73fdefc7be53fb54"
+                },
+                "time": "2027-01-01T07:56:02Z"
+            }
+        },
+        "krafty-sprouts/listing-cards": {
+            "0.2.1": {
+                "name": "krafty-sprouts/listing-cards",
+                "description": "Cards in your articles for App Store apps and wordpress.org plugins and themes, with their rating, price and a store button, kept fresh in the background.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.29"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ListingCards\\": "src/"
+                    }
+                },
+                "version": "0.2.1",
+                "version_normalized": "0.2.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/listing-cards/zipball/1b761482c8b27fc195be8b9fe2574fd3613ce157",
+                    "reference": "1b761482c8b27fc195be8b9fe2574fd3613ce157",
+                    "shasum": "cf43b42f1ecbcc532eca7de800db30f7c825056d"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards.git",
+                    "reference": "1b761482c8b27fc195be8b9fe2574fd3613ce157"
+                },
+                "time": "2026-12-26T16:25:09Z"
+            },
+            "0.2.2": {
+                "name": "krafty-sprouts/listing-cards",
+                "description": "Cards in your articles for App Store apps and wordpress.org plugins and themes, with their rating, price and a store button, kept fresh in the background.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards/security"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.29 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\ListingCards\\": "src/"
+                    }
+                },
+                "version": "0.2.2",
+                "version_normalized": "0.2.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/listing-cards/zipball/ed076f943f93380b3e4d1333fae202284da37338",
+                    "reference": "ed076f943f93380b3e4d1333fae202284da37338",
+                    "shasum": "a221cdc7a764f1464c1b13ec68e5f6179d20131a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/listing-cards.git",
+                    "reference": "ed076f943f93380b3e4d1333fae202284da37338"
+                },
+                "time": "2027-01-01T07:56:05Z"
+            }
+        },
+        "krafty-sprouts/pollen": {
+            "1.0.0": {
+                "name": "krafty-sprouts/pollen",
+                "description": "Pollen shares a Teme site's content to social networks: on publish, on a plan, and by re-sharing older items.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "require": {
+                    "php": "^8.4",
+                    "ext-gd": "*",
+                    "ext-sodium": "*",
+                    "teme/contracts": "^1.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Pollen\\": "src/"
+                    }
+                },
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/pollen/zipball/56b2028a557f84b087f35531624cd4c0ecf4dd1d",
+                    "reference": "56b2028a557f84b087f35531624cd4c0ecf4dd1d",
+                    "shasum": "348bfd7b54b936cc4cc21c3bf8c403a8eccc583d"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/pollen.git",
+                    "reference": "56b2028a557f84b087f35531624cd4c0ecf4dd1d"
+                },
+                "time": "2026-12-29T23:04:01Z"
+            },
+            "1.0.1": {
+                "name": "krafty-sprouts/pollen",
+                "description": "Pollen shares a Teme site's content to social networks: on publish, on a plan, and by re-sharing older items.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "require": {
+                    "php": "^8.4",
+                    "ext-gd": "*",
+                    "ext-sodium": "*",
+                    "teme/contracts": "^1.0 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Pollen\\": "src/"
+                    }
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/pollen/zipball/95d9bb5ad29496ad79712cd090d3098805673700",
+                    "reference": "95d9bb5ad29496ad79712cd090d3098805673700",
+                    "shasum": "76cc1459f479cc19507b7ec0bba945aa85a544a9"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/pollen.git",
+                    "reference": "95d9bb5ad29496ad79712cd090d3098805673700"
+                },
+                "time": "2027-01-01T07:56:12Z"
+            }
+        },
+        "krafty-sprouts/schedulely": {
+            "0.1.0": {
+                "name": "krafty-sprouts/schedulely",
+                "type": "teme-plugin",
+                "description": "Schedulely for Teme: give waiting drafts publish times across future days.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Schedulely\\": "src/"
+                    }
+                },
+                "version": "0.1.0",
+                "version_normalized": "0.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/schedulely-for-teme/zipball/90c973584e2d8daa3cf477d9ab7df38521625e1e",
+                    "reference": "90c973584e2d8daa3cf477d9ab7df38521625e1e",
+                    "shasum": "ee8a24478e1389f31833f06ce8f3fb091f3868ae"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme.git",
+                    "reference": "90c973584e2d8daa3cf477d9ab7df38521625e1e"
+                },
+                "time": "2026-12-26T16:26:55Z"
+            },
+            "0.1.1": {
+                "name": "krafty-sprouts/schedulely",
+                "type": "teme-plugin",
+                "description": "Schedulely for Teme: give waiting drafts publish times across future days.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Schedulely\\": "src/"
+                    }
+                },
+                "version": "0.1.1",
+                "version_normalized": "0.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/schedulely-for-teme/zipball/a27fcd4dc011e5c38c414c6dcc298dea6d2896a4",
+                    "reference": "a27fcd4dc011e5c38c414c6dcc298dea6d2896a4",
+                    "shasum": "1e9bf90ff76e203186b07c9356533e7659b46829"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/schedulely-for-teme.git",
+                    "reference": "a27fcd4dc011e5c38c414c6dcc298dea6d2896a4"
+                },
+                "time": "2027-01-01T07:56:23Z"
+            }
+        },
+        "krafty-sprouts/sharely": {
+            "1.1.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.3"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.1.0",
+                "version_normalized": "1.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e",
+                    "reference": "c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e",
+                    "shasum": "a4983bfc991941f0be35ad24a10128d682d30e87"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "c5aba7ee0a656dc0d31519e669c4cc2dfd4cb44e"
+                },
+                "time": "2026-11-22T09:02:53Z"
+            },
+            "1.2.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/5bf5a33643cb44f4ed8d2965857f94dcf8f83baf",
+                    "reference": "5bf5a33643cb44f4ed8d2965857f94dcf8f83baf",
+                    "shasum": "386818e674d6f1989eb27d76b9fb32eec9601bee"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "5bf5a33643cb44f4ed8d2965857f94dcf8f83baf"
+                },
+                "time": "2026-12-28T05:32:54Z"
+            },
+            "1.3.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "homepage": "https://temecms.com/plugins/sharely/",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.3.0",
+                "version_normalized": "1.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/cb5b7e25a01673b87178cbb2dd4b4333cf423bff",
+                    "reference": "cb5b7e25a01673b87178cbb2dd4b4333cf423bff",
+                    "shasum": "edceb6ed00e6c3c2b664c18c37c39e3daa04089c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "cb5b7e25a01673b87178cbb2dd4b4333cf423bff"
+                },
+                "time": "2026-12-28T06:31:55Z"
+            },
+            "1.3.1": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "homepage": "https://temecms.com/plugins/sharely/",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.3.1",
+                "version_normalized": "1.3.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/2fe14a5a4917ad13ce94072232992462a9d929ca",
+                    "reference": "2fe14a5a4917ad13ce94072232992462a9d929ca",
+                    "shasum": "9426d79441ae4027dae28c647dbefcfc43dfcc61"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "2fe14a5a4917ad13ce94072232992462a9d929ca"
+                },
+                "time": "2026-12-28T15:13:19Z"
+            },
+            "1.3.2": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "homepage": "https://temecms.com/plugins/sharely/",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.3.2",
+                "version_normalized": "1.3.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/41cf002d445dc789a01cff180c9259b0d0c5aeb3",
+                    "reference": "41cf002d445dc789a01cff180c9259b0d0c5aeb3",
+                    "shasum": "cef637b965715a2364aff07066ff06849f10e17a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "41cf002d445dc789a01cff180c9259b0d0c5aeb3"
+                },
+                "time": "2026-12-28T19:56:28Z"
+            },
+            "1.4.0": {
+                "name": "krafty-sprouts/sharely",
+                "description": "Sharely for TemeCMS: share buttons, a floating share bar, share counts kept on the site, Pinterest, highlight-to-share and follow buttons.",
+                "homepage": "https://temecms.com/plugins/sharely/",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/sharely/issues",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/sharely"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.37 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Sharely\\": "src/"
+                    }
+                },
+                "version": "1.4.0",
+                "version_normalized": "1.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/sharely/zipball/91ceb42a08278a6c4bce472116d26cd8368deee5",
+                    "reference": "91ceb42a08278a6c4bce472116d26cd8368deee5",
+                    "shasum": "e7e108573d625a7d52aea43d042866a7a67453b3"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/sharely.git",
+                    "reference": "91ceb42a08278a6c4bce472116d26cd8368deee5"
+                },
+                "time": "2027-01-01T07:56:46Z"
+            }
+        },
+        "krafty-sprouts/smart-image-matcher": {
+            "1.0.1": {
+                "name": "krafty-sprouts/smart-image-matcher",
+                "type": "teme-plugin",
+                "description": "Smart Image Matcher for Teme: sets an article's featured image from a picture named after it.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.34"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\SmartImageMatcher\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme#readme"
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/zipball/870257507a622c31a0e0e142d3631767fa752039",
+                    "reference": "870257507a622c31a0e0e142d3631767fa752039",
+                    "shasum": "790f4ac069ff6a4edde225854d033c64c639763c"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme.git",
+                    "reference": "870257507a622c31a0e0e142d3631767fa752039"
+                },
+                "time": "2026-12-26T16:12:04Z"
+            },
+            "1.0.2": {
+                "name": "krafty-sprouts/smart-image-matcher",
+                "type": "teme-plugin",
+                "description": "Smart Image Matcher for Teme: sets an article's featured image from a picture named after it.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.34 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\SmartImageMatcher\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme#readme"
+                },
+                "version": "1.0.2",
+                "version_normalized": "1.0.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme/zipball/422b8c4ab350f142c83136c65519fc9b18189faa",
+                    "reference": "422b8c4ab350f142c83136c65519fc9b18189faa",
+                    "shasum": "3f21962900a3d851bd3681c705c1983a2c463bcc"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/smart-image-matcher-for-teme.git",
+                    "reference": "422b8c4ab350f142c83136c65519fc9b18189faa"
+                },
+                "time": "2027-01-01T07:56:36Z"
+            }
+        },
+        "krafty-sprouts/telema-for-teme": {
+            "1.0.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.9"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/d6c318b78015f03f753fbb3dc29df96baf1282e1",
+                    "reference": "d6c318b78015f03f753fbb3dc29df96baf1282e1",
+                    "shasum": "e93c4778f40610327db83f20da3192b5f7e7c943"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "d6c318b78015f03f753fbb3dc29df96baf1282e1"
+                },
+                "time": "2026-12-18T14:42:04Z"
+            },
+            "1.1.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.27"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.1.0",
+                "version_normalized": "1.1.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/766e9e56c3e1846d6d58a9cadecbf97d176cd771",
+                    "reference": "766e9e56c3e1846d6d58a9cadecbf97d176cd771",
+                    "shasum": "94751f618517eb7614b295385d46d2ebfe845d16"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "766e9e56c3e1846d6d58a9cadecbf97d176cd771"
+                },
+                "time": "2026-12-26T15:36:39Z"
+            },
+            "1.2.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.27"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b",
+                    "reference": "b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b",
+                    "shasum": "68a5a5c840d4e4d500e3ffc956a58fd0ad10404b"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "b7c4892ffe7cc4201bbcd0360e5516e6c3b6971b"
+                },
+                "time": "2026-12-28T20:00:45Z"
+            },
+            "1.3.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.39"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.3.0",
+                "version_normalized": "1.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/84a68d5fec2c6f71d294295a228a676e8a164669",
+                    "reference": "84a68d5fec2c6f71d294295a228a676e8a164669",
+                    "shasum": "d217bbfe0b44271ff559d841c71d96fe9f91b51f"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "84a68d5fec2c6f71d294295a228a676e8a164669"
+                },
+                "time": "2026-12-29T22:38:58Z"
+            },
+            "1.4.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.39"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.4.0",
+                "version_normalized": "1.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/aa6eb170dd26b93a8e06f045a8b7978cee0a286a",
+                    "reference": "aa6eb170dd26b93a8e06f045a8b7978cee0a286a",
+                    "shasum": "211a85e8c33a17b2d5601e2fdd77e0777676e93e"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "aa6eb170dd26b93a8e06f045a8b7978cee0a286a"
+                },
+                "time": "2026-12-29T23:07:41Z"
+            },
+            "1.4.1": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.39 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.4.1",
+                "version_normalized": "1.4.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/103b11132af1473f07e8555391db692186c45442",
+                    "reference": "103b11132af1473f07e8555391db692186c45442",
+                    "shasum": "fd5601c0f84e821c57f333cf8ec17a0d499bb9f9"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "103b11132af1473f07e8555391db692186c45442"
+                },
+                "time": "2027-01-01T07:56:45Z"
+            },
+            "1.5.0": {
+                "name": "krafty-sprouts/telema-for-teme",
+                "type": "teme-plugin",
+                "description": "Links each article to its keyword in Telema, and keeps the keyword's status, address and published date up to date.",
+                "license": "GPL-2.0-or-later",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.39 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Telema\\": "src/"
+                    }
+                },
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme#readme",
+                    "security": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme/security"
+                },
+                "version": "1.5.0",
+                "version_normalized": "1.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/telema-for-teme/zipball/37741b5d880a61a0221e081865c5d20b43e6cab2",
+                    "reference": "37741b5d880a61a0221e081865c5d20b43e6cab2",
+                    "shasum": "d9776a8fed688569c9cb2405d6ffd7ae62a4c48a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/telema-for-teme.git",
+                    "reference": "37741b5d880a61a0221e081865c5d20b43e6cab2"
+                },
+                "time": "2027-01-02T07:17:21Z"
+            }
+        },
+        "krafty-sprouts/yenimibo": {
+            "0.2.0": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                },
+                "version": "0.2.0",
+                "version_normalized": "0.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/c6e70d45749b7cda0c1a74afee60a22f59cf651a",
+                    "reference": "c6e70d45749b7cda0c1a74afee60a22f59cf651a",
+                    "shasum": "9e45b5c7d49f4217be30be2ebe410c9d321b4d3a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme.git",
+                    "reference": "c6e70d45749b7cda0c1a74afee60a22f59cf651a"
+                },
+                "time": "2026-12-28T16:20:21Z"
+            },
+            "0.3.0": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                },
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/868c2c8392b5abb8d2d4575f93fa34bb043deb44",
+                    "reference": "868c2c8392b5abb8d2d4575f93fa34bb043deb44",
+                    "shasum": "a3509a4abb4493283b9df9b8291624cb1ffe49b8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme.git",
+                    "reference": "868c2c8392b5abb8d2d4575f93fa34bb043deb44"
+                },
+                "time": "2026-12-28T19:37:33Z"
+            },
+            "0.4.0": {
+                "name": "krafty-sprouts/yenimibo",
+                "type": "teme-plugin",
+                "description": "Yenimibo for Teme: receives the articles Yenimibo writes and keeps them up to date.",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme#readme"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.30 || ^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\Yenimibo\\": "src/"
+                    }
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/yenimibo-for-teme/zipball/b102201ea6a2b2a72ada377a4a4cab643a750dac",
+                    "reference": "b102201ea6a2b2a72ada377a4a4cab643a750dac",
+                    "shasum": "40bf12d98aea89a257a3a45cc54da4625eb66449"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/yenimibo-for-teme.git",
+                    "reference": "b102201ea6a2b2a72ada377a4a4cab643a750dac"
+                },
+                "time": "2027-01-01T07:56:52Z"
+            }
+        },
+        "krafty-sprouts/zenith": {
+            "0.4.0": {
+                "name": "krafty-sprouts/zenith",
+                "description": "Zenith, a bright and friendly theme for Teme: one large story, then a simple list",
+                "type": "teme-theme",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC",
+                        "homepage": "https://kraftysprouts.com"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/zenith/issues"
+                },
+                "require": {
+                    "php": "^8.4"
+                },
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/zenith/zipball/1207308d132e63a4c310b11af6b25741f04bff1f",
+                    "reference": "1207308d132e63a4c310b11af6b25741f04bff1f",
+                    "shasum": "b9db72be905c9b7fbb8134d08c72268e72ac0e3a"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/zenith.git",
+                    "reference": "1207308d132e63a4c310b11af6b25741f04bff1f"
+                },
+                "time": "2026-12-27T09:23:32Z"
+            }
+        },
+        "teme/counter": {
+            "0.1.1": {
+                "name": "teme/counter",
+                "description": "Private, first-party page view counts for Teme.",
+                "type": "teme-plugin",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Teme CMS",
+                        "homepage": "https://github.com/temecms"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/temecms/teme-counter/issues"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.24"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Counter\\": "src/"
+                    }
+                },
+                "version": "0.1.1",
+                "version_normalized": "0.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-counter/zipball/60d1f77fef344d4e93d7443463a3d63462978999",
+                    "reference": "60d1f77fef344d4e93d7443463a3d63462978999",
+                    "shasum": "5e0c7cdaf2d7f796970b39c8f708eb1700dea4b8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-counter.git",
+                    "reference": "60d1f77fef344d4e93d7443463a3d63462978999"
+                },
+                "time": "2026-12-28T05:35:54Z"
+            },
+            "0.2.0": {
+                "name": "teme/counter",
+                "description": "Private, first-party counts of views and visitors for Teme.",
+                "type": "teme-plugin",
+                "license": "MIT",
+                "authors": [
+                    {
+                        "name": "Teme CMS",
+                        "homepage": "https://github.com/temecms"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/temecms/teme-counter/issues"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Counter\\": "src/"
+                    }
+                },
+                "version": "0.2.0",
+                "version_normalized": "0.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-counter/zipball/283ebe72649bdacf5bfe61e5971d6c0cbd260a74",
+                    "reference": "283ebe72649bdacf5bfe61e5971d6c0cbd260a74",
+                    "shasum": "f71738635990c66030f3b90fec2daeb3078f6351"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-counter.git",
+                    "reference": "283ebe72649bdacf5bfe61e5971d6c0cbd260a74"
+                },
+                "time": "2027-01-01T07:55:28Z"
+            }
+        },
+        "teme/seo": {
+            "1.0.1": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.3"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.0.1",
+                "version_normalized": "1.0.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/3220f894a631c2682f6c0f36cd81cc45115bd16c",
+                    "reference": "3220f894a631c2682f6c0f36cd81cc45115bd16c",
+                    "shasum": "bb3b8f7f4bee92ecc4e368fa4b1ab52ff7d59e37"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "3220f894a631c2682f6c0f36cd81cc45115bd16c"
+                },
+                "time": "2026-11-20T05:32:52Z"
+            },
+            "1.0.2": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.3"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.0.2",
+                "version_normalized": "1.0.2.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/fa4a5328d4aea1c4db57b6bfeaff660788563842",
+                    "reference": "fa4a5328d4aea1c4db57b6bfeaff660788563842",
+                    "shasum": "2a9987c5bf1a92d1bbf074975a6779f9057c2e00"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "fa4a5328d4aea1c4db57b6bfeaff660788563842"
+                },
+                "time": "2026-11-22T07:10:04Z"
+            },
+            "1.1.1": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.1.1",
+                "version_normalized": "1.1.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/72537d188cefde020a5c93d76cc8d1c7a05141ff",
+                    "reference": "72537d188cefde020a5c93d76cc8d1c7a05141ff",
+                    "shasum": "bcf635f8a6e7366c3d24602192299e0fe16ce329"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "72537d188cefde020a5c93d76cc8d1c7a05141ff"
+                },
+                "time": "2026-12-22T23:28:02Z"
+            },
+            "1.2.0": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.2.0",
+                "version_normalized": "1.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/19698a378b71df529d1242cb78bfd5e46e73e80e",
+                    "reference": "19698a378b71df529d1242cb78bfd5e46e73e80e",
+                    "shasum": "b2bacdfb59b1b842626e254c8ad839d50f5a3ae8"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "19698a378b71df529d1242cb78bfd5e46e73e80e"
+                },
+                "time": "2026-12-23T09:20:29Z"
+            },
+            "1.3.0": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.3.0",
+                "version_normalized": "1.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/38391195f6769fd252a48a8fdf8f2792ee04eecb",
+                    "reference": "38391195f6769fd252a48a8fdf8f2792ee04eecb",
+                    "shasum": "ef58b45203cce0e1c40a85eea3c82b95282646a2"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "38391195f6769fd252a48a8fdf8f2792ee04eecb"
+                },
+                "time": "2026-12-23T13:07:46Z"
+            },
+            "1.3.1": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^1.25"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.3.1",
+                "version_normalized": "1.3.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/93331f38d81d04a3b8b25b1e53ccf3af5adc01ea",
+                    "reference": "93331f38d81d04a3b8b25b1e53ccf3af5adc01ea",
+                    "shasum": "2c588282b004181386c29ccb0f26e71103e46085"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "93331f38d81d04a3b8b25b1e53ccf3af5adc01ea"
+                },
+                "time": "2026-12-27T05:24:34Z"
+            },
+            "1.4.0": {
+                "name": "teme/seo",
+                "type": "teme-plugin",
+                "description": "Teme SEO: internal links, cornerstone items, a site-wide audit, bulk titles and descriptions, Search Console and AI help for Teme.",
+                "keywords": [
+                    "teme",
+                    "seo",
+                    "internal links",
+                    "search console"
+                ],
+                "license": "MIT",
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Teme\\Seo\\": "src/"
+                    }
+                },
+                "version": "1.4.0",
+                "version_normalized": "1.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/teme-seo/zipball/648d4a35e02813c94dd9423de5051e0608af2c02",
+                    "reference": "648d4a35e02813c94dd9423de5051e0608af2c02",
+                    "shasum": "a5d8cb30c44c199c58cc4a419fd244bb38310833"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/teme-seo.git",
+                    "reference": "648d4a35e02813c94dd9423de5051e0608af2c02"
+                },
+                "time": "2027-01-01T07:43:48Z"
+            }
+        },
+        "temecms/theme-temecms": {
+            "0.2.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.2.0",
+                "version_normalized": "0.2.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/e12a23999677a3947c72c4c06d97894f8cb484d1",
+                    "reference": "e12a23999677a3947c72c4c06d97894f8cb484d1",
+                    "shasum": "75b13d8fbcd73e2b76f03f001cd8ce99069532ef"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "e12a23999677a3947c72c4c06d97894f8cb484d1"
+                },
+                "time": "2026-11-19T19:51:12Z"
+            },
+            "0.3.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.3.0",
+                "version_normalized": "0.3.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/2c59b2f7a6333b6ecf2801c31a074a5cc4ab7594",
+                    "reference": "2c59b2f7a6333b6ecf2801c31a074a5cc4ab7594",
+                    "shasum": "917da52c2be079abcf3b40afb0568929f03dca51"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "2c59b2f7a6333b6ecf2801c31a074a5cc4ab7594"
+                },
+                "time": "2026-11-20T02:59:46Z"
+            },
+            "0.4.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.4.0",
+                "version_normalized": "0.4.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/af48f1318ee917e6c130b8ac5a75125169208905",
+                    "reference": "af48f1318ee917e6c130b8ac5a75125169208905",
+                    "shasum": "2f171874e9724d1b561cc0a493702ee9884fa9f0"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "af48f1318ee917e6c130b8ac5a75125169208905"
+                },
+                "time": "2026-12-26T17:46:45Z"
+            },
+            "0.5.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.5.0",
+                "version_normalized": "0.5.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/03c4a00dc1eea0c14c10fc317fe9c58048eb8518",
+                    "reference": "03c4a00dc1eea0c14c10fc317fe9c58048eb8518",
+                    "shasum": "21a023132c6dfdb19609d847a0a916b19ca3fdd4"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "03c4a00dc1eea0c14c10fc317fe9c58048eb8518"
+                },
+                "time": "2026-12-26T18:43:19Z"
+            },
+            "0.5.1": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.5.1",
+                "version_normalized": "0.5.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/48b61e0728b4e3d47317ad105e7a0dc7682095cc",
+                    "reference": "48b61e0728b4e3d47317ad105e7a0dc7682095cc",
+                    "shasum": "89d76b1b0a90473db8c079c2e0d0686012c2a7ef"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "48b61e0728b4e3d47317ad105e7a0dc7682095cc"
+                },
+                "time": "2026-12-26T20:20:54Z"
+            },
+            "0.6.0": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.6.0",
+                "version_normalized": "0.6.0.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/912de5d0e4eb770e413b32574a5ea20971e8eea9",
+                    "reference": "912de5d0e4eb770e413b32574a5ea20971e8eea9",
+                    "shasum": "42bae608b9a9a896063420e0b00fab720a050112"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "912de5d0e4eb770e413b32574a5ea20971e8eea9"
+                },
+                "time": "2026-12-27T18:56:36Z"
+            },
+            "0.6.1": {
+                "name": "temecms/theme-temecms",
+                "description": "The theme of temecms.com, Teme's own public site.",
+                "type": "teme-theme",
+                "license": "MIT",
+                "version": "0.6.1",
+                "version_normalized": "0.6.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/temecms/theme-temecms/zipball/1cb7b1b3777951faf715048a4e7308523bfc09db",
+                    "reference": "1cb7b1b3777951faf715048a4e7308523bfc09db",
+                    "shasum": "81deda4f02775c81c71236639a23ec6c8a1a0557"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/temecms/theme-temecms.git",
+                    "reference": "1cb7b1b3777951faf715048a4e7308523bfc09db"
+                },
+                "time": "2026-12-27T22:29:21Z"
+            }
+        }
+    }
+}
