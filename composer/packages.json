@@ -468,6 +468,45 @@
                     "reference": "48c125aa6f9bb77fee3218aa526bddefd8cb3f65"
                 },
                 "time": "2027-01-02T07:14:04Z"
+            },
+            "0.6.1": {
+                "name": "krafty-sprouts/adplacr",
+                "description": "Places your ad code inside articles, at the paragraph or heading you choose.",
+                "type": "teme-plugin",
+                "license": "GPL-2.0-or-later",
+                "authors": [
+                    {
+                        "name": "Krafty Sprouts Media, LLC"
+                    }
+                ],
+                "support": {
+                    "issues": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr/issues",
+                    "docs": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr#readme",
+                    "source": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr"
+                },
+                "require": {
+                    "php": "^8.4",
+                    "teme/contracts": "^2.0"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "KraftySprouts\\AdPlacr\\": "src/"
+                    }
+                },
+                "version": "0.6.1",
+                "version_normalized": "0.6.1.0",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/Krafty-Sprouts-Media-LLC/adplacr/zipball/ccb54127c6afee4f2474fc782658f9ff88be6922",
+                    "reference": "ccb54127c6afee4f2474fc782658f9ff88be6922",
+                    "shasum": "d0fd1267f2d433aae4e1bbc0134dadef8025f3df"
+                },
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/Krafty-Sprouts-Media-LLC/adplacr.git",
+                    "reference": "ccb54127c6afee4f2474fc782658f9ff88be6922"
+                },
+                "time": "2027-01-02T09:10:10Z"
             }
         },
         "krafty-sprouts/apple-news": {

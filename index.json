@@ -1,11 +1,11 @@
 {
     "format": 1,
-    "sequence": 65,
-    "generated": "2027-01-02T07:23:47Z",
-    "expires": "2027-01-16T07:23:47Z",
+    "sequence": 66,
+    "generated": "2027-01-02T09:12:16Z",
+    "expires": "2027-01-16T09:12:16Z",
     "composer": {
-        "path": "files/4849c657bc8f71acfe8b6b395a41ff431f214f10b4df9c88a839a8f094c7be1f.json",
-        "sha256": "4849c657bc8f71acfe8b6b395a41ff431f214f10b4df9c88a839a8f094c7be1f"
+        "path": "files/0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850.json",
+        "sha256": "0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850"
     },
     "packages": [
         {
@@ -21,15 +21,15 @@
                 "name": "Krafty Sprouts Media, LLC",
                 "github": "Krafty-Sprouts-Media-LLC"
             },
-            "latest": "0.6.0",
+            "latest": "0.6.1",
             "updated": "2027-01-02",
             "listed": "2026-12-26",
             "works_with": [
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/256167522ab98163ece7960c6643f9d4051ed603ca5d42417709b018e74164bf.json",
-            "detail_sha256": "256167522ab98163ece7960c6643f9d4051ed603ca5d42417709b018e74164bf"
+            "detail": "files/115d78d62d38a347daa4a642a7f8d948c56f881211ae3a73fb672175a9244c5d.json",
+            "detail_sha256": "115d78d62d38a347daa4a642a7f8d948c56f881211ae3a73fb672175a9244c5d"
         },
         {
             "name": "krafty-sprouts/apple-news",
@@ -570,8 +570,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/74dcf9ea41a532a245ee5b06ec87133bbf5c2ad018d6c5bcbb853714dae3ed86.json",
-            "detail_sha256": "74dcf9ea41a532a245ee5b06ec87133bbf5c2ad018d6c5bcbb853714dae3ed86"
+            "detail": "files/48ff4ae57accf0d32b8df1c58868ff60fac1b51317e353189719760bd8e9ebd8.json",
+            "detail_sha256": "48ff4ae57accf0d32b8df1c58868ff60fac1b51317e353189719760bd8e9ebd8"
         },
         {
             "name": "krafty-sprouts/yenimibo",
@@ -619,8 +619,8 @@
                 "5.0"
             ],
             "icon": "https://temecms.github.io/directory/assets/krafty-sprouts/yenimibo/0.4.0/6d5de77a94c724ec.png",
-            "detail": "files/282a2c86386943dea882c92b8a32e31923ab704a5c5bcd5bdc0721353d63007f.json",
-            "detail_sha256": "282a2c86386943dea882c92b8a32e31923ab704a5c5bcd5bdc0721353d63007f"
+            "detail": "files/845fc265729972901a1a46b9eb1c4619fa0bf492f64adb31bf258a83b607828f.json",
+            "detail_sha256": "845fc265729972901a1a46b9eb1c4619fa0bf492f64adb31bf258a83b607828f"
         },
         {
             "name": "krafty-sprouts/zenith",
