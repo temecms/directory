@@ -1,8 +1,8 @@
 {
     "format": 1,
-    "sequence": 66,
-    "generated": "2027-01-02T09:12:16Z",
-    "expires": "2027-01-16T09:12:16Z",
+    "sequence": 67,
+    "generated": "2027-01-02T10:10:51Z",
+    "expires": "2027-01-16T10:10:51Z",
     "composer": {
         "path": "files/0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850.json",
         "sha256": "0f5f587a873e1c7ac902ac642a1e9c02b9a4b27eac1f67bd90207098610d8850"
@@ -724,8 +724,8 @@
                 "5.0"
             ],
             "icon": null,
-            "detail": "files/41a1855e255ed6b6c712b3a447355d89ec4edcee6fd70b8fe4d53723bcd95b92.json",
-            "detail_sha256": "41a1855e255ed6b6c712b3a447355d89ec4edcee6fd70b8fe4d53723bcd95b92"
+            "detail": "files/782af5181bdd2442796700250328506100134c725a303b8886860f8d1bd7d9bf.json",
+            "detail_sha256": "782af5181bdd2442796700250328506100134c725a303b8886860f8d1bd7d9bf"
         },
         {
             "name": "temecms/theme-temecms",
